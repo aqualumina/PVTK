@@ -11443,3 +11443,400 @@ T	Lạp Na	Lana
 T	Đao Lục Bì	Green-Skinned Blade
 T	Trung Tâm Rừng	Forest Center
 T	Tử Linh Xạ Thủ	Undead Archer
+T	Dùng để nhận nhiều phần thưởng	Used to claim various rewards
+T	Quà Tân Thủ (Q2508)	Novice Gift (Q2508)
+T	Quà Tu Luyện (Q2509)	Cultivation Gift (Q2509)
+T	Tiểu Thiên Sứ	Little Angel
+T	Chúc mừng hiệp khách! Tặng bạn Thuốc HP & MP (1 Giờ) để thuận lợi hơn trên đường hành tẩu.	Congratulations, Swordsman! Here is an HP & MP Potion (1 Hour) to help you on your journey.
+T	Chúc mừng bạn đã hoàn thành nhiệm vụ Rừng Phong! Hãy nhận gói dược phẩm hỗ trợ chiến đấu.	Congratulations on completing the Maple Forest quest! Please accept this combat potion pack.
+T	/cff0000【System】/pHiện số lớn nhất là 985, phần thưởng có thể nhiều người nhận, không rút được số lớn nhất hoặc số may mắn có thể tiếp tục thử vận may!	/cff0000【System】/pThe current highest number is 985. Rewards may be claimed by multiple players. If you didn't draw the highest or lucky number, keep trying your luck!
+T	Hệ thống(ID:2)	System(ID:2)
+T	VIP đăng nhập có quà! Hàng ngày đăng nhập đều được thưởng đạo cụ!\n/cffff00Reward:/p/i00074/cffa500Túi Quà VIP/p    	VIP login gifts! Log in daily to receive bonus items!\n/cffff00Reward:/p/i00074/cffa500VIP Gift Pack/p    
+T	/i00074/cffa500Túi Quà VIP/p x 1\n	/i00074/cffa500VIP Gift Pack/p x 1\n
+T	/i00074/cffa500Túi Quà VIP/p x 1  /i02020100\nAuto-lock    Normal Item\n/c00ff00Open directly/p           \nRequirement: /cff0000Lv 15/p\nDaily login grants VIP Gift Pack; contents change according to events\n	/i00074/cffa500VIP Gift Pack/p x 1  /i02020100\nAuto-lock    Normal Item\n/c00ff00Open directly/p           \nRequirement: /cff0000Lv 15/p\nDaily login grants VIP Gift Pack; contents change according to events\n
+T	Túi Quà VIP x 1	VIP Gift Pack x 1
+T	Nữ chiến sĩ ở Cổng Làng, tác phong rắn rỏi	A resolute female warrior at the Village Gate
+T	Chiến sĩ thường ở Cổng Làng	Regular warrior at the Village Gate
+T	Hài Vân Khanh	Cloud-Lord Shoes
+T	Găng Vân Khanh	Cloud-Lord Gloves
+T	Áo Tùng Lục	Pine Green Robe
+T	Quần Bình Tuyết	Snow-Calm Pants
+T	Đai Vân Khanh	Cloud-Lord Belt
+T	Găng Pháp Sư	Mage Gloves
+T	Đai Pháp Sư	Mage Belt
+T	Ủng Pháp Sư	Mage Boots
+T	Găng Trì Quân	Commander Gloves
+T	Găng Bình Tung	Ping Zong Gloves
+T	Đai Trì Quân	Commander Belt
+T	Đai Bình Tung	Ping Zong Belt
+T	Ủng Trì Quân	Commander Boots
+T	Ủng Phiêu Dạt	Wanderer Boots
+T	Thương Lạc Nhật	Sunset Spear
+T	Chiến Sĩ Nên tăng Sức Mạnh và Thể Lực.	Warriors should raise Strength and Constitution.
+T	Găng Bá Vương	Overlord Gloves
+T	Găng Thanh Bạc	Cyan Silver Gloves
+T	Quái vật sẽ tấn công sau 10 phút nữa, Lãnh Chủ chiêu mộ nhân tài vào phó bản đoàn đội, cùng chống địch, đánh bại địch nhận Điểm Vinh Dự đổi phần thưởng hiếm có!	Monsters will attack in 10 minutes! The Lord is recruiting heroes for the team dungeon to fight back together. Defeat enemies to earn Honor Points for rare rewards!
+T	Găng Vô Vi	Wuwei Gloves
+T	Dùng Xích Luyện Chưởng	Uses Crimson Refinement Palm
+T	Không Thủ Đạo	Karate
+T	Dùng Hàn Băng Chưởng	Uses Frost Palm
+T	Dùng Phục Ma Đao	Uses Demon-Subduing Blade
+T	Nữ Hiệp Khách	Female Swordsman
+T	Dùng Thiên Ma Đao	Uses Heavenly Demon Blade
+T	Lính giận dữ	Furious Soldier
+T	Dùng Trảm Sát	Uses Execute
+T	Dùng Xả Thân Kích	Uses Sacrificial Strike
+T	Pet Phòng Thủ MP-Duệ Trí, Đặc trưng: Ma Thủ Cao. Skill tiêu biểu: Trị Liệu Hoàn (Có % thay chủ nhân chịu tấn công Ma Pháp, hồi máu liên tục), Nữ Bộc Tai Thỏ đáng yêu, coi chừng bị nó đập bình trà vào đầu đấy.\rKết hợp tốt nhất: các nghề	Magic Defense Pet - Wise. Traits: High Magic Defense. Signature Skills: Healing Pill (% chance to take Magic attacks for master, continuous HP recovery). An adorable Bunny-Ear Maid—watch out or she'll smash a teapot over your head!\rBest Match: All classes
+T	Tự Nhiên Thủ Hộ	Nature's Guardian
+T	Thiên Sinh Cường Tráng	Born Mighty
+T	Pet Phòng Thủ Vật Lý-Dũng Mãnh; Đặc trưng: Chém, Bình Quân Chống Đâm. Skill tiêu biểu: Nổi Sấm (Skill tự động tấn công Ma Pháp 2 mục tiêu), Tinh Linh Nguyên Tố do Đại Địa Tinh Hoa tạo ra, dùng sức mạnh của nó bảo vệ Tự Nhiên.\rKết hợp tốt nhất: Chiến sĩ, Thích Khách, Hiền Giả	Physical Defense Pet - Brave. Traits: Balanced Slash & Pierce Defense. Signature Skills: Thunderstrike (Auto Magic attack hitting 2 targets). An Elemental Spirit born from Earth Essence, using its power to protect Nature.\rBest Match: Warrior, Assassin, Sage
+T	quyến rũ cô gái	Charming Maiden
+T	Pet Tấn Công MP-Duệ Trí, Đặc trưng: Ma Công khá cao. Skill tiêu biểu: Nổi Sấm (Skill tự động tấn công Ma Pháp 2 mục tiêu), Ma Lực Suy Kiệt (Giảm theo % pháp lực của kẻ có sinh mệnh cao nhất, % Ma Công), Tiểu Tinh Linh biết dùng Ma Pháp.\rKết hợp tốt nhất: Tu Chân Né Tránh Cao, Tu Chân Khống Sủng	Magic Attack Pet - Wise. Traits: Fairly high Magic Attack. Signature Skills: Thunderstrike (Auto Magic attack hitting 2 targets), Mana Drain (Reduces the highest-HP enemy's MP and Magic Attack by %). A Little Fairy skilled in Magic.\rBest Match: High-Evasion Cultivator, Pet-Control Cultivator
+T	Vật Ma Pháp	Magic Creature
+T	Pet Tấn Công MP-Duệ Trí, Đặc trưng: Ma Công khá cao. Skill tiêu biểu: Tuyệt Linh Độ (Đơn thể Định Thân, Ma Công vô hiệu, Vật công vô hiệu Chúc Phúc), Phi Tuyết (Ma Công Quần Thể), Tiểu Tinh Linh nắm giữ Tuyết Vực, có thể dùng băng tuyết phủ lấp tất cả.\rKết hợp tốt nhất: Tu Chân Né Tránh Cao, Tu Chân Khống Sủng	Magic Attack Pet - Wise. Traits: Fairly high Magic Attack. Signature Skills: Spirit Severance (Single-target Immobilize, Magic Attack immunity, Physical Attack immunity Blessing), Drifting Snow (AoE Magic Attack). A Little Fairy ruling the Snow Realm who can bury all in ice and snow.\rBest Match: High-Evasion Cultivator, Pet-Control Cultivator
+T	trí tuệ bẩm sinh	Innate Wisdom
+T	Pet Bổ Trợ-Duệ Trí; Đặc trưng: HP cao, Chém, Đâm, Lực Chống Ma Pháp. Skill tiêu biểu: Triệu Vong Giả (Hồi sinh hai đồng đội, vật công vô hiệu 2 lượt), Khô Lâu Vương là phần thưởng nạp 6000 Đồng, skill Triệu Vong Giả này sẽ bị bỏ qua nếu thi triển vật công. Kết hợp tốt nhất: các chức nghiệp dùng được.	Support Pet - Wise. Traits: High HP, Slash, Pierce, and Magic Resistance. Signature Skills: Soul Caller (Revives 2 allies, Physical Attack immunity for 2 turns). Skeleton King is a 6000 Copper top-up reward; Soul Caller is skipped if Physical Attack is triggered. Best Match: Usable by all classes.
+T	Pet Phòng Thủ Vật Lý-Duệ Trí; Đặc trưng: Chém, Chống Đâm khá cao, Sinh Mệnh cao. Skill tiêu biểu: Thủ Hộ Hoàn (Có tỉ lệ đỡ Ma Công cho chủ nhân), Nữ Thần Ca (Khiến 6 kẻ địch rơi vào Phúc Công của trạng thái Phong Ma).\rKết hợp tốt nhất: các chức nghiệp dùng được	Physical Defense Pet - Wise. Traits: Fairly high Slash & Pierce Defense, high HP. Signature Skills: Guardian Ring (Chance to block Magic Attacks for master), Goddess's Song (Inflicts Magic Seal on 6 enemies).\rBest Match: Usable by all classes
+T	Pet Phòng Thủ Vật Lý-Duệ Trí; Đặc trưng: Chém, Chống Đâm. Skill tiêu biểu: Liệt Viêm (Ma Công trạng thái thiêu đốt địch theo hình chữ thập).\rKết hợp tốt nhất: các chức nghiệp dùng được	Physical Defense Pet - Wise. Traits: Slash & Pierce Defense. Signature Skills: Blazing Flame (Magic Attack inflicting Burn in a cross area).\rBest Match: Usable by all classes
+T	Ma thuật Chuyên ngành	Magic Specialist
+T	Pet Tấn Công MP-Duệ Trí, Đặc trưng: Ma Công khá cao. Skill tiêu biểu: Huyết Vụ Kết Giới (Vật Công của Pet và chủ nhân vô hiệu).\rKết hợp tốt nhất: Tu Chân Né Tránh Cao, Tu Chân Khống Sủng	Magic Attack Pet - Wise. Traits: Fairly high Magic Attack. Signature Skills: Blood Mist Barrier (Grants Physical Attack immunity to Pet and master).\rBest Match: High-Evasion Cultivator, Pet-Control Cultivator
+T	Băng Ma Giáp	Ice Demon Armor
+T	Pet Phòng Thủ MP-Duệ Trí, Đặc trưng: Ma Thủ Cao. Skill tiêu biểu: Hàn Lãnh Đột Kích (Giảm tốc độ của địch theo hình chữ thập), Tuyệt Linh Độ (Tấn công đơn vô hiệu, Chúc Phúc Ma Công vô hiệu, có thể định thân).\rKết hợp tốt nhất: các nghề các chức nghiệp dùng được	Magic Defense Pet - Wise. Traits: High Magic Defense. Signature Skills: Frost Surge (Reduces enemy speed in a cross area), Spirit Severance (Single-target attack immunity, Magic Attack immunity Blessing, can Immobilize).\rBest Match: Usable by all classes
+T	sẽ các vị thần	Will of the Gods
+T	Pet Bổ Trợ Phòng Thủ MP-Duệ Trí; Đặc trưng: Ma Thủ Cao, hiệu quả giảm phòng thủ skill tự động rõ rệt. Skill tiêu biểu: Thủ Băng Hoại (Skill lv9 sẽ khiến địch trong hình chữ thập giảm 50% cỉa Chống Chém, Chống Đâm, Chống Ma Pháp, có hiệu quả rõ rệt với quái BOSS có HP, phòng thủ, hồi phục cao), Hồi Phục Tự Nhiên (Lv9 Hồi HP tối đa 9%, Pháp Lực hồi tối đa 9%), pet loại phụ trợ\nKết hợp tốt nhất: nghề Chiến Sĩ.	Support/Magic Defense Pet - Wise. Traits: High Magic Defense, strong auto-skill defense-reduction effect. Signature Skills: Defense Collapse (At Lv9, reduces enemies' Slash, Pierce, and Magic Resistance by 50% in a cross area; highly effective against high-HP, high-DEF, high-regen BOSSes), Natural Recovery (At Lv9, restores 9% Max HP and 9% Max MP). Support-type pet.\nBest Match: Warrior.
+T	Hồng Thiếu Nữ	Red Maiden
+T	Pet Tấn Công MP-Duệ Trí, Đặc trưng: Ma Công khá cao. Skill tiêu biểu: Nổi Sấm (Skill tự động tấn công Ma Pháp 2 mục tiêu), Phần Thiên (Tấn công Phù Chú địch, tăng trạng thái Hỏa Thiêu), Thiếu nữ Ma Pháp tóc đỏ.\rKết hợp tốt nhất: Tu Chân Né Tránh Cao, Tu Chân Khống Sủng	Magic Attack Pet - Wise. Traits: Fairly high Magic Attack. Signature Skills: Thunderstrike (Auto Magic attack hitting 2 targets), Sky Scorch (Talisman attack inflicting Burn). A red-haired Magic Maiden.\rBest Match: High-Evasion Cultivator, Pet-Control Cultivator
+T	Thần Đèn Tà Ác	Evil Genie
+T	Pet Bổ Trợ Phòng Thủ MP-Duệ Trí; Đặc trưng: Ma Thủ Cao, hiệu quả giảm phòng thủ skill tự động rõ rệt. Skill tiêu biểu: Thủ Băng Hoại (Skill lv9 sẽ khiến địch trong hình chữ thập giảm 50% cỉa Chống Chém, Chống Đâm, Chống Ma Pháp, có hiệu quả rõ rệt với quái BOSS có HP, phòng thủ, hồi phục cao), Sợ Hãi (Thêm Cấm Ngôn, Phù Công trạng thái khóa skill), pet loại phụ trợ, skill của nó cũng khiến địch bị quấy rầy bởi các trạng thái giảm ích.\rKết hợp tốt nhất: các nghề	Support/Magic Defense Pet - Wise. Traits: High Magic Defense, strong auto-skill defense-reduction effect. Signature Skills: Defense Collapse (At Lv9, reduces enemies' Slash, Pierce, and Magic Resistance by 50% in a cross area; highly effective against high-HP, high-DEF, high-regen BOSSes), Fear (Applies Silence and skill-lock curse). A support-type pet whose skills disrupt foes with debuffs.\rBest Match: All classes
+T	Giáp Vong Linh (ĐB)	Undead Armor (SP)
+T	Vong Linh Khải Giáp(Đặc Biệt)	Undead Armor (Special)
+T	Cuồng Đăng Thần	Frenzied Lamp Spirit
+T	Pet phụ trợ phòng thủ tấn công Ma Pháp loại Cơ Trí; Đặc trưng: Ma Thủ Cao, Thiên-Tâm Bất Tử, hiệu quả giảm phòng thủ skill tự động rõ rệt. Skill tiêu biểu: Thủ Băng Hoại (Skill lv9 có thể khiến địch trong phạm vi Thập Tự giảm Chống Chém, Chống Đâm, Chống Ma Pháp 50%, có hiệu quả rõ rệt với quái BOSS có HP, phòng thủ, hồi phục cao), Đăng Thần Nộ Viêm (Tấn công Ma Pháp 6 kẻ địch), pet mạnh có Tâm Bất Tử, Đăng Thần Nộ Viêm có thể diệt hết.\rKết hợp tốt nhất: nghề Chiến Sĩ.	Support/Magic Attack-Defense Pet - Clever. Traits: High Magic Defense, Innate: Undying Spirit, strong auto-skill defense-reduction effect. Signature Skills: Defense Collapse (At Lv9, reduces enemies' Slash, Pierce, and Magic Resistance by 50% in a cross area; highly effective against high-HP, high-DEF, high-regen BOSSes), Lamp Spirit Wrathfire (Magic attack hitting 6 enemies). A strong pet with Undying Spirit whose Wrathfire sweeps the field.\rBest Match: Warrior.
+T	Pet toan năng khống chế phụ trợ phòng công loại Cơ Trí; Đặc trưng: HP cao, Chém cao, Đâm, Lực Chống Ma Pháp, Thiên-Ảo Ảnh, trạng thái Xua Đuổi. Skill tiêu biểu: Long Uy (Tấn công phù chú Định Thân địch Thập Tự), Long Tộc Thổ Viêm (Tấn công Ma Pháp 6 kẻ địch), Long Lân Phú Cái (Tăng Lực Chống Ma Pháp Chém Đâm), skill Long Tộc mạnh mẽ, PK Thần Long, Thiên-Ảo Ảnh, trạng thái Xua Đuổi, skill tự động và chủ động đều có thể lĩnh ngộ được skill Định Thân, khiến đối phương bất động cho ngài tùy ý mổ xẻ, là phần thưởng thành tự nạp tiền 11000 Đồng.\rKết hợp tốt nhất: các nghề	All-Round Control/Support/Offense-Defense Pet - Clever. Traits: High HP, high Slash, Pierce, and Magic Resistance, Innate: Illusion, Banish status. Signature Skills: Dragon Might (Cross-area Talisman attack with Immobilize), Dragon Flame Breath (Magic attack hitting 6 enemies), Dragon Scale Cover (Boosts Slash, Pierce, and Magic Resistance). Powerful Dragon skills, PK Divine Dragon, Innate: Illusion and Banish; both auto and active skills can learn Immobilize, leaving foes helpless at your mercy. Reward for the 11000 Copper top-up achievement.\rBest Match: All classes
+T	Pet toan năng khống chế phụ trợ phòng công loại Cơ Trí; Đặc trưng: HP cao, Chém cao, Đâm, Lực Chống Ma Pháp, Thiên-Toàn Giảm Ích Miễn Dịch, trạng thái Xua Đuổi. Skill tiêu biểu: Long Uy (Tấn công phù chú Định Thân địch Thập Tự), Long Tộc Thổ Viêm (Tấn công Ma Pháp 6 kẻ địch), Long Lân Phú Cái (Tăng Lực Chống Ma Pháp Chém Đâm), skill Long Tộc mạnh mẽ, PK Thần Long, Thiên-Toàn Giảm Ích Miễn Dịch, trạng thái Xua Đuổi, skill tự động và chủ động đều có thể lĩnh ngộ được skill Định Thân, khiến đối phương bất động cho ngài tùy ý mổ xẻ.\rKết hợp tốt nhất: các nghề	All-Round Control/Support/Offense-Defense Pet - Clever. Traits: High HP, high Slash, Pierce, and Magic Resistance, Innate: Full Debuff Immunity, Banish status. Signature Skills: Dragon Might (Cross-area Talisman attack with Immobilize), Dragon Flame Breath (Magic attack hitting 6 enemies), Dragon Scale Cover (Boosts Slash, Pierce, and Magic Resistance). Powerful Dragon skills, PK Divine Dragon, Innate: Full Debuff Immunity and Banish; both auto and active skills can learn Immobilize, leaving foes helpless at your mercy.\rBest Match: All classes
+T	Hư Vô Thiếu Nữ	Void Maiden
+T	Hư Vô Phiêu Miểu	Ethereal Void
+T	Pet Tấn Công MP-Duệ Trí, Đặc trưng: Lực Tấn Công Ma Pháp Cao, có Hộ Thuẫn Miễn Thương. Skill tiêu biểu: Băng Phong Bạo (Skill tấn công Ma Pháp toàn thể địch), Hư Vô Hộ Thuẫn (Tăng Hộ Thuẫn Miễn Thương cho 2 người trước sau bên ta), skill tấn công Ma Pháp mạnh mẽ, khiến quái không thể tránh né.\rKết hợp tốt nhất: Tu Chân Né Tránh Cao, Tu Chân Khống Sủng	Magic Attack Pet - Wise. Traits: High Magic Attack, has Damage-Immunity Shield. Signature Skills: Blizzard (Full-enemy Magic attack), Void Shield (Grants Damage-Immunity Shield to 2 front/back allies). Powerful Magic attack skills that monsters cannot evade.\rBest Match: High-Evasion Cultivator, Pet-Control Cultivator
+T	Bì Thô	Thick Hide
+T	Pet Tấn Công-Dũng Mãnh; Đặc trưng: Chém, Bình Quân Lực Đâm, Chém, Bình Quân Chống Đâm. Skill tiêu biểu: Da thô ruột dày (Tăng Thể Chất, Miễn Giảm Sát Thương), Gấu Xám Thật Thà, ăn luôn mồm.\rKết hợp tốt nhất: nghề Chiến Sĩ.	Attack Pet - Brave. Traits: Balanced Slash & Pierce Power, balanced Slash & Pierce Defense. Signature Skills: Thick Skin (Boosts Constitution and Damage Reduction). An honest Grizzly Bear that never stops eating.\rBest Match: Warrior.
+T	Pet Phòng Thủ-Dũng Mãnh; Đặc trưng: Lực Chém khá cao, Chém, Bình Quân Chống Đâm. Skill tiêu biểu: Gầm Như Sấm (Tấn công Phù Chú địch), cún con đáng yêu, nhưng coi chừng bị nó cắn đấy.\rKết hợp tốt nhất: Tu Chân Né Tránh Cao, Tu Chân Khống Sủng	Defense Pet - Brave. Traits: Fairly high Slash Power, balanced Slash & Pierce Defense. Signature Skills: Thunder Roar (Talisman attack on enemy). A cute puppy—just watch out or it'll bite!\rBest Match: High-Evasion Cultivator, Pet-Control Cultivator
+T	Pet Tấn Công Vật Lý-Dũng Mãnh; Đặc trưng: Tấn Công Xuyên Thích Cao. Skill tiêu biểu: Khoái Công (Skill Xuyên Thích gần-tự động, thêm skill phong ấn, hiệu quả cấm nói), Tinh Linh Nguyên Tố sinh ra từ ngọn lửa có thể đốt cháy tất cả\nKết hợp tốt nhất: Tu Chân Né Tránh Cao, Tu Chân Khống Sủng	Physical Attack Pet - Brave. Traits: High Piercing Attack. Signature Skills: Swift Strike (Auto melee Pierce skill that seals skills and applies Silence). An Elemental Spirit born from flames that can burn everything.\nBest Match: High-Evasion Cultivator, Pet-Control Cultivator
+T	La Bối	Labei
+T	Người giúp việc của lĩnh vực tuyệt đối	Maid of the Absolute Domain
+T	sinh dũng cảm	Born Brave
+T	Pet Tấn Công Vật Lý-Dũng Mãnh; Đặc trưng: Lực Chém Cao, tốc độ ra tay cao. Skill tiêu biểu: Lĩnh vực tuyệt đối của Nữ Bộc (Xóa Định Thân của chủ nhân và bản thân, trạng thái Hỗn Loạn, tăng hiệu quả Ảo Ảnh), PK Thần Long, có thể xóa Định Thân, Hỗn Loạn cho bản thân và chủ nhân.\rKết hợp tốt nhất: Tu Chân Né Tránh Cao, Tu Chân Khống Sủng	Physical Attack Pet - Brave. Traits: High Slash Power, high attack speed. Signature Skills: Maid's Absolute Domain (Clears Immobilize and Confusion on master and self, grants Illusion). PK Divine Dragon; clears Immobilize and Confusion for both master and self.\rBest Match: High-Evasion Cultivator, Pet-Control Cultivator
+T	Tuấn Giới	Shunsuke
+T	lòng trung thành	Loyal Heart
+T	Pet Phòng Thủ-Dũng Mãnh; Đặc trưng: Chém, Bình Quân Lực Đâm, Chém, Bình Quân Chống Đâm. Skill tiêu biểu: Chiến Thuật Phản Kích (Tăng Phản Kích, Hồi Ma Pháp), chó Lông Vàng.\rKết hợp tốt nhất: Tu Chân Né Tránh Cao, Tu Chân Khống Sủng	Defense Pet - Brave. Traits: Balanced Slash & Pierce Power, balanced Slash & Pierce Defense. Signature Skills: Counter Tactics (Boosts Counter and restores MP). A Golden Retriever.\rBest Match: High-Evasion Cultivator, Pet-Control Cultivator
+T	Pet Phòng Thủ Vật Lý-Dũng Mãnh; Đặc trưng: HP cao, Vật Phòng Cao. Skill tiêu biểu: CD chớp nhoáng (tỷ lệ % tăng lực Chống Chém, Đâm, tăng điểm Phản Kích), Nguyên Tố Khế Ước (Tỷ lệ % nhận sát thương tấn công Chém, Đâm cho chủ nhân).Nguyên Tố sinh ra từ dung nham, Máu và Vật Phòng rất cao.\rKết hợp tốt nhất: nghề Chiến Sĩ.	Physical Defense Pet - Brave. Traits: High HP, high Physical Defense. Signature Skills: Flash Cooldown (% chance to boost Slash & Pierce Resistance and Counter), Elemental Contract (% chance to take Slash & Pierce damage for master). An Elemental born from lava with very high HP and Physical Defense.\rBest Match: Warrior.
+T	Hoàng Hắc Miêu	Yellow-Black Cat
+T	Pet tấn công vật lý nhạy bén;Đặc trưng: Chém, Bình Quân Lực Đâm. Skill tiêu biểu: Hắc Miêu Kích (Thêm hiệu quả suy yếu, bỏ qua Lực Chém của địch), Miêu Tinh Linh Đen, lực tấn công mạnh lạ thường.\rKết hợp tốt nhất: Tu Chân Né Tránh Cao, Tu Chân Khống Sủng	Physical Attack Pet - Agile. Traits: Balanced Slash & Pierce Power. Signature Skills: Black Cat Strike (Applies Weaken and ignores enemy Slash Defense). A Black Cat Spirit with unusually fierce attack power.\rBest Match: High-Evasion Cultivator, Pet-Control Cultivator
+T	Pet Phòng Thủ Vật Lý-Dũng Mãnh; Đặc trưng: HP cao, Vật Phòng Cao. Skill tiêu biểu: Hồn Bất Tử (Có trạng thái Tâm Bất Tử, hồi sinh sau khi chết và còn lại 1 điểm Sinh Mệnh), chiến sĩ bất tử của Tộc Khô Lâu.\rKết hợp tốt nhất: Chiến sĩ, Thích Khách, Hiền Giả.	Physical Defense Pet - Brave. Traits: High HP, high Physical Defense. Signature Skills: Immortal Soul (Grants Undying Spirit; revives on death with 1 HP). An undying warrior of the Skeleton Clan.\rBest Match: Warrior, Assassin, Sage.
+T	Gấu Cuồng Chiến	Berserker Bear
+T	Pet Tấn Công Vật Lý-Dũng Mãnh; Đặc trưng: Lực Chém Cao. Skill tiêu biểu: Thế Cuồng Bạo (Tấn công+6), Thiên-Thần Dũng (Có thể thay chủ nhân chịu sát thương Chém, tăng Sức Mạnh, Lực Chém bản thân).\rKết hợp tốt nhất: các nghề	Physical Attack Pet - Brave. Traits: High Slash Power. Signature Skills: Frenzy Stance (Attack +6), Innate: Divine Valor (Can take Slash damage for master; boosts own Strength and Slash Power).\rBest Match: All classes
+T	Thiên Chiến Thần	Sky War God
+T	Pet Tấn Công Vật Lý-Dũng Mãnh; Đặc trưng: Lực Chém Cao, tốc độ ra tay cao. Skill tiêu biểu: tấn công trên công (Tấn công kẻ có Sinh Mệnh cao nhất, giảm Miễn Sát Thương, Phản Kích, tăng hiệu quả Mất Máu), Hùng Ưng Đột Kích (Tấn công Chém gần địch Thập Tự, hạ phòng thủ của địch, thêm hiệu quả Định Thân), thực sự là một Chiến Thần Thiên Không.\rKết hợp tốt nhất: các nghề	Physical Attack Pet - Brave. Traits: High Slash Power, high attack speed. Signature Skills: Aerial Strike (Attacks the highest-HP enemy, lowers Damage Reduction and Counter, inflicts Bleed), Eagle Assault (Melee Slash attack in a cross area, lowers enemy defense, applies Immobilize). Truly a Sky War God.\rBest Match: All classes
+T	Duron kiếm	Duron Sword
+T	Pet Phòng Thủ-Dũng Mãnh; Đặc trưng: Chém, Chống Đâm khá cao. Skill tiêu biểu: Độc Long Kiếm (Cá thể địch trúng độc Lực Chém).\rKết hợp tốt nhất: Tu Chân Né Tránh Cao, Tu Chân Khống Sủng	Defense Pet - Brave. Traits: Fairly high Slash & Pierce Defense. Signature Skills: Venom Dragon Sword (Poisons an enemy based on Slash Power).\rBest Match: High-Evasion Cultivator, Pet-Control Cultivator
+T	thái độ bất khả chiến bại	Invincible Stance
+T	Pet Tấn Công Vật Lý-Dũng Mãnh; Đặc trưng: Lực Chém Cao. Skill tiêu biểu: Tự Bạo Tẩu (Hồi HP lớn nhất, tăng điểm Chí Mệnh, tốc độ ra tay, trạng thái Vô Địch), Trạng Thái Vô Địch (Tấn công +6, tăng Đỡ Đòn, Miễn Giảm Sát Thương), PK Thần Long, skill tự động Bạo Tẩu trạng thái vô địch, khiến đối phương không thể tấn công pet, đứng ở thế bất bại.\rKết hợp tốt nhất: Tu Chân Né Tránh Cao, Tu Chân Khống Sủng	Physical Attack Pet - Brave. Traits: High Slash Power. Signature Skills: Self-Berserk (Restores Max HP, boosts Critical, attack speed, and Invincible state), Invincible State (Attack +6, boosts Block and Damage Reduction). PK Divine Dragon; auto Berserk grants Invincible state so enemies cannot hit the pet, keeping it undefeated.\rBest Match: High-Evasion Cultivator, Pet-Control Cultivator
+T	Pet Phòng Thủ Vật Lý-Dũng Mãnh; Đặc trưng: HP cao, Vật Phòng Cao. Skill tiêu biểu: Dũng Vô Cực (Có tỉ lệ đỡ Lực Đâm thay chủ), Cổ Đại Giáp (tăng Chém, Đâm, Lực Chống Ma Pháp), tuân thủ Kỵ Sĩ Đạo của bản thân, không coi tất cả những người bảo vệ mình là quan trọng.\nKết hợp tốt nhất:các nghề	Physical Defense Pet - Brave. Traits: High HP, high Physical Defense. Signature Skills: Boundless Valor (Chance to block Pierce damage for master), Ancient Armor (Boosts Slash, Pierce, and Magic Resistance). Follows its own Chivalry, valuing those it protects above all.\nBest Match: All classes
+T	Pet Tấn Công Vật Lý-Dũng Mãnh; Đặc trưng: Lực Chém Cao. Skill tiêu biểu: Tuyết Khuyển (Skill tự động Chém 2 mục tiêu trước và sau), Pet tấn công đáng iu, skill tự động Tuyết Khuyển đánh địch nhanh không đỡ kịp.\rKết hợp tốt nhất: Tu Chân Né Tránh Cao, Tu Chân Khống Sủng	Physical Attack Pet - Brave. Traits: High Slash Power. Signature Skills: Snow Hound (Auto Slash skill hitting 2 front/back targets). An adorable attack pet whose auto Snow Hound strikes faster than foes can react.\rBest Match: High-Evasion Cultivator, Pet-Control Cultivator
+T	Tướng Bất Tử	Undying General
+T	Pet Tấn Công Vật Lý-Dũng Mãnh; Đặc trưng: Lực Chém Cao, HP cao. Skill tiêu biểu: Tử Phù (Bản thân tăng lượt tấn công, Phản Kích, Hồi Ma Pháp, Thêm trạng thái Rối Tử Vong).\rKết hợp tốt nhất: Tu Chân Né Tránh Cao, Tu Chân Khống Sủng	Physical Attack Pet - Brave. Traits: High Slash Power, high HP. Signature Skills: Death Talisman (Boosts own attack turns, Counter, MP recovery, and applies Death Puppet).\rBest Match: High-Evasion Cultivator, Pet-Control Cultivator
+T	Đồ Long Miêu	Dragon-Slayer Cat
+T	Mèo hit ngay lập tức	Instant-Strike Cat
+T	Pet Tấn Công Vật Lý-Dũng Mãnh; Đặc trưng: Lực Chém Cao, tốc độ ra tay cao. Skill tiêu biểu: Miêu Thuấn Kích (Khiến 2 kẻ địch trúng độc, giảm kháng trạng thái của mục tiêu), Đạn Chấn Động (Định Thân kẻ địch có Sinh Mệnh lớn nhất, Giảm Khiên Miễn Thương).\rKết hợp tốt nhất: Tu Chân Né Tránh Cao, Tu Chân Khống Sủng	Physical Attack Pet - Brave. Traits: High Slash Power, high attack speed. Signature Skills: Cat Flash Strike (Poisons 2 enemies and lowers target status resistance), Shock Bullet (Immobilizes highest-HP enemy and reduces Damage-Immunity Shield).\rBest Match: High-Evasion Cultivator, Pet-Control Cultivator
+T	tham ăn	Gluttonous
+T	Pet Phòng Thủ Vật Lý-Dũng Mãnh; Đặc trưng: HP cao, Vật Phòng Cao, Điểm Giảm Miễn Sát Thương Cao, Tỷ Lệ Chống Tấn Công Đâm. Skill tiêu biểu: Tiến Thực (Liên tục hồi Sinh Mệnh cho bản thân và đồng đội trong chiến đấu, Pet cần thiết để làm mới PB)\nKết hợp tốt nhất: các nghề	Physical Defense Pet - Brave. Traits: High HP, high Physical Defense, high Damage Reduction, Pierce Block Rate. Signature Skills: Feast (Continuously restores HP for self and allies in battle; essential pet for dungeon runs)\nBest Match: All classes
+T	Pet Tấn Công Vật Lý-Dũng Mãnh; Đặc trưng: Lực Chém Cao, Lực Đâm Cao, tốc độ ra tay nhanh. Skill tiêu biểu: Xuyên Tâm (Tấn công loại Đâm tầm xa có thể đánh 6 người phạm vi tấn công lv9), Ma Năng Trảm (Skill lv9 Lực Chém gần có thể tấn công địch phía trước mặt), phù hợp với nhiệm vụ đánh quái, hồi sinh vô hạn.\rKết hợp tốt nhất: Pháp Sư Phù Chú, Tu Chân Né Tránh Cao, Tu Chân Khống Sủng	Physical Attack Pet - Brave. Traits: High Slash Power, high Pierce Power, fast attack speed. Signature Skills: Heart Pierce (Ranged Pierce attack hitting up to 6 targets at Lv9), Mana Slash (Lv9 melee Slash skill attacking enemies in front). Ideal for mob-hunting quests and endless grinding.\rBest Match: Talisman Mage, High-Evasion Cultivator, Pet-Control Cultivator
+T	Thần Tướng Xương	Divine Skeleton General
+T	Pet Phòng Thủ Vật Lý-Dũng Mãnh; Đặc trưng: HP cao, Vật Phòng Cao, Ma Thủ Cao. Skill tiêu biểu: Hồn Bất Tử (Có trạng thái Tâm Bất Tử, hồi sinh sau khi chết và còn 1 điểm Sinh Mệnh), Vương Khải (Tăng giới hạn Sinh Mệnh, Miễn Giảm Sát Thương).\nKết hợp tốt nhất:các nghề	Physical Defense Pet - Brave. Traits: High HP, high Physical Defense, high Magic Defense. Signature Skills: Immortal Soul (Grants Undying Spirit; revives on death with 1 HP), King's Armor (Boosts Max HP and Damage Reduction).\nBest Match: All classes
+T	Thiên Không Kị Sĩ	Sky Knight
+T	Pet Phòng Thủ Vật Lý-Dũng Mãnh; Đặc trưng: HP cao, Vật Phòng Cao, Ma Thủ Cao. Skill tiêu biểu: Kỵ Sĩ Phụng Hiến (Chủ nhân tự tăng trạng thái Vô Địch)\nKết hợp tốt nhất:các nghề	Physical Defense Pet - Brave. Traits: High HP, high Physical Defense, high Magic Defense. Signature Skills: Knight's Devotion (Automatically grants master Invincible state)\nBest Match: All classes
+T	Ác Quỷ	Fiend
+T	Pet Bổ Trợ Phòng Thủ-Dũng Mãnh; Đặc trưng: HP cao, Tấn Công Xuyên Thích Cao, Lực Phòng Cao. Skill tiêu biểu: Bất Tử Chú (Mang hiệu quả Tâm Bất Tử cho pet và chủ nhân), Hoàn Hồn Chú (Hồi sinh rồi hồi pháp lực thể lực cho chủ nhân), pet loại phụ trợ, giúp chủ nhân ngã xuống sẽ đứng lên lại chiến đấu.\rKết hợp tốt nhất:	Support/Defense Pet - Brave. Traits: High HP, high Piercing Attack, high Defense. Signature Skills: Undying Mantra (Grants Undying Spirit to pet and master), Soul-Reviving Mantra (Revives master and restores MP and Stamina). A support pet that gets its fallen master back into battle.\rBest Match:
+T	Pet Phòng Thủ MP-Dũng Mãnh; Đặc trưng: Ma Thủ Cao, binh quân Lực Chống Đâm Chém. Skill tiêu biểu: Hồi Sinh Chú (Mang hiệu quả hồi sinh cho pet và chủ nhân), Hoàn Hồn Chú (Hồi sinh rồi hồi pháp lực thể lực cho chủ nhân), pet loại phụ trợ, giúp chủ nhân ngã xuống sẽ đứng lên lại chiến đấu.\rKết hợp tốt nhất: nghề Chiến Sĩ, Hiệp Khách, Hiền Giả v.v.	Magic Defense Pet - Brave. Traits: High Magic Defense, balanced Slash & Pierce Defense. Signature Skills: Revival Mantra (Grants revival effect to pet and master), Soul-Reviving Mantra (Revives master and restores MP and Stamina). A support pet that gets its fallen master back into battle.\rBest Match: Warrior, Knight-Errant, Sage, etc.
+T	Dung Nham Vương	Lava King
+T	Pet Phòng Thủ Vật Lý-Dũng Mãnh; Đặc trưng: HP cao, Vật Phòng Cao. Skill tiêu biểu: CD chớp nhoáng (tỷ lệ % tăng lực Chống Chém, Đâm, tăng điểm Phản Kích), Nguyên Tố Khế Ước (Tỷ lệ % nhận sát thương tấn công Chém, Đâm cho chủ nhân). Tuy không phải tỷ lệ chống tấn công vật lý cho chủ nhân, nhưng sau này phòng thủ và HP không thể so sánh với pet cùng loại khác.\rKết hợp tốt nhất: nghề Chiến Sĩ, Hiệp Khách, Hiền Giả v.v.	Physical Defense Pet - Brave. Traits: High HP, high Physical Defense. Signature Skills: Flash Cooldown (% chance to boost Slash & Pierce Resistance and Counter), Elemental Contract (% chance to take Slash & Pierce damage for master). Though it lacks a physical-block rate for master, its late-game Defense and HP are unmatched among similar pets.\rBest Match: Warrior, Knight-Errant, Sage, etc.
+T	Pet Phòng Thủ MP-Dũng Mãnh; Đặc trưng: trạng thái Ma Thủ Cao, Thiên-Tâm Bất Tử. Skill tiêu biểu: Tử Vong Ngưng Thị (Mang hiệu quả Định Thân tấn công phù chú Thập Tự), Hàn Lãnh Đột Kích (skill tự động tấn công Ma Pháp giảm tốc độ ra tay của địch trong phạm vi Thập Tự), pet loại phụ trợ.\rKết hợp tốt nhất: các nghề	Magic Defense Pet - Brave. Traits: High Magic Defense state, Innate: Undying Spirit. Signature Skills: Death Gaze (Cross-area Talisman attack with Immobilize), Frost Surge (Auto Magic attack reducing enemy speed in a cross area). A support-type pet.\rBest Match: All classes
+T	Ma Kiếm Phệ Linh	Soul-Devouring Demon Sword
+T	Pet Tấn Công Vật Lý-Dũng Mãnh; Đặc trưng: Lực Chém Cao, Lực Đâm Cao, tốc độ ra tay nhanh, Thiên-Rối Tử Vong. Skill tiêu biểu: Xuyên Tâm (Tấn công loại Đâm tầm xa có thể đánh 6 người phạm vi tấn công lv9), Phệ Linh (Tấn công Chém đơn thể cận thân mang hiệu quả Xua Đuổi), khi HP bằng 0 cũng không tử vong ngay, đến khi kết thúc lượt, áp dụng cho nhiệm vụ ngày diệt quái và PK.\rKết hợp tốt nhất: Tu Chân Né Tránh Cao, Tu Chân Khống Sủng	Physical Attack Pet - Brave. Traits: High Slash Power, high Pierce Power, fast attack speed, Innate: Death Puppet. Signature Skills: Heart Pierce (Ranged Pierce attack hitting up to 6 targets at Lv9), Soul Devour (Single-target melee Slash attack with Banish). Even at 0 HP it won't die until turn end; great for daily mob quests and PK.\rBest Match: High-Evasion Cultivator, Pet-Control Cultivator
+T	Thủ Hộ Hùng Miêu (ĐB)	Guardian Panda (SP)
+T	Pet Phòng Thủ Vật Lý-Dũng Mãnh; Đặc trưng: HP cao, Vật Phòng Cao, Điểm Giảm Miễn Sát Thương Cao, Tỷ Lệ Chống Tấn Công Đâm. Phiên bản bảo vệ Hùng Miêu tiến hóa, tự mang trạng thái Thiên-Miễn Dịch Định Thân, dùng tốt trong phụ bản, PK.\rKết hợp tốt nhất: các nghề	Physical Defense Pet - Brave. Traits: High HP, high Physical Defense, high Damage Reduction, Pierce Block Rate. An evolved Guardian Panda with Innate: Immobilize Immunity; great for dungeons and PK.\rBest Match: All classes
+T	Pet Tấn Công Vật Lý-Dũng Mãnh; Đặc trưng: Lực Chém Cao, Thiên-Miễn Dịch Phong Ma, Miễn Dịch Định Thân, Miễn Dịch Hỗn Loạn. Skill tiêu biểu: Tự Bạo Tẩu (Hồi HP lớn nhất, tăng điểm Chí Mệnh, tốc độ ra tay, trạng thái Vô Địch), Hủy Đả Kích (Tấn công Chém gần địch Thập Tự), 1 trong PK Thần Long, skill tự động Bạo Tẩu trạng thái vô địch, khiến đối phương không thể tấn công pet, đứng ở thế bất bại.\rKết hợp tốt nhất: Tu Chân Né Tránh Cao, Tu Chân Khống Sủng	Physical Attack Pet - Brave. Traits: High Slash Power, Innate: Magic Seal Immunity, Immobilize Immunity, Confusion Immunity. Signature Skills: Self-Berserk (Restores Max HP, boosts Critical, attack speed, and Invincible state), Ruin Strike (Cross-area melee Slash attack). A top PK Divine Dragon; auto Berserk grants Invincible state so enemies cannot hit the pet, keeping it undefeated.\rBest Match: High-Evasion Cultivator, Pet-Control Cultivator
+T	Xương Kim Giáp	Gold-Armored Skeleton
+T	Cổ Đại Khiết Ước	Ancient Pact
+T	Pet Phòng Thủ Vật Lý-Dũng Mãnh; Đặc trưng: HP cao, Vật Phòng Cao, có Hộ Thuẫn Miễn Thương, tỷ lệ chịu sát thương Đâm thay chủ nhân. Skill tiêu biểu: Kim Giáp Hộ Thuẫn (Tăng Hộ Thuẫn Miễn Thương, tăng HP), Hộ Chủ (Tỷ lệ chịu sát thương Đâm/Chém/Ma Pháp thay chủ nhân), một trong những pet Đại Tân Sinh Bách Đáng, HP cao phòng thủ cao có trạng thái Hộ Thuẫn Miễn Thương, giúp pet không tốn HP mà đỡ được sát thương.\rKết hợp tốt nhất: nghề Chiến Sĩ, Hiệp Khách, Hiền Giả v.v.	Physical Defense Pet - Brave. Traits: High HP, high Physical Defense, has Damage-Immunity Shield, chance to take Pierce damage for master. Signature Skills: Gold-Armor Shield (Grants Damage-Immunity Shield and boosts HP), Protect Master (Chance to take Pierce/Slash/Magic damage for master). A top rebirth tank pet; high HP, high Defense, and Damage-Immunity Shield let it absorb hits without losing HP.\rBest Match: Warrior, Knight-Errant, Sage, etc.
+T	Pet tấn công vật lý nhạy bén;Đặc trưng: Tấn Công Xuyên Thích Cao, tốc độ ra tay cao. Skill tiêu biểu: Khoái Công (Skill Xuyên Thích gần-tự động, thêm skill phong ấn, hiệu quả cấm nói), Phi Ưng Cấp Tập(Tấn Công Chủ Động Xuyên Thích-gần), Khoái Công giúp khống chế địch.\rKết hợp tốt nhất: Tu Chân Né Tránh Cao, Tu Chân Khống Sủng	Physical Attack Pet - Agile. Traits: High Piercing Attack, high attack speed. Signature Skills: Swift Strike (Auto melee Pierce skill that seals skills and applies Silence), Hawk Swoop (Active melee Pierce attack). Swift Strike excels at controlling foes.\rBest Match: High-Evasion Cultivator, Pet-Control Cultivator
+T	Pet tấn công vật lý nhạy bén;Đặc trưng: Tấn Công Xuyên Thích Cao. Skill tiêu biểu: Khoái Công (Skill Xuyên Thích gần-tự động, thêm skill phong ấn, hiệu quả cấm nói), Miêu Tinh Linh giương vuốt sắc nhọn.\rKết hợp tốt nhất: nghề Chiến Sĩ, Hiệp Khách, Hiền Giả v.v.	Physical Attack Pet - Agile. Traits: High Piercing Attack. Signature Skills: Swift Strike (Auto melee Pierce skill that seals skills and applies Silence). A Cat Spirit baring razor-sharp claws.\rBest Match: Warrior, Knight-Errant, Sage, etc.
+T	Tiên Linh	Fairy Spirit
+T	Pet tấn công vật lý nhạy bén;Đặc trưng: Tấn Công Xuyên Thích Cao. Skill tiêu biểu: Thiếu Nữ Mị Lực (Có % chịu Sát Thương Ma Pháp), Tiểu Tinh Linh sống trong rừng, chỉ cần thấy chủ nhân gặp nguy, nhất định sẽ xuất hiện.\rKết hợp tốt nhất: Tu Chân Né Tránh Cao, Tu Chân Khống Sủng	Physical Attack Pet - Agile. Traits: High Piercing Attack. Signature Skills: Maiden's Charm (% chance to absorb Magic Damage). A forest-dwelling Little Fairy who always appears when her master is in danger.\rBest Match: High-Evasion Cultivator, Pet-Control Cultivator
+T	Thiên Ác Ma	Sky Demon
+T	Pet tấn công vật lý nhạy bén;Đặc trưng: Tấn Công Xuyên Thích Cao. Skill tiêu biểu: Khoái Công (Skill Xuyên Thích gần-tự động, thêm skill phong ấn, hiệu quả cấm nói), tấn công trên không (Tấn công kẻ địch có lượng máu cao nhất, giảm Miễn Sát Thương, Phản Kích, thêm hiệu quả Mất Máu), Ác Ma Thiên Không, tiêu diệt mọi thứ trên mặt đất.\rKết hợp tốt nhất: Tu Chân Né Tránh Cao, Tu Chân Khống Sủng	Physical Attack Pet - Agile. Traits: High Piercing Attack. Signature Skills: Swift Strike (Auto melee Pierce skill that seals skills and applies Silence), Aerial Strike (Attacks the highest-HP enemy, lowers Damage Reduction and Counter, inflicts Bleed). A Sky Demon that destroys everything on the ground.\rBest Match: High-Evasion Cultivator, Pet-Control Cultivator
+T	Pet Phòng Thủ MP-Nhạy Bén; Đặc trưng: Ma Thủ Cao. Skill tiêu biểu: Băng Sương Giáp (Tăng Lực Chống Ma Pháp), Nguyên Tố đến từ thế giới băng tuyết, có thể đóng băng thế giới.\rKết hợp tốt nhất: các nghề.	Magic Defense Pet - Agile. Traits: High Magic Defense. Signature Skills: Frost Armor (Boosts Magic Resistance). An Elemental from the ice world capable of freezing the earth.\rBest Match: All classes.
+T	Miêu Nữ Khả Ái	Cute Cat Girl
+T	Linh Nha Lợi Trảo	Sharp Fangs & Claws
+T	Pet tấn công vật lý nhạy bén;Đặc trưng: Tấn Công Xuyên Thích Cao, tốc độ ra tay cao. Skill tiêu biểu: Tán Hồn Trảo (Địch bị giảm Chém, Chống Đâm, tăng trạng thái Mất Máu).\nKết hợp tốt nhất	Physical Attack Pet - Agile. Traits: High Piercing Attack, high attack speed. Signature Skills: Soul-Scatter Claw (Lowers enemy Slash & Pierce Defense and inflicts Bleed).\nBest Match
+T	Pet Phòng Thủ Vật Lý-Nhạy Bén; Đặc trưng: Chém cao, Chống Đâm. Skill tiêu biểu: Kim Cang Bất Hoại (Tự tăng Chống Chém, Phản Kích, Miễn Giảm Sát Thương), Bạt Khoái Hỗ Trợ (Có thể chịu tất cả tấn công thay chủ nhân, tăng Miễn Giảm Sát Thương, hồi Sinh Mệnh).\nKết hợp tốt nhất: Chiến sĩ Bạo Lực, Hiền Giả...	Physical Defense Pet - Agile. Traits: High Slash, Pierce Defense. Signature Skills: Adamant Body (Boosts own Slash Defense, Counter, and Damage Reduction), Swift Guard (Takes all attacks for master, boosts Damage Reduction, restores HP).\nBest Match: Damage Warrior, Sage...
+T	Manh Miêu	Cute Cat
+T	sinh dễ thương	Born Adorable
+T	Pet tấn công vật lý nhạy bén;Đặc trưng: Lực Đâm bình thường. Skill tiêu biểu: Mãnh Thiểm Quang (Tấn công Phù Chú địch theo hình chữ thập, giảm Đỡ Đòn, Phản Kích, Chính Xác), Tán Hồn Trảo (Khiến mục tiêu bị giảm Chém, Chống Đâm, thêm hiệu quả Mất Máu).\nKết hợp tốt nhất	Physical Attack Pet - Agile. Traits: Average Pierce Power. Signature Skills: Fierce Flash (Cross-area Talisman attack reducing Block, Counter, and Accuracy), Soul-Scatter Claw (Lowers target Slash & Pierce Defense and inflicts Bleed).\nBest Match
+T	Ưng Vương	Eagle King
+T	Pet tấn công vật lý nhạy bén;Đặc trưng: Tấn Công Xuyên Thích Cao, tốc độ ra tay cao. Skill tiêu biểu: Đánh Lén (Khiến kẻ địch có Sinh Mệnh lớn nhất giảm Phản Kích, tốc độ ra đòn, kháng trạng thái), đánh sau lưng (Sát thương địch theo %, tăng hiệu quả mất máu).\nKết hợp tốt nhất	Physical Attack Pet - Agile. Traits: High Piercing Attack, high attack speed. Signature Skills: Ambush (Lowers highest-HP enemy's Counter, attack speed, and status resistance), Backstab (Deals % HP damage and inflicts Bleed).\nBest Match
+T	Hắc Miêu Nữ	Black Cat Girl
+T	Vua của đêm	Ruler of the Night
+T	Pet tấn công vật lý nhạy bén;Đặc trưng: Tấn Công Xuyên Thích Cao, tốc độ ra tay cao. Skill tiêu biểu: Dạ Nhãn (Tự tăng trạng thái Ảo Ảnh), Dạ Trảo Sát (Tấn công Định Thân địch, giảm kháng trạng thái).\nKết hợp tốt nhất	Physical Attack Pet - Agile. Traits: High Piercing Attack, high attack speed. Signature Skills: Night Eye (Grants self Illusion state), Night Claw Kill (Attacks and Immobilizes enemy, lowers status resistance).\nBest Match
+T	Pet tấn công vật lý nhạy bén;Đặc trưng: Tấn Công Xuyên Thích Cao, tốc độ ra tay cao. Skill tiêu biểu: Thương Tâm Tiễn (skill tự động tấn công Đâm tầm xa), Liệt Hỏa Tiễn (Tỷ lệ Trừ HP chủ động skill tấn công Ma Pháp), Sương Tiễn (skill tấn công Định Thân Đâm tầm xa).\nKết hợp tốt nhất	Physical Attack Pet - Agile. Traits: High Piercing Attack, high attack speed. Signature Skills: Heartbreak Arrow (Auto ranged Pierce attack), Blazing Arrow (Active Magic attack deducting % HP), Frost Arrow (Ranged Pierce attack with Immobilize).\nBest Match
+T	Hồng Miêu Nữ	Red Cat Girl
+T	Pet tấn công vật lý nhạy bén;Đặc trưng: Tấn Công Xuyên Thích Cao, tốc độ ra tay cao. Skill tiêu biểu: Hồng Nhan (Khiến địch trong phạm vi hình chữ thập giảm Chính Xác, Chính Xác cưỡng chế cơ bản, Chính Xác Ma Pháp), Dạ Hành Giả (Tăng tốc độ ra đòn, Cảm Nhận).\nKết hợp tốt nhất	Physical Attack Pet - Agile. Traits: High Piercing Attack, high attack speed. Signature Skills: Crimson Beauty (Reduces enemy Accuracy, Forced Hit, and Magic Accuracy in a cross area), Nightwalker (Boosts attack speed and Perception).\nBest Match
+T	Quỷ Thần	Demon God
+T	Pet Bổ Trợ Phòng Thủ-Dũng Mãnh; Đặc trưng: HP Cao, Lực Phòng Cao. Skill tiêu biểu: Bất Tử Chú (Mang hiệu quả Tâm Bất Tử cho pet và chủ nhân), Hoàn Hồn Chú (Hồi sinh rồi hồi pháp lực thể lực cho chủ nhân), pet loại phụ trợ, giúp chủ nhân ngã xuống sẽ đứng lên lại chiến đấu.\nKết hợp tốt nhất	Support/Defense Pet - Brave. Traits: High HP, high Defense. Signature Skills: Undying Mantra (Grants Undying Spirit to pet and master), Soul-Reviving Mantra (Revives master and restores MP and Stamina). A support pet that gets its fallen master back into battle.\nBest Match
+T	Cung Linh Ảo Ảnh	Phantom Bow Spirit
+T	Pet tấn công vật lý nhạy bén;Đặc trưng: Tấn Công Xuyên Thích Cao, tốc độ ra tay cao, Thiên-Ảo Ảnh. Skill tiêu biểu: Thương Tâm Tiễn (skill tự động tấn công Đâm tầm xa), Liệt Hỏa Tiễn (Tỷ lệ Trừ HP chủ động skill tấn công Ma Pháp), Sương Tiễn (skill tấn công Định Thân Đâm tầm xa), trạng thái Ảo Ảnh trực tiếp bỏ qua skill quần thể tự động tăng tỷ lệ tồn tại, skill chủ động có thể lãnh ngộ skill Định Thân và tỷ lệ Trừ HP, cho dù sát thương hoặc khống chế đều rất xứng đáng.\rKết hợp tốt nhất: nghề Chiến Sĩ, Hiệp Khách, Hiền Giả v.v.	Physical Attack Pet - Agile. Traits: High Piercing Attack, high attack speed, Innate: Illusion. Signature Skills: Heartbreak Arrow (Auto ranged Pierce attack), Blazing Arrow (Active Magic attack deducting % HP), Frost Arrow (Ranged Pierce attack with Immobilize). Illusion bypasses auto AoE skills to boost survivability, while active skills learn Immobilize and % HP drain—well worth it for damage or control.\rBest Match: Warrior, Knight-Errant, Sage, etc.
+T	Thiên Sứ Cáo Mệnh	Doom Angel
+T	Pet tấn công vật lý nhạy bén;Đặc trưng: Tấn Công Xuyên Thích Cao, Thiên-Cải Tử. Skill tiêu biểu: Đánh Lén (Skill Xuyên Thích gần-tự động, giảm phản kích, điểm kháng trạng thái, tốc độ ra tay của kẻ địch có HP cao nhất), thiên sứ khi tử vong trong chiến đấu cũng hồi sinh 1 lần rồi hồi HP.\rKết hợp tốt nhất: các nghề	Physical Attack Pet - Agile. Traits: High Piercing Attack, Innate: Rebirth. Signature Skills: Ambush (Auto melee Pierce skill reducing the highest-HP enemy's Counter, status resistance, and attack speed). When this angel dies in battle, it revives once and restores HP.\rBest Match: All classes
+T	móng vuốt(Lv 1)	Claws(Lv 1)
+T	Lĩnh Hội-Cách Tư Duy(Lv 1)	Comprehend: Mindset(Lv 1)
+T	Không Trung Bộ Lạp(Lv 1)	Aerial Capture(Lv 1)
+T	Tập Kích Sau Lưng(Lv 1)	Back Ambush(Lv 1)
+T	Ngầm Tập Kích(Lv 1)	Stealth Ambush(Lv 1)
+T	Khithăngcấpcócơhộithăngcấpkĩnăng	Leveling up has a chance to upgrade skills
+T	sinh nhỏ(Lv 1)	Born Tiny(Lv 1)
+T	Thiên Sinh Mị Lực(Lv 1)	Natural Charm(Lv 1)
+T	Dạ Hành Giả(Lv 1)	Nightwalker(Lv 1)
+T	Lĩnh Hội-Cách Đỡ Đòn(Lv 1)	Comprehend: Block (Lv 1)
+T	Tán Hồn Trảo(Lv 1)	Soul-Dispelling Claw (Lv 1)
+T	Hồng Nhan(Lv 1)	Fair Beauty (Lv 1)
+T	Hắc Dạ Trảo Sát	Dark Night Savage Claw
+T	Hắc Dạ Nhãn	Dark Night Eye
+T	Phần thưởng thành tựu tích lũy nạp 4000 Đồng, là thú cưỡi hợp thành cơ bản của Kinh Ngao Vương.	Reward for 4,000 VND cumulative top-up achievement; base fusion mount for Dread Mastiff King.
+T	Phần thưởng thành tựu tích lũy nạp 5000 Đồng, là thú cưỡi cơ bản hợp thành Rồng Cực Địa.	Reward for 5,000 VND cumulative top-up achievement; base fusion mount for Polar Dragon.
+T	Thú cưỡi cơ bản hợp thành Bạch Long Vương, càng nhiều skill thuộc tính hơn đề nghị xem Bạch Long Vương. Hiện có thể mua ở Tiệm Thời Hạn VIP.	Base fusion mount for White Dragon King. For more skill stats, check White Dragon King. Currently available in the VIP Limited Shop.
+T	Phi Mã	Pegasus
+T	Linh thú bay cao, có thể cường hóa tại Quảng Trường Tân Nguyệt	Soaring spirit beast; can be enhanced at Crescent Square.
+T	Một trong những Linh Thú của Cao Tường Thiên Tế, có thể hợp thành ra skill Thuần Thú Chiến, tăng lực chiến đấu pet.	One of the Soaring Sky Spirit Beasts; can fuse into the Beast Taming Battle skill to boost pet CP.
+T	Thú cưỡi cơ bản hợp thành Phi Long Chiến thanfhcos thể mua ở Tiệm Thời Hạn VIP hoặc đánh Viêm Đế có tỷ lệ rơi.	Base fusion mount for Battle Flying Dragon; can be bought in the VIP Limited Shop or dropped by Flame Emperor.
+T	Thiên Không Vương	Sky King
+T	So Tài Thiên Không tích điểm đổi vật phẩm, chuyên dụng Sân So Tài Thiên Không.	Earn points in Sky Arena to exchange for items; exclusive to Sky Arena.
+T	Ông Già Noel thường dùng	Santa’s favorite ride
+T	Thú cưỡi cơ bản hợp thành Xe Tuần Lộc Mỹ Lệ, càng nhiều skill thuộc tính hơn đề nghị xem Xe Tuần Lộc Mỹ Lệ.	Base fusion mount for Splendid Reindeer Sleigh. For more skill stats, check Splendid Reindeer Sleigh.
+T	Tọa kỵ được hợp thành từ tuần lộc Noel, có thể giám định ra 5 thuộc tính cơ bản và hợp thành kỹ năng phòng ngự cao cấp lên đến cấp 20.	Mount fused from Christmas Reindeer; can appraise 5 base stats and fuse advanced defense skills up to Lv 20.
+T	Tọa kỵ cơ bản của Hắc Hổ hợp thành, chi tiết hơn có thể xem ở Hắc Hổ. Dùng huy chương khiêu chiến sơ cấp có thể đổi.	Base fusion mount for Black Tiger; see Black Tiger for details. Exchangeable with Primary Challenge Medals.
+T	Tọa kỵ cơ bản của Bạch Hổ Thú, chi tiết hơn có thể xem ở Bạch Hổ Thú. Có thể vào thương thành mua trực tiếp.	Base fusion mount for White Tiger Beast; see White Tiger Beast for details. Available for direct purchase in the Shop.
+T	Thú hiếm lông trắng	Rare white-furred beast
+T	Được hợp thành từ Bạch Hổ, cũng chính là tọa kỵ cơ bản Vua Bách Thú. Có thể mua trực tiếp từ thương thành.	Fused from White Tiger, and also the base mount for King of Beasts. Available for direct purchase in the Shop.
+T	Thú cưỡi hợp thành từ Kinh Ngao, thú cưỡi có tỷ lệ giám định ra Sức Mạnh cao và Trí Lực cao.	Mount fused from Dread Mastiff; has a chance to appraise high Strength and Intelligence.
+T	Lông đen nhánh do cường hóa	Jet-black fur from enhancement
+T	Hàng người chơi bình dân phải có, cao nhất có thể hợp thành skill Chuyên Trọng Kích +20 để tăng Chí Mệnh, tỷ lệ Bạo Kích cho ngài.	A must-have for casual players; can fuse Heavy Strike Mastery +20 at max to boost your Crit and Crit Rate.
+T	Rồng có vảy dày, chống sát thương lớn	Thick-scaled dragon that resists heavy damage
+T	Thú cưỡi hợp thành từ Bạch Long Cực Địa, thú cưỡi cao cấp có thể hồi HP MP, vì khả năng tồn tại của ngài uống Định Tâm Hoàn.	Mount fused from White Dragon Pole; an advanced mount that restores HP and MP—take a Calming Pill for survival.
+T	Phần thưởng thành tựu tích lũy nạp 10000 Đồng, là thú cưỡi co bản hợp thành Thú Vực Sâu, nhiều skill hợp thành thuộc tín hơn đề nghị xem Thú Vực Sâu.	Reward for 10,000 VND cumulative top-up achievement; base fusion mount for Abyss Beast. For more fusion skill stats, check Abyss Beast.
+T	Ngân Nguyệt	Silver Moon
+T	/c00FF00Thú Cưỡi hợp thành từ Xe Tân Nguyệt./p	/c00FF00Mount fused from Crescent Carriage./p
+T	Tiếp Tế Chiến Trường+4Cấp	Battlefield Supply +4 Lv
+T	Thú cưỡi do Tân Nguyệt hợp thành, sau khi chiến đấu tự động hồi 15% HP và Pháp Lực.	Mount fused from Crescent; automatically restores 15% HP and MP after battle.
+T	Thú cưỡi do Ấu Long hợp thành, ngoài ra có thể đến Quảng Trường Tân Nguyệt hợp thành Long Kỵ truyền thuyết.	Mount fused from Baby Dragon; can also be fused into Legendary Dragon Knight at Crescent Square.
+T	Thuật Trường Sinh+15Cấp	Longevity Art +15 Lv
+T	Thú cưỡi do Vô Danh Kiếm hợp thành, có thể giám định ra giới hạn HP cao, tăng cao khả năng sinh tồn của ngài.	Mount fused from Nameless Sword; can appraise high Max HP to greatly boost your survivability.
+T	Tọa kỵ được hợp thành từ Khủng Thú, có thể giám định ra kỹ năng Lực Thống Ngự đạt cấp 20.	Mount fused from Dreadbeast; can appraise Leadership skill up to Lv 20.
+T	Thú Thanh Viêm	Azure Flame Beast
+T	Thần Thú truyền thống, có thể nhận Khiên Miễn Thương	Classic Sacred Beast; can grant a Damage Immunity Shield.
+T	Mở lễ bao có cơ hội nhận được, có thể giám định ra trạng thái hộ thuẫn miễn sát thương.	Chance to obtain from Gift Packs; can appraise a damage immunity shield status.
+T	Tiến hóa từ Thú Bạch Hổ	Evolved from White Tiger Beast
+T	Vua thú +1Cấp	Beast King +1 Lv
+T	Được hợp thành từ Bạch Hổ Thú và Vé tròn năm hoặc có được thông qua Lễ bao, sở hữu bản chất kĩ năng bị động Vương Bá Khí của Vua Bách Thú, nâng cao năng lực sinh tồn và chiến đấu của trân thú.	Fused from White Tiger Beast and Anniversary Ticket, or obtained from Gift Packs. Possesses King of Beasts’ passive Overlord Aura, boosting pet survivability and combat power.
+T	Phần thưởng thành tựu tích lũy nạp 9000 Đồng, tự động Thần Tốc Ảo Ảnh có thể tăng tốc độ ra tay và tăng trạng thái Ảo Ảnh cho ngài và pet.	Reward for 9,000 VND cumulative top-up achievement. Auto Godspeed Phantom boosts action speed and grants Phantom status to you and your pet.
+T	Long Hống+3Cấp	Dragon Roar +3 Lv
+T	Thú cưỡi truyền thuyết do Bạch Ấu Long hợp thành, cao nhất có thể giám định rồi tăng sao đến 6 lần tấn công	Legendary mount fused from Baby White Dragon; can appraise and Star Up to at most 6 Attack Counts.
+T	Sư Thứu Đột Kích+1Cấp	Griffin Assault +1 Lv
+T	Thú cưỡi tự có skill Griffin Đột Kích, có thể đánh đòn phủ đầu khiến địch hỗn loạn trên lượt tự động.	Mount with innate Griffin Assault skill; strikes preemptively and confuses enemies on the auto turn.
+T	Thú cưỡi cực địa của Người Thú	Polar mount of the Beastfolk
+T	Tọa Lang Băng Tức+1Cấp	Frost Wolf Breath +1 Lv
+T	Sói là động vật có tính quần cư cao, có thể giám định ra các loại vũ khí sát thương, hiệu quả bền tăng cao sát thương	Wolves are highly social pack animals; can appraise various weapon damage and durability stats to boost damage.
+T	Kiếm dài, có thể tiến hóa thành Phá Thiên và Long Vân	Longsword; can evolve into Skybreaker and Dragonscale.
+T	Bích Huyết Kiếm-Phá Thiên, thú cưỡi cơ bản hợp thành Bích Huyết Kiếm Long Văn, càng nhiều thuộc tính đề nghị xem Bích Huyết Kiếm-Phá Thiên, Bích Huyết Kiếm Long Văn. Mở Túi Quà Nạp Nhiều có tỷ lệ nhận được.	Jade Blood Sword - Skybreaker, base fusion mount for Jade Blood Sword - Dragonscale. Check both for more stats. Chance to obtain from Multi-Top-Up Gift Bag.
+T	Một trạng thái của kiếm dài sau khi mở phong ấn	A form of the longsword after unsealing
+T	Cùng Bích Huyết Kiếm-Long Văn là huynh đệ đều do Bích Huyết Kiếm hợp thành, Phá Thiên giúp chủ nhân sát thương phải chịu.	Sibling to Jade Blood Sword - Dragonscale, both fused from Jade Blood Sword; Skybreaker reduces damage taken by its master.
+T	Thú cưỡi truyền thuyết do Phi Long Chiến Đấu hợp thành, thú cưỡi có Phá Giáp cao và Sức Mạnh cao, skill cao nhất có thể hợp thành Lực Ngũ Hành +20.	Legendary mount fused from Battle Flying Dragon; features high Armor Pierce and Strength, and can fuse Five Elements Power up to +20.
+T	Có thể nhận từ Túi Quà Nạp Nhiều, cao nhất hợp thành skill Chuyên Thủ +20, giúp ngài trở thành Nhục Thuẫn.	Obtainable from Multi-Top-Up Gift Bag; can fuse Defense Mastery up to +20, turning you into a true Meat Shield.
+T	Quà nạp thẻ.	Top-up gift.
+T	Quốc bảo cute, có thể hợp thành skill tăng lực chiến đấu và lực sinh tồn pet, giúp ngài trở thành cao thủ cưỡi thú.	Cute national treasure; can fuse skills boosting pet CP and survivability, making you a master rider.
+T	Kiếm Bích Huyết-Long Văn	Jade Blood Sword - Dragonscale
+T	Một hình thái của kiếm dài sau khi mở phong ấn	A form of the longsword after unsealing
+T	Cùng Bích Huyết Kiếm-Long Văn là huynh đệ đều do Bích Huyết Kiếm hợp thành, Long Văn có thể tăng cao Sức Mạnh và Phá Giáp cho chủ nhân, giúp ngài phát triển hơn một bậc.	Sibling to Jade Blood Sword - Skybreaker, both fused from Jade Blood Sword; Dragonscale boosts its master’s Strength and Armor Pierce for next-level growth.
+T	Cùng Thiết Ma Tượng là thu cưỡi anh em, có thể giám định ra khả năng phòng thủ mạnh giảm sát thương.	Sibling mount to Iron Golem; can appraise strong defense to reduce damage.
+T	Thiên Mã	Heavenly Steed
+T	Linh thú bay cao, chưa vũ khí nào làm hại được nó.	Soaring spirit beast; no weapon has ever harmed it.
+T	Một trong những Linh Thú của Cao Tường Thiên Tế, có thể giám định ra tấn công Ma Pháp mạnh.	One of the Soaring Sky Spirit Beasts; can appraise powerful Magic Attack.
+T	Cùng Mộc Ma Tượng là thú cưỡi anh em, là thú cưỡi cơ bản hợp thành Xung Năng Thiết Ma Tượng, càng nhiều skill thuộc tính hơn đề nghị xem Xung Năng Thiết Ma Tượng.	Sibling mount to Wood Golem and base fusion mount for Energy-Charged Iron Golem. Check Energy-Charged Iron Golem for more skill stats.
+T	 Mở Túi Quà Nạp Nhiều có tỷ lệ nhận được, có thể giám định ra sát thương vũ khí cao và số lần tấn công, ngoài ra thú cưỡi tự động Dực Kiếm Cụ Phong có thể trừ điểm Pháp Lực và cấm nói đối phương.	 Chance to obtain from Multi-Top-Up Gift Bag; can appraise high weapon damage and Attack Count. Its auto Gale Wing Sword drains enemy MP and silences them.
+T	Tọa kỵ do Thiết Ma Tượng hợp thành, có thể giám định ra trạng thái hộ thuẫn miễn sát thương và kĩ năng  vũ khí ma pháp.	Mount fused from Iron Golem; can appraise a damage immunity shield status and magic weapon skills.
+T	Nạp lần đầu	First Top-Up
+T	Ấn Tượng!	Impressive!
+T	1 lần chiến thắng	1 Victory
+T	Thêm 10 bạn	Add 10 Friends
+T	Tải 1 bức hình	Upload 1 Photo
+T	Hình được 5 bình luận	5 Photo Comments
+T	Cống hiến quốc gia đạt 100	Reach 100 Nation Contribution
+T	Có 5 người yêu thầm bạn.	Have 5 secret admirers.
+T	Hạ 100 quái	Slay 100 Monsters
+T	Chiến đấu và hạ quái vật	Fight and defeat monsters
+T	Khảm 50 viên bảo thạch	Inlay 50 Gems
+T	Toàn bộ trang bị khóa khảm nạm đạt 50 viên bảo thạch	Total bound gear inlaid with 50 gems
+T	Khảm 100 viên bảo thạch	Inlay 100 Gems
+T	Toàn bộ trang bị khóa khảm nạm đạt 100 viên bảo thạch	Total bound gear inlaid with 100 gems
+T	Trang bị đơn khảm 3 viên bảo thạch	Inlay 3 Gems in Single Gear
+T	Trang bị đơn khóa khảm nạm 3 viên bảo thạch	Single bound gear inlaid with 3 gems
+T	Trang bị đơn khảm 7 viên bảo thạch	Inlay 7 Gems in Single Gear
+T	Trang bị đơn khóa khảm nạm 7 viên bảo thạch	Single bound gear inlaid with 7 gems
+T	Có 1000 Vàng	Have 1,000 Gold
+T	Giao dịch với người chơi khác hoặc nạp tiền sẽ nhận được Vàng.	Trade with other players or top up to earn Gold.
+T	Có 1000 Kim Diệp	Have 1,000 Gold Leaves
+T	Nạp tiền hoặc làm nhiệm vụ để nhận Kim Diệp, không thể giao dịch.	Top up or complete quests to earn Gold Leaves; non-tradable.
+T	Hạ 500 quái	Slay 500 Monsters
+T	Phát triển giao dịch	Develop Trade
+T	Bạo động	Riot
+T	Đám tù nhân trong ngục nghe xúi giục có ý bạo động, phải mau trấn áp. Trấn áp bạo động không dễ đâu!	The prisoners are incited to riot—suppress them quickly! Quelling a riot won’t be easy!
+T	Thiện chiến	Warlike
+T	Quanh thành nhiều quái vật, gần đây có 1 quái vật hùng mạnh định dẫn thuộc hạ tấn công thành. Những ai chưa trải quả thử thách sinh tồn, khó đảm đương được việc này.	Monsters lurk around the city; a powerful one plans to lead its minions in an attack. Only those who have survived harsh trials can handle this.
+T	Xử lý tranh chấp của Thương Nhân	Resolve Merchant Dispute
+T	Sau khi tuyên bố thành trì độc lập, nhiều Thương Nhân vào thành. Một số Thương Nhân xảy ra tranh chấp, vũ lực sẽ không thể giải quyết vấn đề	After declaring city independence, many merchants arrived, and disputes broke out among them. Force won’t solve this problem.
+T	Gián điệp	Spy
+T	Trong thành có gián điệp của địch, tên này rất xảo quyệt, lần nào truy bắt hắn cũng trốn thoát. Xem ra cần một ngời thông minh đối phó với hắn	An enemy spy is in the city—crafty enough to slip away every time we pursue him. Looks like it’ll take a sharp mind to deal with him.
+T	Thành có quy mô nhất định rồi, nhưng còn thiếu cửa hàng, mua đồ rất bất tiện. Hãy thuyết phục các thương hội lớn vào thành. Việc đàm phán này nên cử ai đi đây?\n\nQuest Time: /c00ff0030 mins/p	The city has grown, but still lacks shops, making buying supplies inconvenient. Persuade major merchant guilds to move in. Who should we send to negotiate?\n\nQuest Time: /c00ff0030 mins/p
+T	TOP Nạp Thẻ	Top Recharge
+T	Trong ngày	Today
+T	Lịch sử	All-Time
+T	Mỗi tuần	Weekly
+T	TOP Thành Tựu	Top Achievement
+T	Vạn người mê	Heartthrob
+T	TOP Bảo Thạch	Top Gems
+T	TOP Chém	Top Slash
+T	TOP Đâm	Top Pierce
+T	TOP Ma Công	Top Magic Attack
+T	Tốc độ đánh	Attack Speed
+T	Sát Thương Vũ Khí	Weapon Damage
+T	TOP Chí Mạng	Top Crit
+T	TOP Phá Giáp	Top Armor Pierce
+T	TOP Sát Thương	Top Damage
+T	Chiến Đấu Thiên Không	Sky Battle
+T	TOP Thần Kì	Top Mythic
+T	XH Lực Chiến	CP Rank
+T	Thứ hạng	Rank
+T	Hạng 1	Rank 1
+T	Album của mi chưa kích hoạt, chụp hình tải lên và thông qua kiểm tra sẽ tự động kích hoạt	Your album is not activated yet. Upload a photo and pass review to activate it automatically.
+T	/cff0000【System】/pHiện số lớn nhất là 951, phần thưởng có thể nhiều người nhận, không rút được số lớn nhất hoặc số may mắn có thể tiếp tục thử vận may!	/cff0000[System]/p Current highest number is 951. Rewards can be claimed by multiple players; if you didn’t draw the highest or lucky number, keep trying your luck!
+T	/cff0000【System】/pĐã nhận đồ giám quái vật Cốt Chiến Sĩ	/cff0000[System]/p Obtained Monster Codex: Skeleton Warrior
+T	/cff0000【System】/pĐã nhận đồ giám quái vật Hành Thi	/cff0000[System]/p Obtained Monster Codex: Walking Corpse
+T	Mi đã liên tiếp đăng nhập 1 ngày, nhận thưởng:	You have logged in for 1 consecutive day, reward:
+T	Xe cưới	Wedding Carriage
+T	Thuật Gia Tốc+15Cấp	Haste +15 Lv
+T	Mi đã tích lũy 2 ngày đăng nhập, đây là phần thưởng đăng nhập của bạn, nhớ nhận nhé!	You have logged in for 2 cumulative days. Here is your login reward—be sure to claim it!
+T	Mi đã tích lũy 1 ngày đăng nhập, đây là phần thưởng đăng nhập của bạn, nhớ nhận nhé!	You have logged in for 1 cumulative day. Here is your login reward—be sure to claim it!
+T	Pháp Bào Tử Vụ x 1	Purple Mist Robe x 1
+T	Quyển Sửa Dã Ngoại x 1	Field Repair Scroll x 1
+T	/i00295/cc63be9Quyển Sửa Dã Ngoại/p x 1  /i02020100\nAuto-lock    Normal Item\nRestores the durability of currently equipped items.\n	/i00295/cc63be9Field Repair Scroll/p x 1  /i02020100\nAuto-lock    Normal Item\nRestores the durability of currently equipped items.\n
+T	Tập Khí Bạo Phát+3Cấp	Ki Gathering Burst +3 Lv
+T	Kẻ tự cao thần bí	Mysterious Egoist
+T	Chuyên Chú+18Cấp	Focus +18 Lv
+T	Bóng GS (Dark)	GS Shadow (Dark)
+T	Quyết định là ngươi vậy	I choose you!
+T	Cầu Bóng Tối+22Cấp	Shadow Orb +22 Lv
+T	Hỏa Luyện+11Cấp	Fire Mastery +11 Lv
+T	Mùa Đông Phẫn Nộ+21Cấp	Wrath of Winter +21 Lv
+T	Hỏa Luyện+10Cấp	Fire Mastery +10 Lv
+T	Tấm lòng biết ơn+16Cấp	Grateful Heart +16 Lv
+T	Cân Đẩu Vân◇Kẹo Bông Gòn	Somersault Cloud ◇ Cotton Candy
+T	Mang lại may mắn	Brings good luck
+T	Tinh Lưu Băng Hàn+22Cấp	Frost Starfall +22 Lv
+T	Tập Khí Bạo Phát+4Cấp	Ki Gathering Burst +4 Lv
+T	/i00141/ce5e5e5Trượng Hung Lang/p x 1  /i020201750\nUnlocked    Staff    /ce5e5e5Common/p\nAttack: 96~145       Magic Atk\n/c00ff00Magic Hit+73/p           \nRequirement: Lv 35/cff0000  44 Intelligence/p/cff0000  22 Wisdom/p\nDurability: 130/130\n	/i00141/ce5e5e5Fierce Wolf Staff/p x 1  /i020201750\nUnlocked    Staff    /ce5e5e5Common/p\nAttack: 96~145       Magic Atk\n/c00ff00Magic Hit+73/p           \nRequirement: Lv 35/cff0000  44 Intelligence/p/cff0000  22 Wisdom/p\nDurability: 130/130\n
+T	Sold successfully: \n/i00232/c4bf842Pháp Bào Tử Vụ/pX1\n/i00011/ce5e5e5Găng Tễ Nguyệt/pX1\n/i00141/ce5e5e5Trượng Hung Lang/pX1\n/i00141/ce5e5e5Trượng Hung Lang/pX1\n/i00122/c4bf842Thương Miên Long /pX1\nReceived: 13000 Copper	Sold successfully: \n/i00232/c4bf842Purple Mist Robe/pX1\n/i00011/ce5e5e5Clear Moon Gloves/pX1\n/i00141/ce5e5e5Fierce Wolf Staff/pX1\n/i00141/ce5e5e5Fierce Wolf Staff/pX1\n/i00122/c4bf842Slumbering Dragon Spear /pX1\nReceived: 13000 Copper
+T	<chery1046>Vừa khảm viên bảo thạch thứ 10!	<chery1046> has just socketed the 10th gem!
+T	Nữ chiến sĩ giỏi đánh xa, thể lực yếu	Female Warrior skilled at ranged combat, low Stamina
+T	Mở Đặt Quyền Vip	Activate VIP Privileges
+T	/i00074/cffa500Túi Quà VIP/p x 1  /i02020100\nAuto-lock    Normal Item\n/c00ff00Open directly/p           Requirement: Lv 15\nDaily login grants VIP Gift Pack; contents change according to events\n	/i00074/cffa500VIP Gift Pack/p x 1  /i02020100\nAuto-lock    Normal Item\n/c00ff00Open directly/p           Requirement: Lv 15\nDaily login grants VIP Gift Pack; contents change according to events\n
+T	/i00295/cc63be9Character EXP Ticket (30000)/p x 1\n/i00294/cffa500Pet EXP Ticket (30000)/p x 1\n/i00295/cc63be9Quyển Sửa Dã Ngoại/p x 1\n	/i00295/cc63be9Character EXP Ticket (30000)/p x 1\n/i00294/cffa500Pet EXP Ticket (30000)/p x 1\n/i00295/cc63be9Field Repair Scroll/p x 1\n
+T	Chỉ có chủ nhân của thành, mới có thể nhận nhiệm vụ ở đây.	Only the City Lord can accept quests here.
+T	Chỉ có chủ nhân của thành, đạt cấp 21, mới có thể nhận nhiệm vụ ở đây.	Only the City Lord at Lv 21 or above can accept quests here.
+T	Với thực lực lực hiện tại khó mà khiêu chiến với Yêu Vơng. Khi đạt/c00FF00cấp 26/p, nhiệm vụ Núi Nguyệt Nha sẽ mở ra giai đoạn mới.	With your current strength, it is hard to challenge the Demon King. At /c00FF00Lv 26/p, a new phase of the Crescent Mountain quest will unlock.
+T	Chỉ có chủ nhân của thành, và đạt cấp 22, mới có thể nhận nhiệm vụ này.	Only the City Lord who has reached Lv 22 can accept this quest.
+T	Tuy mi đã chặn được Đầu Lĩnh Sứ Đồ, nhưng phong ấn của /cff0000Mộng Yểm/p đang yếu đi. Chúng ta phải giúp Hiền Giả phong ấn lại. Khi đạt cấp 27, nhiệm vụ sẽ mở ra nội dung mới.	Though you stopped the Apostle Leader, /cff0000Nightmare/p's seal is weakening. We must help the Sage reseal it. At Lv 27, new quest content will unlock.
+T	Chỉ có chủ nhân của thành, và đạt cấp 23, mới có thể nhận nhiệm vụ này.	Only the City Lord who has reached Lv 23 can accept this quest.
+T	Cổ Thi trong Chủ Mộ Thất có thể hồi sinh. Khi chưa đủ thực lực chớ vội khiêu chiến. Đợi khi mi đạt cấp /c00FF0028/p hãy tới mạo hiểm.	The Ancient Corpse in the Main Burial Chamber can revive. Do not challenge it prematurely without enough strength. Wait until you reach Lv /c00FF0028/p to venture there.
+T	Nhiệm vụ Núi Nguyệt Nha đã mở tình tiết mới. Huyền Kiếm Khách tìm đồng minh mới giúp y lấy lại núi khoáng Nguyệt Nha. Hãy tới giúp y\n\n/cffff00Objective: /pComplete quest </cff0000Complete Crescent Mountain Intermediate Quest/p>\n/cffff00Reward:/pExp 1000  City Prosperity 500  City Military Power 500  \n	New plot unlocked in the Crescent Mountain quest. Mysterious Swordsman is seeking new allies to reclaim Crescent Mine Mountain. Go help him.\n\n/cffff00Objective: /pComplete quest </cff0000Complete Crescent Mountain Intermediate Quest/p>\n/cffff00Reward:/pExp 1000  City Prosperity 500  City Military Power 500  \n
+T	Loạt nhiệm vụ Rừng Tinh Linh đã mở tình tiết mới, giải quyết xong nhiệm vụ Cướp sẽ mở bản đồ và lộ tuyến nhiệm vụ mới, tộc Tinh Linh đang gặp nguy. Ác Ma xâm thực Trung Tâm Rừng. Tinh Linh có sức chiến đấu tốt, nếu chúng ta có được sự giúp đỡ của họ thành chúng ta sẽ càng mạnh. Hãy tới giúp họ giải quyết vấn đề.\n\n/cffff00Objective: /pComplete quest </cff0000Complete Intermediate Spirit Forest Quest/p>\n/cffff00Reward:/pExp 1000  City Prosperity 500  City Military Power 500  \n	New plot unlocked in the Spirit Forest quest series! Completing the Bandit quest opens a new map and questline. The Elf tribe is in peril as Demons invade the Forest Center. Elves are strong fighters—winning their aid will strengthen our city. Go help them!\n\n/cffff00Objective: /pComplete quest </cff0000Complete Intermediate Spirit Forest Quest/p>\n/cffff00Reward:/pExp 1000  City Prosperity 500  City Military Power 500  \n
+T	Hiện tại cấp của chúng ta đã đạt yêu cầu nhiệm vụ, mở ra tình tiết nhiệm vụ mới, nay có thể vào tầng 2 mộ địa, mau đi giải quyết vấn đề đi.\n\n/cffff00Objective: /pComplete quest </cff0000Complete Intermediate Sealed Tomb Quest/p>\n/cffff00Reward:/pExp 1000  City Prosperity 500  City Military Power 500  \n	Our level now meets the quest requirement, unlocking new quest content! You can now enter the tomb's 2nd floor—hurry and resolve the crisis.\n\n/cffff00Objective: /pComplete quest </cff0000Complete Intermediate Sealed Tomb Quest/p>\n/cffff00Reward:/pExp 1000  City Prosperity 500  City Military Power 500  \n
+T	Tử Sa đã tìm ra cửa vào Cổ Mộ Tầng 2, có đào mộ dẫn đường mi còn lo gì. Hãy tới cổ mộ thăm dò xem có thu hoạch gì không.\n\n/cffff00Objective: /pComplete quest </cff0000Hoàn thành nhiệm vụ Mộ Hán Vương trung cấp/p>\n/cffff00Reward:/pExp 1000  City Prosperity 500  City Military Power 500  \n	Zi Sha has found the entrance to Ancient Tomb 2F—with a Tomb Excavator guiding you, what is there to worry about? Explore the ancient tomb and see what you can find.\n\n/cffff00Objective: /pComplete quest </cff0000Complete Intermediate Han King's Tomb Quest/p>\n/cffff00Reward:/pExp 1000  City Prosperity 500  City Military Power 500  \n
+T	Summary: Tới Rừng Tinh Linh, giải quyết xong nhiệm vụ Cướp sẽ mở bản đồ và lộ tuyến nhiệm vụ mới. Giúp tộc Tinh Linh tiêu diệt Ác Ma. Hoàn thành nhiệm vụ hãy về bản đồ thành trả nhiệm vụ.	Summary: Go to Spirit Forest; clearing the Bandit quest unlocks a new map and questline. Help the Elf tribe defeat the Demons, then return to the city map to turn in the quest.
+T	Ha!/cffffffchery1046/pMay quá, từ /c42adf8Rương Phỉ Hồng Bí Mật/p mở được /cC63BE9Đồ Anh Linh/p cấp truyền thuyết, mọi người mau tới kiếm lì xì đi!	Ha! /cffffffchery1046/p was so lucky—opening a /c42adf8Secret Crimson Chest/p yielded Legendary /cC63BE9Heroic Spirit Gear/p! Hurry over and grab a Red Packet!
+T	Ha!/cffffffchery1046/pMay quá, từ /c42adf8Rương Phỉ Hồng Bí Mật/p mở được /cC63BE9Đồ Ma Tinh Nguyệt/p、/cC63BE9Đồ Minh Đấu Sĩ/p cấp truyền thuyết, mọi người mau tới kiếm lì xì đi!	Ha! /cffffffchery1046/p was so lucky—opening a /c42adf8Secret Crimson Chest/p yielded Legendary /cC63BE9Demon Star Moon Gear/p and /cC63BE9Specter Fighter Gear/p! Hurry over and grab a Red Packet!
+T	Ha!/cffffffchery1046/pMay quá, từ /c42adf8Rương Phỉ Hồng Bí Mật/p mở được /cC63BE9Đồ Ma Tinh Nguyệt/p cấp truyền thuyết, mọi người mau tới kiếm lì xì đi!	Ha! /cffffffchery1046/p was so lucky—opening a /c42adf8Secret Crimson Chest/p yielded Legendary /cC63BE9Demon Star Moon Gear/p! Hurry over and grab a Red Packet!
+T	Ha!/cffffffchery1046/pMay quá, từ /c42adf8Rương Phỉ Hồng Bí Mật/p mở được /cC63BE9Nhẫn Hồng Tinh Xung Kích/p cấp truyền thuyết, mọi người mau tới kiếm lì xì đi!	Ha! /cffffffchery1046/p was so lucky—opening a /c42adf8Secret Crimson Chest/p yielded Legendary /cC63BE9Red Star Impact Ring/p! Hurry over and grab a Red Packet!
+T	Ha!/cffffffchery1046/pMay quá, từ /c42adf8Rương Phỉ Hồng Bí Mật/p mở được /cC63BE9Đồ Minh Đấu Sĩ/p cấp truyền thuyết, mọi người mau tới kiếm lì xì đi!	Ha! /cffffffchery1046/p was so lucky—opening a /c42adf8Secret Crimson Chest/p yielded Legendary /cC63BE9Specter Fighter Gear/p! Hurry over and grab a Red Packet!
+T	Sự  kiện vấn đáp sẽ bắt đầu lúc 22:00, mau bổ sung kiến thức tham gia!	The Trivia Quiz event starts at 22:00—brush up on your knowledge and join!
+T	/cff0000Đao Lục Bì/p là ác ma biết thuật ẩn thân, hành tung của chúng ta đều bị chúng phát hiện. /c00ff00Raclette/p, cầm vũ khí tiêu diệt /cff0000Đao Lục Bì/p!	/cff0000Greenhide Blade/p are demons skilled in stealth; they've spotted all our movements. /c00ff00Raclette/p, grab your weapon and defeat /cff0000Greenhide Blade/p!
+T	Đao Lục Bì 	Greenhide Blade 
+T	Sold successfully: \n/i00361/ce5e5e5Bitten Meat/pX1\n/i00121/ce5e5e5Flying Feather Spear/pX1\n/i00151/ce5e5e5Wilderness Crossbow/pX1\n/i00021/ce5e5e5Ridge Mountain Spaulders/pX1\n/i00021/ce5e5e5Ridge Mountain Spaulders/pX1\n/i00091/ce5e5e5White Cliff Boots/pX1\n/i00241/ce5e5e5Kiếm Thất Tinh/pX1\n/i00021/ce5e5e5Ridge Mountain Spaulders/pX1\n/i00091/ce5e5e5Ủng Hắc Thiết/pX1\nReceived: 6760 Copper	Sold successfully: \n/i00361/ce5e5e5Bitten Meat/pX1\n/i00121/ce5e5e5Flying Feather Spear/pX1\n/i00151/ce5e5e5Wilderness Crossbow/pX1\n/i00021/ce5e5e5Ridge Mountain Spaulders/pX1\n/i00021/ce5e5e5Ridge Mountain Spaulders/pX1\n/i00091/ce5e5e5White Cliff Boots/pX1\n/i00241/ce5e5e5Seven Stars Sword/pX1\n/i00021/ce5e5e5Ridge Mountain Spaulders/pX1\n/i00091/ce5e5e5Black Iron Boots/pX1\nReceived: 6760 Copper
+T	Ủng Tụ Hải	Sea-Gathering Boots
+T	Không ngờ hôm nay ta có thể đối thoại với mi. /c00ff00Raclette/p, ngăn cản  y, không để /cff0000Lợi Nhẫn/p phá hoại trung tâm rừng.	I never expected to speak with you today. /c00ff00Raclette/p, stop him—don't let /cff0000Sharp Blade/p destroy the Forest Center.
+T	/cff0000Greenhide Blade/p does not belong in this lush green forest. Defeat /cff0000Greenhide Blade/p and don't let them plague the woods.\n\n/cffff00Objective: /pDemolish/cffff00Đao Lục Bì/p/cff00000/15/p\n/cffff00Reward:/pExp 3000  Silver1000  \n	/cff0000Greenhide Blade/p does not belong in this lush green forest. Defeat /cff0000Greenhide Blade/p and don't let them plague the woods.\n\n/cffff00Objective: /pDefeat /cffff00Greenhide Blade/p /cff00000/15/p\n/cffff00Reward:/pExp 3000  Silver1000  \n
+T	Defeat 15 /cff0000Greenhide Blade/p\n/cffff00Objective: /pDemolish/cffff00Đao Lục Bì/p/cff00000/15/p\nUse auto-pathfinding?	Defeat 15 /cff0000Greenhide Blade/p\n/cffff00Objective: /pDefeat /cffff00Greenhide Blade/p /cff00000/15/p\nUse auto-pathfinding?
+T	Không kháng cự nổi địch! Tác chiến quân đoàn thất bại.	Unable to hold back the enemy! Legion battle failed.
+T	Loạt nhiệm vụ Rừng Tinh Linh đã mở tình tiết mới, giải quyết xong nhiệm vụ Cướp sẽ mở bản đồ và lộ tuyến nhiệm vụ mới, tộc Tinh Linh đang gặp nguy. Ác Ma xâm thực Trung Tâm Rừng. Tinh Linh có sức chiến đấu tốt, nếu chúng ta có được sự giúp đỡ của họ thành chúng ta sẽ càng mạnh. Hãy tới giúp họ giải quyết vấn đề.\n(/cffff00Tới Rừng Tinh Linh, giải quyết xong nhiệm vụ Cướp sẽ mở bản đồ và lộ tuyến nhiệm vụ mới. Giúp tộc Tinh Linh tiêu diệt Ác Ma. Hoàn thành nhiệm vụ hãy về bản đồ thành trả nhiệm vụ./p)\n\n/cffff00Objective: /pComplete quest </c00ff00Complete Intermediate Spirit Forest Quest/p>\n/cffff00Reward:/pExp 1000  City Prosperity 500  City Military Power 500  \n	New plot unlocked in the Spirit Forest quest series! Completing the Bandit quest opens a new map and questline. The Elf tribe is in peril as Demons invade the Forest Center. Elves are strong fighters—winning their aid will strengthen our city. Go help them!\n(/cffff00Go to Spirit Forest; clearing the Bandit quest unlocks a new map and questline. Help the Elf tribe defeat the Demons, then return to the city map to turn in the quest./p)\n\n/cffff00Objective: /pComplete quest </c00ff00Complete Intermediate Spirit Forest Quest/p>\n/cffff00Reward:/pExp 1000  City Prosperity 500  City Military Power 500  \n
+T	Raclette(Male) Lv 41\nEastern Swordsman\nMap:  Trung Tâm Rừng\n	Raclette(Male) Lv 41\nEastern Swordsman\nMap:  Forest Center\n
+T	Tử Linh Xạ Thủ 	Undead Archer 
+T	I thought /cff0000Earth Spirit Demon/p was mindless, yet it knew how to set a trap for us. We can't die here—defeat /cff0000Earth Spirit Demon/p and get out.\n\n/cffff00Objective: /pDemolish/cffff00Địa Linh Ác Ma/p/cff00000/16/p\n/cffff00Reward:/pExp 5000  Silver4000  \n	I thought /cff0000Earth Spirit Demon/p was mindless, yet it knew how to set a trap for us. We can't die here—defeat /cff0000Earth Spirit Demon/p and get out.\n\n/cffff00Objective: /pDefeat /cffff00Earth Spirit Demon/p /cff00000/16/p\n/cffff00Reward:/pExp 5000  Silver4000  \n
+T	Defeat 16 /cff0000Earth Spirit Demon/p\n/cffff00Objective: /pDemolish/cffff00Địa Linh Ác Ma/p/cff00000/16/p\nUse auto-pathfinding?	Defeat 16 /cff0000Earth Spirit Demon/p\n/cffff00Objective: /pDefeat /cffff00Earth Spirit Demon/p /cff00000/16/p\nUse auto-pathfinding?
+T	Địa Linh Ác Ma 	Earth Spirit Demon 
+T	Let's get out of here quickly.\n/cffff00Done: /pDemolish/cffff00Tử Linh Xạ Thủ/p/cff000016/16/p\n/cffff00Reward:/pExp 4500  Silver4000  \n	Let's get out of here quickly.\n/cffff00Done: /pDefeat /cffff00Undead Archer/p /cff000016/16/p\n/cffff00Reward:/pExp 4500  Silver4000  \n
+T	Completed quest </cffff00Địa Linh Ác Ma/p>\nUse auto-pathfinding?	Completed quest </cffff00Earth Spirit Demon/p>\nUse auto-pathfinding?
+T	The Demons are growing stronger and bolder—we cannot delay any longer.\n/cffff00Done: /pDemolish/cffff00Địa Linh Ác Ma/p/cff000016/16/p\n/cffff00Reward:/pExp 5000  Silver4000  \n	The Demons are growing stronger and bolder—we cannot delay any longer.\n/cffff00Done: /pDefeat /cffff00Earth Spirit Demon/p /cff000016/16/p\n/cffff00Reward:/pExp 5000  Silver4000  \n
+T	Lad, không lâu nữa trung tâm sẽ thuộc về ta.\n/cffff00Done: /pDemolish/cffff00Winged Tribe/p/cff00009/9/p\n/cffff00Reward:/pExp 4500  Silver3000  \n	Lad, before long the center will be mine.\n/cffff00Done: /pDefeat /cffff00Winged Tribe/p /cff00009/9/p\n/cffff00Reward:/pExp 4500  Silver3000  \n
+T	Mũ Phược Long	Dragon-Binding Helm
+T	Mã Cát, thấy ta có mạnh không? 	Magi, see how strong I am? 
+T	Sức mạng của ta đang thiêu đốt!	My power is burning!
+T	Ta không thể thua	I cannot lose!
+T	I'll show you the most terrifying power in the world—all of you will die! (/cFFFF00/cff0000Sharp Blade/p glows crimson and begins channeling demonic magic. This is an Elite BOSS fight—combat starts immediately after dialogue, get ready!/p)\n\n/cffff00Objective: /pDemolish/cffff00Lợi Nhẫn Ma/p/cff00000/1/p\n/cffff00Reward:/pExp 6500  Silver3000  \n	I'll show you the most terrifying power in the world—all of you will die! (/cFFFF00/cff0000Sharp Blade/p glows crimson and begins channeling demonic magic. This is an Elite BOSS fight—combat starts immediately after dialogue, get ready!/p)\n\n/cffff00Objective: /pDefeat /cffff00Demon Sharp Blade/p /cff00000/1/p\n/cffff00Reward:/pExp 6500  Silver3000  \n
+T	Impossible... (/cFFFF00The demonic power inside Sharp Blade steadily drains away as he grows weaker and weaker./p)\n/cffff00Done: /pDemolish/cffff00Lợi Nhẫn Ma/p/cff00001/1/p\n/cffff00Reward:/pExp 6500  Silver3000  \n	Impossible... (/cFFFF00The demonic power inside Sharp Blade steadily drains away as he grows weaker and weaker./p)\n/cffff00Done: /pDefeat /cffff00Demon Sharp Blade/p /cff00001/1/p\n/cffff00Reward:/pExp 6500  Silver3000  \n
+T	/c00ff00Raclette/p, đa tạ mi. /cff0000Mã Cát/p, mãi mãi là chiến hữu tốt của mi.	/c00ff00Raclette/p, thank you. /cff0000Magi/p will always be your loyal comrade.
+T	Lợi Nhẫn Ma 	Demon Sharp Blade 
+T	Đai Cực Nguyên	Polar Origin Belt
+T	Even though Sharp Blade is dead, Demons still lurk in the forest. Help me eliminate the /cff0000Undead Archers/p and /cff0000Earth Spirit Demons/p.\n\n/cffff00Objective: /pDemolish/cffff00Tử Linh Xạ Thủ/p/cff00000/15/p\nDemolish/cffff00Địa Linh Ác Ma/p/cff00000/15/p\n/cffff00Reward:/pExp 6000  Silver6000  \n	Even though Sharp Blade is dead, Demons still lurk in the forest. Help me eliminate the /cff0000Undead Archers/p and /cff0000Earth Spirit Demons/p.\n\n/cffff00Objective: /pDefeat /cffff00Undead Archer/p /cff00000/15/p\nDefeat /cffff00Earth Spirit Demon/p /cff00000/15/p\n/cffff00Reward:/pExp 6000  Silver6000  \n
+T	Defeat 15 /cff0000Undead Archers/p and 15 /cff0000Earth Spirit Demons/p\n/cffff00Objective: /pDemolish/cffff00Tử Linh Xạ Thủ/p/cff00000/15/p\nDemolish/cffff00Địa Linh Ác Ma/p/cff00000/15/p\nUse auto-pathfinding?	Defeat 15 /cff0000Undead Archers/p and 15 /cff0000Earth Spirit Demons/p\n/cffff00Objective: /pDefeat /cffff00Undead Archer/p /cff00000/15/p\nDefeat /cffff00Earth Spirit Demon/p /cff00000/15/p\nUse auto-pathfinding?
+T	Găng Ám Thủy	Dark Water Gloves
+T	Wiping out the demon remnants won't be done in a day or two.\n/cffff00Done: /pDemolish/cffff00Tử Linh Xạ Thủ/p/cff000015/15/p\nDemolish/cffff00Địa Linh Ác Ma/p/cff000015/15/p\n/cffff00Reward:/pExp 6000  Silver6000  \n	Wiping out the demon remnants won't be done in a day or two.\n/cffff00Done: /pDefeat /cffff00Undead Archer/p /cff000015/15/p\nDefeat /cffff00Earth Spirit Demon/p /cff000015/15/p\n/cffff00Reward:/pExp 6000  Silver6000  \n
+T	Tộc Tinh Linh xuất hiện kẻ phản bội. Khi mi tới /c00FF00cấp 25/p, nhiệm vụ Rừng Tinh Linh sẽ mở ra giai đoạn mới.\n/cffff00Done: /pComplete quest </c00ff00Complete Intermediate Spirit Forest Quest/p>\n/cffff00Reward:/pExp 1000  City Prosperity 500  City Military Power 500  \n	A traitor has appeared in the Elf tribe. Once you reach /c00FF00Lv 25/p, a new phase of the Spirit Forest quest will unlock.\n/cffff00Done: /pComplete quest </c00ff00Complete Intermediate Spirit Forest Quest/p>\n/cffff00Reward:/pExp 1000  City Prosperity 500  City Military Power 500  \n
+T	Nhiệm vụ Rừng Tinh Linh cao cấp	Advanced Spirit Forest Quest
+T	Tới Rừng Tinh Linh, ngăn chặn Lợi Nhẫn.	Go to Spirit Forest and stop Sharp Blade.
+T	Nhiệm vụ Rừng Tinh Linh đã mở tình tiết mới, để có được sự tín nhiệm của tộc hãy giúp họ giải quyết vấn đề. Giờ chúng ta có thể ngăn chặn hành động của Lợi Nhẫn rồi	New plot unlocked in the Spirit Forest quest! To earn the tribe's trust, help them resolve their crisis. Now we can stop Sharp Blade's scheme.
+T	Chỉ có chủ nhân của thành, và đạt cấp 25, mới có thể nhận nhiệm vụ ở đây.	Only the City Lord who has reached Lv 25 can accept quests here.
+T	Loạt nhiệm vụ Rừng Tinh Linh đã kết thúc, giành được sự tín nhiệm của tộc Tinh Linh.	The Spirit Forest quest series is complete, earning the trust of the Elf tribe.
+T	Nhiệm vụ Núi Nguyệt Nha cao cấp	Advanced Crescent Mountain Quest
+T	Tới Núi Nguyệt Nha, đánh bại Yêu Vương!	Go to Crescent Mountain and defeat the Demon King!
+T	Loạt nhiệm vụ Núi Nguyệt Nha đã mở ra tình tiết mới. Hãy cùng đồng đội tập trung tại Núi Nguyệt Nha chiến đấu với Yêu Vương.	New plot unlocked in the Crescent Mountain quest series. Rally with your allies at Crescent Mountain to battle the Demon King.
+T	Chỉ có chủ nhân của thành, và đạt cấp 26 mới có thể nhận nhiệm vụ ở đây.	Only the City Lord who has reached Lv 26 can accept quests here.
+T	Tới Núi Nguyệt Nha, Đánh bại Yêu Vương!	Go to Crescent Mountain and Defeat the Demon King!
+T	Loạt nhiệm vụ Núi Nguyệt Nha đã kết thúc. Mi được người dân Tân Nguyệt Trấn tin tưởng, họ sẽ trở thành chiến lực của chúng ta.	The Crescent Mountain quest series is complete. You have earned the trust of Crescent Town's people; they will join our forces.
+T	Nhiệm vụ Mộ Phong Ân cấp cao	Advanced Sealed Tomb Quest
+T	Mau tới Mộ Phong Ấn giải quyết mọi nhiệm vụ.	Hurry to Sealed Tomb and complete all quests.
+T	Hiện tại chúng ta đã đạt yêu cầu nhiệm vụ, và đã mở tình tiết nhiệm vụ mới, có thể vào tầng 3 Cổ Mộ, mau đi giải quyết mọi vấn đề.	We now meet the quest requirements and have unlocked new plot content. You can enter Ancient Tomb 3F—hurry and resolve all issues.
+T	Chỉ có chủ thành và đạt cấp 27, mới có thể nhận nhiệm vụ này.	Only the City Lord who has reached Lv 27 can accept this quest.
+T	Mộng Yểm đã bị loại bỏ. Mục Sư cũng trở thành chiến lực của chúng ta.	Nightmare has been eliminated. The Priests have also joined our forces.
+T	Nhiệm vụ Mộ Hán Vương cao cấp	Advanced Han King's Tomb Quest
+T	Thông qua Trạm Phi Hành tới Tân Nguyệt Trấn, nói chuyện với bộ khoái. Y có cách vào Mộ Hán Vương. Vào Chủ Mộ Thất hoàn thành nhiệm vụ cấp cao	Travel via Flight Station to Crescent Town and speak with the Constable. He knows how to enter Han King's Tomb. Enter the Main Burial Chamber and complete the advanced quest.
+T	Mi đã đủ thực lực khiêu chiến Cổ Thi Hán Vương. Hãy tới Mộ Hán Vương đi	You are now strong enough to challenge the Ancient Han King Corpse. Head to Han King's Tomb.
+T	Chỉ có chủ thành và đạt cấp 28, mới có thể nhận nhiệm vụ này.	Only the City Lord who has reached Lv 28 can accept this quest.
+T	Đào Mộ đã giao toàn bộ bảo vật cho thành chúng ta. Tiền rất cần để phát triển thành	The Tomb Excavators have handed all the treasures over to our city. Funds are vital for city development.
+T	<chery1046>Vừa khảm viên bảo thạch thứ 11!	<chery1046> has just socketed the 11th gem!
+T	Hiện số lớn nhất là 994, phần thưởng có thể nhiều người nhận, không rút được số lớn nhất hoặc số may mắn có thể tiếp tục thử vận may!	Current highest number is 994. Rewards can be claimed by multiple players—if you didn't draw the highest or lucky number, keep trying your luck!
+T	<chery1046>Vừa khảm viên bảo thạch thứ 12!	<chery1046> has just socketed the 12th gem!
+T	DefeatSói Tuyết	Defeat Snow Wolf
+T	/cffff00Objective: /pDefeat/cffff00Sói Tuyết/p/cff00000/p/cff0000/1/p\nTới Đồng Tuyệt Vọng tìm và hạ Sói Tuyết\n/cffff00Reward:/pExp 4500  Leaves1  Silver1000  \n	/cffff00Objective: /pDefeat /cffff00Snow Wolf/p /cff00000/p/cff0000/1/p\nGo to Despair Plains to find and defeat Snow Wolf\n/cffff00Reward:/pExp 4500  Leaves1  Silver1000  \n
+T	Dùng tài nguyên dư thừa trong túi ghép thành vật phẩm cao cấp hơn, thông qua phương thức ghép nhận trang bị mạnh!	Combine surplus materials in your bag into higher-tier items to craft powerful gear through synthesis!
+T	Stage X.Ghép trang bị	Stage X. Gear Synthesis
+T	Stage XI.Quốc Chiến	Stage XI. Nation War
+T	Stage XII.Quái công thành	Stage XII. Monster Siege
+T	Stage XIII.Khai phá tiềm năng	Stage XIII. Unlock Potential
+T	Chiến lược chức nghiệp chưa mở	Class Strategy is not yet unlocked
