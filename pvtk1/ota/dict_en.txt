@@ -5713,7 +5713,6 @@ T	Tử Cấm Thành (Trung lập)	Forbidden City (Neutral)
 T	Núi Tử Vân (Nhiệm vụ cấp 40)	Purple Cloud Mtn (Lv 40 Quest)
 T	Sa Mạc Thất Hồn (Nhiệm vụ cấp 30)	Soul-Lost Desert (Lv 30 Quest)
 T	Maya (Thành Trung Lập)	Maya (Neutral City)
-
 T	Hoàn thành xong tới chỗ ta lĩnh thưởng	Once done, return to me to claim rewards
 T	Mau tới giúp đi!!! Hạ 20 Tà Thích Khách.	Hurry and help!!! Slay 20 Evil Assassins.
 T	Tiểu Ác Ma rất hung dữ, hãy cẩn thận!	Imps are very fierce, be careful!
@@ -11840,3 +11839,588 @@ T	Stage XI.Quốc Chiến	Stage XI. Nation War
 T	Stage XII.Quái công thành	Stage XII. Monster Siege
 T	Stage XIII.Khai phá tiềm năng	Stage XIII. Unlock Potential
 T	Chiến lược chức nghiệp chưa mở	Class Strategy is not yet unlocked
+T	Pet Phòng Thủ Vật Lý-Dũng Mãnh; Đặc trưng: HP cao, Vật Phòng Cao. Skill tiêu biểu: Dũng Vô Cực (Có tỉ lệ đỡ Lực Đâm thay chủ), Cổ Đại Giáp (tăng Chém, Đâm, Lực Chống Ma Pháp), tuân thủ Kỵ Sĩ Đạo của bản thân, không coi tất cả những người bảo vệ mình là quan trọng.	Physical Defense Pet - Brave. Traits: High HP, high Physical Defense. Signature Skills: Endless Valor (Chance to block Pierce damage for master), Ancient Armor (Boosts Slash, Pierce, and Magic Resistance). Follows its own Chivalry, valuing those it protects above all.
+T	Kết hợp tốt nhất:các nghề	Best Match: All classes
+T	Khống Sủng	Pet Control
+T	Lĩnh Hội-Dũng Vô Cực	Comprehend: Endless Valor
+T	Hủy Đả Kích	Ruin Strike
+T	Tự Bạo Tẩu	Self-Berserk
+T	Bạo Tẩu	Berserk
+T	Đại Tảo Trừ	Great Sweep
+T	Hộ Chủ (Đâm)(Lv 1)	Protect Master (Pierce)(Lv 1)
+T	Hủy Đả Kích(Lv 1)	Ruin Strike(Lv 1)
+T	Bạo Tẩu(Lv 1)	Berserk(Lv 1)
+T	Đại Tảo Trừ(Lv 1)	Great Sweep(Lv 1)
+T	thái độ bất khả chiến bại(Lv 1)	Invincible Stance(Lv 1)
+T	Lĩnh Hội-Dũng Vô Cực(Lv 1)	Comprehend: Endless Valor(Lv 1)
+T	Tự Bạo Tẩu(Lv 1)	Self-Berserk(Lv 1)
+T	/cffff00Tự Bạo Tẩu/p (Lv 1)    Auto\nSelf    Blessing\n/c00ff00Max HP Recovery +1%,Invincible\n/p/c00ff00Crit Rate+100/p   /c00ff00\nAtk Speed+200\n/pLasts 2 rounds \nSkill consumed:  400 MP\n　\n	/cffff00Self-Berserk/p (Lv 1)    Auto\nSelf    Blessing\n/c00ff00Max HP Recovery +1%,Invincible\n/p/c00ff00Crit Rate+100/p   /c00ff00\nAtk Speed+200\n/pLasts 2 rounds \nSkill consumed:  400 MP\n　\n
+T	/cffff00Hủy Đả Kích/p (Lv 1)    Active\nEnemy Cross    Melee Slash\n/c00ff00Target Counter-270\n/p/c00ff00Target Block-270\n/p/c00ff00Target DMG Immunity-270\n/pAttacks: +1       \nSkill consumed:  65 MP\n　\n	/cffff00Ruin Strike/p (Lv 1)    Active\nEnemy Cross    Melee Slash\n/c00ff00Target Counter-270\n/p/c00ff00Target Block-270\n/p/c00ff00Target DMG Immunity-270\n/pAttacks: +1       \nSkill consumed:  65 MP\n　\n
+T	/cffff00Bạo Tẩu/p (Lv 1)    Active\nSelf    Blessing\n/c00ff00Max HP Recovery +1%,Invincible\n/p/c00ff00Crit Rate+100/p   /c00ff00\nAtk Speed+200\n/pLasts 2 rounds \nSkill consumed:  400 MP\n　\n	/cffff00Berserk/p (Lv 1)    Active\nSelf    Blessing\n/c00ff00Max HP Recovery +1%,Invincible\n/p/c00ff00Crit Rate+100/p   /c00ff00\nAtk Speed+200\n/pLasts 2 rounds \nSkill consumed:  400 MP\n　\n
+T	/cffff00Đại Tảo Trừ/p (Lv 1)    Active\n2 Enemies (Front-Back)    Melee Slash\n/c00ff00Clear TargetBuffStatus\n/p/c00ff00DMG Reduction-50,Silence\n/p/c00ff00Target Counter-310\n/pLasts 2 rounds Attacks: +1\nSkill consumed:  180 MP\nIgnore all defenses!\n	/cffff00Great Sweep/p (Lv 1)    Active\n2 Enemies (Front-Back)    Melee Slash\n/c00ff00Clear TargetBuffStatus\n/p/c00ff00DMG Reduction-50,Silence\n/p/c00ff00Target Counter-310\n/pLasts 2 rounds Attacks: +1\nSkill consumed:  180 MP\nIgnore all defenses!\n
+T	Đặc trưng: Ma Thủ Cao, binh quân Lực Chống Đâm Chém. Skill tiêu biểu: Hồi Sinh Chú (Mang hiệu quả hồi sinh cho pet và chủ nhân), Hoàn Hồn Chú (Hồi sinh rồi hồi pháp lực thể lực cho chủ nhân), pet loại phụ trợ, giúp chủ nhân ngã xuống sẽ đứng lên lại chiến đấu.\rKết hợp tốt nhất: nghề Chiến Sĩ, Hiệp Khách, Hiền Giả v.v.	Traits: High Magic Defense, balanced Slash & Pierce Defense. Signature Skills: Revival Mantra (Grants revival effect to pet and master), Soul-Reviving Mantra (Revives master and restores MP and Stamina). A support pet that gets its fallen master back into battle.\rBest Match: Warrior, Knight-Errant, Sage, etc.
+T	Lĩnh Hội-Chiêu Lôi	Comprehend: Thunder Summon
+T	Lĩnh Hội-Nữ Thần Ca	Comprehend: Goddess's Song
+T	Lĩnh Hội-Nhiên Thiêu	Comprehend: Burn
+T	Lĩnh Hội-Liệt Viêm	Comprehend: Blazing Flame
+T	Pet Bổ Trợ Phòng Thủ MP-Duệ Trí; Đặc trưng: Ma Thủ Cao, hiệu quả giảm phòng thủ skill tự động rõ rệt. Skill tiêu biểu: Thủ Băng Hoại (Skill lv9 sẽ khiến địch trong hình chữ thập giảm 50% cỉa Chống Chém, Chống Đâm, Chống Ma Pháp, có hiệu quả rõ rệt với quái BOSS có HP, phòng thủ, hồi phục cao), Hồi Phục Tự Nhiên (Lv9 Hồi HP tối đa 9%, Pháp Lực hồi tối đa 9%), pet loại phụ trợ	Support/Magic Defense Pet - Wise. Traits: High Magic Defense, strong auto-skill defense-reduction effect. Signature Skills: Defense Collapse (At Lv9, reduces enemies' Slash, Pierce, and Magic Resistance by 50% in a cross area; highly effective against high-HP, high-DEF, high-regen BOSSes), Natural Recovery (At Lv9, restores 9% Max HP and 9% Max MP). Support-type pet.
+T	Kết hợp tốt nhất: nghề Chiến Sĩ.	Best Match: Warrior.
+T	Long Cực Địa, thú cưỡi cao cấp có thể hồi HP MP, vì khả năng tồn tại của ngài uống Định Tâm Hoàn.	Dragon Pole, an advanced mount that restores HP and MP—take a Calming Pill for survival.
+T	Thập Tự Trảm(Lv 1)	Cross Slash(Lv 1)
+T	/cffff00Ma Năng Trảm/p (Lv 1)    Auto\n2 Enemies (Front-Back)    Melee Slash\n/c00ff00Target Counter-80\n/p/c00ff00DMG Reduction-10,Bleed\n/p/c00ff00Magic Hit-10/p    Lasts 2 rounds\nAttacks: +2       \nSkill consumed:  200 MP\n　\n	/cffff00Mana Slash/p (Lv 1)    Auto\n2 Enemies (Front-Back)    Melee Slash\n/c00ff00Target Counter-80\n/p/c00ff00DMG Reduction-10,Bleed\n/p/c00ff00Magic Hit-10/p    Lasts 2 rounds\nAttacks: +2       \nSkill consumed:  200 MP\n　\n
+T	/cffff00Kiếm Xuyên Tâm/p (Lv 1)    Auto\n2 Enemies (Front-Back)    Ranged Pierce\n/c00ff00Target DMG Immunity-80\n/p/c00ff00Block-30,Weaken\n/p/c00ff00Magic Hit-10/p    Lasts 2 rounds\nAttacks: +1       \nSkill consumed:  350 MP\n　\n	/cffff00Heart-Piercing Sword/p (Lv 1)    Auto\n2 Enemies (Front-Back)    Ranged Pierce\n/c00ff00Target DMG Immunity-80\n/p/c00ff00Block-30,Weaken\n/p/c00ff00Magic Hit-10/p    Lasts 2 rounds\nAttacks: +1       \nSkill consumed:  350 MP\n　\n
+T	Kiếm Xuyên Tâm(Lv 3)	Heart-Piercing Sword(Lv 3)
+T	/cffff00Kiếm Xuyên Tâm/p (Lv 3)    Auto\n2 Enemies (Front-Back)    Ranged Pierce\n/c00ff00Target DMG Immunity-120\n/p/c00ff00Block-90,Weaken\n/p/c00ff00Magic Hit-20/p    Lasts 2 rounds\nAttacks: +1       \nSkill consumed:  370 MP\n　\n	/cffff00Heart-Piercing Sword/p (Lv 3)    Auto\n2 Enemies (Front-Back)    Ranged Pierce\n/c00ff00Target DMG Immunity-120\n/p/c00ff00Block-90,Weaken\n/p/c00ff00Magic Hit-20/p    Lasts 2 rounds\nAttacks: +1       \nSkill consumed:  370 MP\n　\n
+T	/cffff00Lĩnh Hội-Cách Đỡ Đòn/p (Lv 1)    Passive\n/c00ff00Block+2%/p          /c00ff00\nDMG Reduction+10\n/p/c00ff00Block+10/p          \nWhile under this status, upon death you revive with 1 HP. Only takes effect once per battle.\n	/cffff00Comprehend: Block/p (Lv 1)    Passive\n/c00ff00Block+2%/p          /c00ff00\nDMG Reduction+10\n/p/c00ff00Block+10/p          \nWhile under this status, upon death you revive with 1 HP. Only takes effect once per battle.\n
+T	Đạn Tia Chớp	Lightning Bullet
+T	Đạn Chấn Động	Shock Bullet
+T	Đạn Tịnh Hóa	Purification Bullet
+T	Hồn Bất Tử	Immortal Soul
+T	Vương Khải	King's Armor
+T	Khế Ước Vĩnh Cửu	Eternal Pact
+T	Quần MJ	MJ Pants
+T	Mũ MJ	MJ Hat
+T	Đá Cường Hóa Tùy Táng	Funerary Enhancement Stone
+T	Hầu vương thiệt giả	Monkey King Clone
+T	Vương Khải(Lv 1)	King's Armor(Lv 1)
+T	Khế Ước Vĩnh Cửu(Lv 1)	Eternal Pact(Lv 1)
+T	Hồn Bất Tử(Lv 1)	Immortal Soul(Lv 1)
+T	/cffff00Hồn Bất Tử/p (Lv 1)    Auto\nSelf    Blessing\n/c00ff00HP Regen per turn+200\n/p/c00ff00MP Drain per turn+200\n/p/c00ff00HP+200,Undying Spirit\n/pLasts 2 rounds \nSkill consumed:  300 MP\n拥有这个状态时，死亡后会复活并剩下1点生命。一场战斗只能生效一次。\n	/cffff00Immortal Soul/p (Lv 1)    Auto\nSelf    Blessing\n/c00ff00HP Regen per turn+200\n/p/c00ff00MP Drain per turn+200\n/p/c00ff00HP+200,Undying Spirit\n/pLasts 2 rounds \nSkill consumed:  300 MP\nWhile under this status, upon death you revive with 1 HP. Only takes effect once per battle.\n
+T	/i00333/c42adf8{}Mảnh Vẫn Thạch/p/i00333/c42adf8{}Mảnh Vẫn Thạch/p/i00333/c42adf8{}Mảnh Vẫn Thạch/p	/i00333/c42adf8{}Meteorite Shard/p/i00333/c42adf8{}Meteorite Shard/p/i00333/c42adf8{}Meteorite Shard/p
+T	Đăng Thần Nộ Viêm	Lamp Spirit Wrathfire
+T	Ước-Phòng Băng Hoại	Pact: Defense Collapse
+T	Phần Hồn	Soul Burn
+T	Ước-Hồi Phục Tự Nhiên	Pact: Natural Recovery
+T	Đăng Linh Nộ	Lamp Spirit Wrath
+T	Đăng Thần Nộ Viêm(Lv 1)	Lamp Spirit Wrathfire(Lv 1)
+T	Ước-Hồi Phục Tự Nhiên(Lv 1)	Pact: Natural Recovery(Lv 1)
+T	Đăng Linh Nộ(Lv 1)	Lamp Spirit Wrath(Lv 1)
+T	Ước-Phòng Băng Hoại(Lv 1)	Pact: Defense Collapse(Lv 1)
+T	Phần Hồn(Lv 1)	Soul Burn(Lv 1)
+T	/cffff00Đăng Thần Nộ Viêm/p (Lv 1)    Active\nEnemy Cross    Magic Atk\n/c00ff00Max HP Reduction2%\n/p/c00ff00Skill BonusMagicHit+65\n/p/c00ff00Target Insight-270\n/pLasts 2 rounds \nSkill consumed:  400 MP\n　\n	/cffff00Lamp Spirit Wrathfire/p (Lv 1)    Active\nEnemy Cross    Magic Atk\n/c00ff00Max HP Reduction2%\n/p/c00ff00Skill BonusMagicHit+65\n/p/c00ff00Target Insight-270\n/pLasts 2 rounds \nSkill consumed:  400 MP\n　\n
+T	/cffff00Ước-Phòng Băng Hoại/p (Lv 1)    Auto\nEnemy Cross    Curse\n/c00ff00Slash Def-10%/p /c00ff00Pierce Def-10%/p\n/c00ff00Magic Def-10%\n/pLasts 1 rounds \nSkill consumed:  170 MP\n　\n	/cffff00Pact: Defense Collapse/p (Lv 1)    Auto\nEnemy Cross    Curse\n/c00ff00Slash Def-10%/p /c00ff00Pierce Def-10%/p\n/c00ff00Magic Def-10%\n/pLasts 1 rounds \nSkill consumed:  170 MP\n　\n
+T	/cffff00Phần Hồn/p (Lv 1)    Auto\n2 Enemies (Front-Back)    Magic Atk\n/c00ff00DMG Reduction-10\n/p/c00ff00HP-100,Dispel/p  Lasts 1 rounds\nSkill consumed:  400 MP\n　\n	/cffff00Soul Burn/p (Lv 1)    Auto\n2 Enemies (Front-Back)    Magic Atk\n/c00ff00DMG Reduction-10\n/p/c00ff00HP-100,Dispel/p  Lasts 1 rounds\nSkill consumed:  400 MP\n　\n
+T	Nhiệm vụ chưa được nhận hoặc không tồn tại.	Quest has not been accepted or does not exist.
+T	Rương Bí Bảo (Q2517)	Secret Treasure Chest (Q2517)
+T	/c00FF00cs61231_Hero/p!! Mi chính là /c00FF00người thần chọn/p. Muốn giết ta? Ta có chút lễ vật tặng mi, dám nhận không?\n\n/cffff00Objective: /pDemolish/cffff00Forest Guard's Corpse/p/cff00000/1/p\n/cffff00Reward:/pExp 1000  Silver1000  \n/i00052/c4bf842Nightwalker Bow/p    	/c00FF00cs61231_Hero/p!! You are the /c00FF00chosen one/p. Want to kill me? I have gifts for you, dare you accept?\n\n/cffff00Objective: /pDemolish/cffff00Forest Guard's Corpse/p/cff00000/1/p\n/cffff00Reward:/pExp 1000  Silver1000  \n/i00052/c4bf842Nightwalker Bow/p    
+T	Bạn đã vượt qua thử thách Rừng Phong! Xin gửi tặng Hộp Bí Bảo và Rương Bí Bảo.	You have passed the Maple Forest trial! Here are a Secret Treasure Box and a Secret Treasure Chest.
+T	Rương Bí Bảo.	Secret Treasure Chest.
+T	cs61231_Hero(Male) Lv 10\nWestern Warrior\nMap:  Khu Vong Giả\n	cs61231_Hero(Male) Lv 10\nWestern Warrior\nMap:  Undead Realm\n
+T	Map:  Khu Vong Giả	Map:  Undead Realm
+T	Quà Khảm Nạm (Q2532)	Socketing Gift (Q2532)
+T	Quân đội của Sử Cương tập kết ở khu đáng sợ , mi hãy mau tới đó, chúng ta chuẩn bị tiêu diệt Tà Linh Thánh Đường!/c00FF00cs61231_Hero/p! Mi là hi vọng của chúng ta!\n\n/cffff00Reward:/pExp 400  Silver400  \n	Su Cuong's forces assemble at the dread zone. Rush over, we prepare to assault Evil Spirit Sanctuary! /c00FF00cs61231_Hero/p! You are our hope!\n\n/cffff00Reward:/pExp 400  Silver400  \n
+T	/c00FF0cs61231_Hero/p!! Sao đám này lại xuất hiện cùng mi? (/cFFDE00Mi đi về phía trước, một đám vong giả đang tấn công tới./p\n/cffff00Reward:/pExp 400  Silver400  \n	/c00FF0cs61231_Hero/p!! Why are these monsters appearing with you? (/cFFDE00You walk forward as a horde of undead attacks./p\n/cffff00Reward:/pExp 400  Silver400  \n
+T	/c00FF00cs61231_Hero/p, hãy để đội quân của ta tới phá trận hình của chúng, mi quét sạch tàn quân.\n\n/cffff00Objective: /pDemolish/cffff00Dread Skeleton Warrior/p/cff00000/20/p\n/cffff00Reward:/pExp 2000  Silver2000  \n	/c00FF00cs61231_Hero/p, let my army break their ranks while you sweep the remnants.\n\n/cffff00Objective: /pDemolish/cffff00Dread Skeleton Warrior/p/cff00000/20/p\n/cffff00Reward:/pExp 2000  Silver2000  \n
+T	Thưởng Thăng Cấp 14	Lv 14 Level-Up Reward
+T	/c00FF00cs61231_Hero/p! Chúng ta trúng kế rồi, có nhiều Hành Thi tấn công thôn lạc, Rừng Phong cũng xuất hiện khói xám. Hình như cũng bị tập kích. Làm sao đây!\n/cffff00Reward:/pExp 1300  Silver300  \n	/c00FF00cs61231_Hero/p! We fell into a trap! Many Walking Corpses attack the village, and grey smoke rises from Maple Forest. It seems under attack too. What do we do!\n/cffff00Reward:/pExp 1300  Silver300  \n
+T	/c00FF00cs61231_Hero/p! Rừng Phong và Cổng Làng đã bị tập kích! Các anh hùng đã tới chi viện Khu Vong Giả, chúng ta cần ứng phó tình hình hiện tại./cff0000(Ta phải hiến linh hồn bọn mi cho chủ nhân)/p. /c00FF00Tà Linh Giáo Chủ gầm lên, quanh thánh điện xất hiện nhiều kẻ địch./p Ta tới viện trợ.\n\n/cffff00Objective: /pDemolish/cffff00Evil Spirit Emissary/p/cff00000/8/p\nDemolish/cffff00Evil Assassin/p/cff00000/5/p\nDemolish/cffff00Malicious Evil Spirit/p/cff00000/1/p\n/cffff00Reward:/pExp 2000  Silver500  \n	/c00FF00cs61231_Hero/p! Maple Forest and Village Gate are ambushed! Heroes reinforced Undead Realm; we must handle this crisis./cff0000(I shall offer your souls to my master)/p. /c00FF00The Evil Spirit High Priest roars, and numerous enemies appear around the sanctuary./p I'm coming to help.\n\n/cffff00Objective: /pDemolish/cffff00Evil Spirit Emissary/p/cff00000/8/p\nDemolish/cffff00Evil Assassin/p/cff00000/5/p\nDemolish/cffff00Malicious Evil Spirit/p/cff00000/1/p\n/cffff00Reward:/pExp 2000  Silver500  \n
+T	/c00FF00cs61231_Hero/p! Còn nhớ lần đầu chúng ta hợp tác không? Chính là !/cFFFFFFchiến thuật Trân Ni/p!! Xung phong!! (/cFFDE00Mi mỉm cười. Có đội hữu tin cậy bên cạnh, còn sợ gì?)/p \n\n/cffff00Objective: /pDemolish/cffff00Evil Spirit Emissary/p/cff00000/8/p\nDemolish/cffff00Evil Assassin/p/cff00000/8/p\nDemolish/cffff00Malicious Evil Spirit/p/cff00000/2/p\n/cffff00Reward:/pExp 2300  Silver2300  \n	/c00FF00cs61231_Hero/p! Remember our first cooperation? It was !/cFFFFFFJenny's tactic/p!! Charge!! (/cFFDE00You smile. With reliable comrades beside you, what is there to fear?)/p \n\n/cffff00Objective: /pDemolish/cffff00Evil Spirit Emissary/p/cff00000/8/p\nDemolish/cffff00Evil Assassin/p/cff00000/8/p\nDemolish/cffff00Malicious Evil Spirit/p/cff00000/2/p\n/cffff00Reward:/pExp 2300  Silver2300  \n
+T	Hệ Thống	System
+T	Chúc mừng bạn đạt Cấp 14! Hệ thống gửi tặng 5 Kim Diệp.	Congratulations on reaching Lv 14! The system grants you 5 Gold Leaves.
+T	Chúc mừng bạn đã hoàn thành nhiệm vụ Khu Vong Giả! Tặng bạn Trứng Gấu Trúc để đồng hành phiêu lưu.	Congratulations on completing the Undead Realm quest! Here is a Panda Egg to accompany your adventure.
+T	/c00FF00cs61231_Hero/p! Quả là người thần chọn./cFFFFFF(Mi không đồng tình)/p. Tuy tà ác tạm được đẩy lui, nhưng thế giới hủ hóa vẫn chưa biến mất. Chúng ta tập trung tại đây, kiến tạo thành phố mới	/c00FF00cs61231_Hero/p! Truly the chosen one./cFFFFFF(You disagree)/p. Though evil is repelled for now, corruption has not vanished. We gather here to build a new city
+T	Chúng ta hi vọng mi có thế dẫn dắt chúng ta! Người thần chọn /c00FF00cs61231_Hero/p./cFFFFFFNếu đồng ý, hãy đối thoại với ta./p	We hope you will lead us! Chosen one /c00FF00cs61231_Hero/p./cFFFFFFIf you agree, speak with me./p
+T	Thành thị #0 chưa mở.	City #0 is not open yet.
+T	Panda Trúc Diệp Full Thuộc Tính（1 Ngày）	Bamboo Leaf Panda All-Stats (1 Day)
+T	Chúc mừng bạn rút được Đồng x 20000	Congratulations! You drew Copper x 20000
+T	Cung Thủ Xương	Skeleton Archer
+T	DefeatCung Thủ Xương	Defeat Skeleton Archer
+T	/cffff00Objective: /pDefeat/cffff00Cung Thủ Xương/p/cff00000/p/cff0000/1/p\nTìm và hạ Cung Thủ Xương\n/cffff00Reward:/pExp 4500  Leaves1  Silver1000  \n	/cffff00Objective: /pDefeat/cffff00Skeleton Archer/p/cff00000/p/cff0000/1/p\nFind and defeat Skeleton Archer\n/cffff00Reward:/pExp 4500  Leaves1  Silver1000  \n
+T	Rương Đồ Đằng Thần Linh (Cao)	Divine Totem Chest (High)
+T	Người bảo vệ tầng /cffff0074/pnày/cffffff天下王/pđã từng hạ rất nhiều người, còn ai muốn thử sức không?	This floor's guardian /cffff0074/p /cffffff天下王/p has defeated many challengers—anyone else dare to try?
+T	Phù Ma Cảm Trí lv 8	Wisdom Enchant lv 8
+T	Người bảo vệ tầng /cffff0074/pnày/cffffff天下王/pđang ra tay đại sát, ai có thể cản nổi hắn chứ?	This floor's guardian /cffff0074/p /cffffff天下王/p is on a rampage—who can possibly stop him?
+T	Trượng Ngọc Thạch	Jade Staff
+T	Bạn đã làm xong nhiệm vụ này rồi.	You have already completed this quest.
+T	Đồng x 10000	Copper x 10000
+T	Kiểm chứng thất bại: Tài khoản chưa đăng nhập	Verification failed: Account not logged in
+T	Ha!/cffffffPeL*nh/pMay quá, từ /c42adf8Rương Phỉ Hồng Bí Mật/p mở được /cC63BE9Vòng Long Bảo Ngọc/p cấp truyền thuyết, mọi người mau tới kiếm lì xì đi!	Ha!/cffffffPeL*nh/pSo lucky! From /c42adf8Secret Crimson Chest/p opened legendary /cC63BE9Dragon Jade Ring/p, everyone come grab red packets!
+T	Ha!/cffffffLýMộUyển/pMay quá, từ /cffa500Thưởng Tử Vân Sơn/p mở được /cC63BE9Đồ Long Thần/p cấp truyền thuyết, mọi người mau tới kiếm lì xì đi!	Ha!/cffffffLýMộUyển/pSo lucky! From /cffa500Purple Cloud Mountain Reward/p opened legendary /cC63BE9Dragon God Gear/p, everyone come grab red packets!
+T	Ha!/cffffff➻❥Th*êᏁ↭ĐạᎧ✔/pMay quá, từ /cffa500Thưởng Hạ Sát Cuối/p mở được /cC63BE9Vòng Tinh Nguyệt/p cấp truyền thuyết, mọi người mau tới kiếm lì xì đi!	Ha!/cffffff➻❥Th*êᏁ↭ĐạᎧ✔/pSo lucky! From /cffa500Final Kill Reward/p opened legendary /cC63BE9Astral Moon Ring/p, everyone come grab red packets!
+T	Thưởng Hạ Sát Cuối	Final Kill Reward
+T	Ha!/cffffffTôVãnThanh/pMay quá, từ /c42adf8Rương Phỉ Hồng Bí Mật/p mở được /cC63BE9Đồ Anh Linh/p cấp truyền thuyết, mọi người mau tới kiếm lì xì đi!	Ha!/cffffffTôVãnThanh/pSo lucky! From /c42adf8Secret Crimson Chest/p opened legendary /cC63BE9Heroic Spirit Gear/p, everyone come grab red packets!
+T	Giáp Bạch Nhai	White Cliff Armor
+T	Hộ Vai Bạch Nhai	White Cliff Spaulders
+T	/c00ff00k*k*m/p, chuẩn bị xong chưa? Các huynh đệ xung phong!	/c00ff00k*k*m/p, are you ready? Brothers, charge!
+T	Trúng kế rồi, chúng đã chôn /cff0000thuốc nổ/p !/c00ff00k*k*m/p, tránh ra!!	It's a trap, they planted /cff0000explosives/p! /c00ff00k*k*m/p, get back!!
+T	Nỏ Ám Hầu	Shadow Monkey Crossbow
+T	Giáp Phục Thù	Vengeance Armor
+T	Bí Ngô(Tiến hóa)	Pumpkin (Evolved)
+T	L*na(Female) Lv 31\nWestern Mage\nMap:  Góc Rừng Viễn Cổ\n	L*na(Female) Lv 31\nWestern Mage\nMap:  Ancient Forest Corner\n
+T	Map:  Góc Rừng Viễn Cổ	Map:  Ancient Forest Corner
+T	Đai Sương Linh	Frost Spirit Belt
+T	Nỏ Đoạn Nhai	Broken Cliff Crossbow
+T	Ca*rn(Female) Lv 31\nEastern Taoist\nMap:  Góc Rừng Viễn Cổ\n	Ca*rn(Female) Lv 31\nEastern Taoist\nMap:  Ancient Forest Corner\n
+T	/c00ff00Ca*rn/p, chuẩn bị xong chưa? Các huynh đệ xung phong!	/c00ff00Ca*rn/p, are you ready? Brothers, charge!
+T	Giáp Tụ Hải	Sea-Gathering Armor
+T	Đồ Lễ Độc Thân	Singles' Day Outfit
+T	Hộ Vai MJ (Bản Kỷ Niệm)	MJ Spaulders (Memorial Edition)
+T	400/i00333/c42adf8{}Mảnh Vẫn Thạch/p	400/i00333/c42adf8{}Meteorite Shard/p
+T	Thao tác thất bại: Mi không phải đội trưởng không thể thực hiện thao tác này	Operation failed: You are not the party leader and cannot perform this action.
+T	Sự kiện kết thúc	Event Ended
+T	Quần Sám Hối	Repentance Pants
+T	/cff0000【System】/pKiểm tra bản đồ lỗi	/cff0000【System】/pMap check error
+T	Áo Quảng Thành	Guangcheng Robe
+T	Giáp Xi Vương	Xi King Armor
+T	Đá Ma Lực Cấp 2	Lv 2 Magic Stone
+T	Tổ đội thất bại: Đối phương đã offline.	Party failed: Target is offline.
+T	Sold successfully: \n/i00231/ce5e5e5Giáp Bạch Nhai/pX1\n/i00232/c4bf842True Lord Robe/pX1\n/i00101/ce5e5e5Quần Sám Hối/pX1\n/i00101/ce5e5e5Quần Sám Hối/pX1\n/i00101/ce5e5e5Quần Sám Hối/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00132/c4bf842Refined Belt/pX1\n/i00091/ce5e5e5Ủng Hắc Thiết/pX1\n/i00141/ce5e5e5Trượng Ngọc Thạch/pX1\n/i00141/ce5e5e5Trượng Ngọc Thạch/pX1\n/i00051/ce5e5e5Guardian Bow/pX1\n/i00361/ce5e5e5Bitten Meat/pX21\nReceived: 12210 Copper	Sold successfully: \n/i00231/ce5e5e5White Cliff Armor/pX1\n/i00232/c4bf842True Lord Robe/pX1\n/i00101/ce5e5e5Repentance Pants/pX1\n/i00101/ce5e5e5Repentance Pants/pX1\n/i00101/ce5e5e5Repentance Pants/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00132/c4bf842Refined Belt/pX1\n/i00091/ce5e5e5Black Iron Boots/pX1\n/i00141/ce5e5e5Jade Staff/pX1\n/i00141/ce5e5e5Jade Staff/pX1\n/i00051/ce5e5e5Guardian Bow/pX1\n/i00361/ce5e5e5Bitten Meat/pX21\nReceived: 12210 Copper
+T	Găng Phồn Dương	Prosperous Sun Gloves
+T	Đồng x 3000	Copper x 3000
+T	Sold successfully: \n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00091/ce5e5e5Ủng Hắc Thiết/pX1\n/i00011/ce5e5e5Găng Phồn Dương/pX1\n/i00011/ce5e5e5Ceremonial Gloves/pX1\n/i00225/cc63be9Jade Blood Sword (1 Day)/pX1\nReceived: 36250 Copper	Sold successfully: \n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00091/ce5e5e5Black Iron Boots/pX1\n/i00011/ce5e5e5Prosperous Sun Gloves/pX1\n/i00011/ce5e5e5Ceremonial Gloves/pX1\n/i00225/cc63be9Jade Blood Sword (1 Day)/pX1\nReceived: 36250 Copper
+T	Đai Dạ Ma	Night Demon Belt
+T	Sold successfully: \n/i00101/ce5e5e5Moshan Pants/pX1\n/i00101/ce5e5e5Quần Sám Hối/pX1\n/i00102/c4bf842Scholar Pants/pX1\n/i00132/c4bf842Đai Dạ Ma/pX1\n/i00011/ce5e5e5Ceremonial Gloves/pX1\n/i00012/c4bf842Dark Water Gloves/pX1\n/i00061/ce5e5e5Langya Sword/pX1\n/i00051/ce5e5e5Guardian Bow/pX1\nReceived: 12500 Copper	Sold successfully: \n/i00101/ce5e5e5Moshan Pants/pX1\n/i00101/ce5e5e5Repentance Pants/pX1\n/i00102/c4bf842Scholar Pants/pX1\n/i00132/c4bf842Night Demon Belt/pX1\n/i00011/ce5e5e5Ceremonial Gloves/pX1\n/i00012/c4bf842Dark Water Gloves/pX1\n/i00061/ce5e5e5Langya Sword/pX1\n/i00051/ce5e5e5Guardian Bow/pX1\nReceived: 12500 Copper
+T	Thưởng Rừng Tinh Linh III x 2	Elf Forest Reward III x 2
+T	Hộ Vai Sư Tâm	Master Heart Spaulders
+T	/i00023/c42adf8Hộ Vai Sư Tâm/p x 1\n	/i00023/c42adf8Master Heart Spaulders/p x 1\n
+T	Kiếm Xuyên Tâm(Lv 5)	Heart-Piercing Sword(Lv 5)
+T	/cffff00Kiếm Xuyên Tâm/p (Lv 5)    Auto\n2 Enemies (Front-Back)    Ranged Pierce\n/c00ff00Target DMG Immunity-160\n/p/c00ff00Block-150,Weaken\n/p/c00ff00Magic Hit-30/p    Lasts 2 rounds\nAttacks: +1       \nSkill consumed:  390 MP\n　\n	/cffff00Heart-Piercing Sword/p (Lv 5)    Auto\n2 Enemies (Front-Back)    Ranged Pierce\n/c00ff00Target DMG Immunity-160\n/p/c00ff00Block-150,Weaken\n/p/c00ff00Magic Hit-30/p    Lasts 2 rounds\nAttacks: +1       \nSkill consumed:  390 MP\n　\n
+T	Đồ Linh Thần	Spirit God Gear
+T	Kết giới máu	Blood Barrier
+T	Đồ Minh Thần	Nether God Gear
+T	Nhẫn Năng Lượng	Energy Ring
+T	Nhẫn Pháp Lực	Mana Ring
+T	Kiếm Cửu Tuyệt	Nine Absolutes Sword
+T	Mị Ảnh	Phantom Shadow
+T	Vạn Kiếm Quyết+5Cấp	Ten-Thousand Swords +5 Lv
+T	Ủng Lãnh Nguyệt	Cold Moon Boots
+T	Đá +2 Chí Mạng	Gem +2 Crit
+T	Đá +2 Kháng Trạng Thái	Gem +2 Status Resist
+T	Đá Anh Linh	Heroic Spirit Gem
+T	Bạch Chiến Mã	White Warhorse
+T	Chiến mã cao quý	Noble Warhorse
+T	Giáp Viêm Luân	Flame Wheel Armor
+T	Đai Ma Văn	Rune Belt
+T	Thương Anh Hồn	Heroic Soul Spear
+T	Đai Viêm Luân	Flame Wheel Belt
+T	Quần Ma Văn	Rune Pants
+T	Ủng Ma Văn	Rune Boots
+T	Quần Huyền Vũ	Black Tortoise Pants
+T	Ủng Viêm Luân	Flame Wheel Boots
+T	Găng Khiếu Lang	Howling Wolf Gloves
+T	Quần Đế Hận	Emperor's Grudge Pants
+T	Sách Tu Chân-Phong Ma Quyết	Taoist Book: Demon-Sealing Art
+T	Hộ Vai Huyền Vũ	Black Tortoise Spaulders
+T	Hộ Vai Viêm Luân	Flame Wheel Spaulders
+T	Hòm Gỗ Kì Bí	Mystic Wooden Chest
+T	Đánh người bằng thứ này không văn mình lắm	Hitting people with this isn't very civilized.
+T	Pháp Bào Ma Văn	Rune Robe
+T	Tuyết Địa Kỳ Lân	Snowfield Qilin
+T	Sách Tu Chân-Lôi Linh Chú	Taoist Book: Thunder Spirit Curse
+T	Sách Hiệp Khách-Xích Luyện Chưởng	Swordsman Book: Crimson Refinement Palm
+T	Đai Chiến Thần	War God Belt
+T	Quần Chiến Thần	War God Pants
+T	Sách Hiệp Khách-Tuyệt Tình Nhị Đao	Swordsman Book: Heartless Twin Blades
+T	Sách Hiệp Khách-Hiên Viên Quyết	Swordsman Book: Xuanyuan Formula
+T	Sách Hiệp Khách-Ngự Kiếm	Swordsman Book: Sword Mastery
+T	Hộ Vai Sư Tâm x 1	Master Heart Spaulders x 1
+T	/i00295/cc63be9Quyển Sửa Dã Ngoại/p x 4  /i02020100\nAuto-lock    Normal Item\nRestores the durability of currently equipped items.\n	/i00295/cc63be9Field Repair Scroll/p x 4  /i02020100\nAuto-lock    Normal Item\nRestores the durability of currently equipped items.\n
+T	vụ chính. Bản đồ trung lập là nơi mở các nhiệm vụ và chỗ người chơi tụ tập.	main quests. Neutral maps are where quests unlock and players gather.
+T	Thương Cương Phong	Steel Wind Spear
+T	Map:  Thánh Vực	Map:  Holy Domain
+T	Vịt Vàng Full Thuộc Tính（1 Ngày）	Full-Stat Yellow Duck (1 Day)
+T	Sold successfully: \n/i00271/ce5e5e5Intelligence Ring/pX1\n/i00122/c4bf842Thương Cương Phong/pX1\nReceived: 4500 Copper	Sold successfully: \n/i00271/ce5e5e5Intelligence Ring/pX1\n/i00122/c4bf842Steel Wind Spear/pX1\nReceived: 4500 Copper
+T	Thập Tự Quân	Crusader
+T	Kiếm Hắc Thiết	Black Iron Sword
+T	Thương Phục Ưng	Falcon Spear
+T	Nỏ Thiết Tinh	Iron Essence Crossbow
+T	Kiếm Thương Lang	Blue Wolf Sword
+T	Cự Đao Nam Man	Giant Barbarian Blade
+T	Nỏ Viễn Chinh	Expedition Crossbow
+T	Lưu Quang Nhẫn	Flowing Light Ring
+T	Trò chơi vấn đáp	Trivia Quiz
+T	Người chơi cấp 35 trở lên mới có thể tham gia sự kiện này	Only players Lv 35 or above can join this event.
+T	cấp 10. Các dữ liệu kĩ năng vẫn đang điều chỉnh giai đoạn, hãy cho ý kiến.	Lv 10. Skill data is still being balanced; please share your feedback.
+T	Bí Đỏ mỉm cười...	The Pumpkin smiles...
+T	Bí Đỏ này nhìn không hề giống đang cười	This Pumpkin doesn't look like it's smiling at all.
+T	Mi nhìn Bí Đỏ, đột nhiên rất mệt, muốn ngủ.	You look at the Pumpkin and suddenly feel drowsy, wanting to sleep.
+T	Rương Hoa Lệ	Ornate Chest
+T	Bảo rương hơi kì quái.	A rather strange treasure chest.
+T	Viên Đinh Biến Dị	Mutated Gardener
+T	Nhiệm vụ khiên chiến Halloween	Halloween Challenge Quest
+T	Chúc các bạn lễ Halloween vui vẻ	Happy Halloween!
+T	NV Halloween-Khó	Halloween Quest - Hard
+T	Đứa bé đang khóc	Crying Child
+T	Huhuhu kẹo của em	Waah, my candy...
+T	Rừng Ác Mộng	Nightmare Forest
+T	Bí Đỏ Nổ Đáng Sợ	Frightening Bomb Pumpkin
+T	Bí Đỏ Nổ Buồn	Sorrowful Bomb Pumpkin
+T	Bí Đỏ Nổ Điên	Crazed Bomb Pumpkin
+T	Trung Quốc Cương Thi Nhỏ	Little Chinese Jiangshi
+T	Bí Đỏ Tự Nổ	Self-Destruct Pumpkin
+T	Bí Đỏ Phòng Thủ	Defense Pumpkin
+T	/i00325/cc63be9{}Đá Ma Lực Cấp 5/p	/i00325/cc63be9{}Lv 5 Magic Stone/p
+T	Đá +3 Cảm Trí	Gem +3 Wisdom
+T	Rừng Dạ Ngữ	Night Whisper Forest
+T	Nhiệm vụ ở đây là nhiệm vụ thường ngày, bắt đầu từ Thánh Vực	Quests here are daily quests, starting from Holy Domain.
+T	/c00FF00(Hỏa Long! Mi còn nhìn gì! Chán sống sao?)/p	/c00FF00(Fire Dragon! What are you staring at? Got a death wish?)/p
+T	Ta ghét nhiệm vụ này	I hate this quest.
+T	Ta thích cảm giác này...	I like this feeling...
+T	Đùa quá rồi đấy!	That joke went too far!
+T	Tới Góc Rừng Dạ Ngữ	Go to Night Whisper Forest Corner
+T	Cuồng Địa Tinh	Berserk Goblin
+T	Địa Tinh Đoản Đao	Goblin Shortblade
+T	Địa Tinh Đầu Lĩnh	Goblin Chieftain
+T	Địa Tinh Đại Đao	Goblin Greatblade
+T	Kẻ Phóng Hỏa	Arsonist
+T	Map:  Rừng Dạ Ngữ	Map:  Night Whisper Forest
+T	Quần Hắc Thiết	Black Iron Pants
+T	/i00145/cc63be9{}Trượng Kim Long lv9/p/i00185/cc63be9{}Ánh Sáng Thế Giới Vĩnh Hằng/p/i00275/cc63be9{}Nhẫn Sao Băng (Thủy)/p/i00115/cc63be9{}Chiến Y Batman/p/i00294/cffa500{}Sách Cường Hóa Chu Tước Nhỏ/p/i00255/cc63be9{}Khô Lâu Vương/p/i00254/cffa500{}Ma Thiếu Nữ (Tiến hóa)/p/i00254/cffa500{}Manh Miêu (Tiến hóa)/p/i00254/cffa500{}Ma Tiên Linh (Tiến hóa)/p/i00254/cffa500{}Miêu Nữ (Tiến hóa)/p/i00254/cffa500{}Mèo Chiến/p/i00254/cffa500{}Ma Thiếu Nữ (Tiến hóa)/p	/i00145/cc63be9{}Golden Dragon Staff Lv 9/p/i00185/cc63be9{}Eternal World Light/p/i00275/cc63be9{}Meteor Ring (Water)/p/i00115/cc63be9{}Batman Battle Suit/p/i00294/cffa500{}Little Vermilion Bird Enhancement Book/p/i00255/cc63be9{}Skeleton King/p/i00254/cffa500{}Demon Maiden (Evolved)/p/i00254/cffa500{}Cute Cat (Evolved)/p/i00254/cffa500{}Demon Fairy Spirit (Evolved)/p/i00254/cffa500{}Cat Girl (Evolved)/p/i00254/cffa500{}War Cat/p/i00254/cffa500{}Demon Maiden (Evolved)/p
+T	Trượng Kim Long lv9	Golden Dragon Staff Lv 9
+T	Nhẫn Sao Băng (Thủy)	Meteor Ring (Water)
+T	Manh Miêu (Tiến hóa)	Cute Cat (Evolved)
+T	Miêu Nữ (Tiến hóa)	Cat Girl (Evolved)
+T	Răng Nash	Nash's Tooth
+T	Đấu Trường Thiên Không đã mở, hãy tới khiêu chiến!	Sky Arena is now open—come take the challenge!
+T	Ha!/cffffffKC05/pMay quá, từ /cffa500Lễ bao ngày Nhà Giáo/p mở được /cC63BE9Cánh Thế Giới Vĩnh Hằng/p cấp truyền thuyết, mọi người mau tới kiếm lì xì đi!	Ha! /cffffffKC05/p was so lucky—opening a /cffa500Teachers' Day Gift Pack/p yielded Legendary /cC63BE9Eternal World Wings/p! Hurry over and grab a Red Packet!
+T	Ha!/cffffffKC05/pMay quá, từ /cffa500Tân Lễ Bao/p mở được /cC63BE9Vòng Long Bảo Ngọc/p cấp truyền thuyết, mọi người mau tới kiếm lì xì đi!	Ha! /cffffffKC05/p was so lucky—opening a /cffa500Novice Gift Pack/p yielded Legendary /cC63BE9Dragon Jade Ring/p! Hurry over and grab a Red Packet!
+T	Đai Chân Quân	True Sovereign Belt
+T	Găng Mạch Sơn	Moshan Gloves
+T	/cff0000Đao Lục Bì/p là ác ma biết thuật ẩn thân, hành tung của chúng ta đều bị chúng phát hiện. /c00ff00Ca*rn/p, cầm vũ khí tiêu diệt /cff0000Đao Lục Bì/p!	/cff0000Greenhide Blade/p are demons skilled in stealth; all our movements have been spotted by them. /c00ff00Ca*rn/p, take up arms and defeat /cff0000Greenhide Blade/p!
+T	Không ngờ hôm nay ta có thể đối thoại với mi. /c00ff00Ca*rn/p, ngăn cản  y, không để /cff0000Lợi Nhẫn/p phá hoại trung tâm rừng.	I never imagined I could speak with you today. /c00ff00Ca*rn/p, stop him—do not let /cff0000Sharp Blade/p destroy the heart of the forest.
+T	Đai Mãnh Phong	Fierce Wind Belt
+T	Sold successfully: \n/i00211/ce5e5e5Moshan Hat/pX1\n/i00211/ce5e5e5Moshan Hat/pX1\n/i00211/ce5e5e5Moshan Hat/pX1\n/i00211/ce5e5e5Mũ Công Chính/pX1\n/i00231/ce5e5e5Giáp Bạch Nhai/pX1\n/i00231/ce5e5e5Áo Quảng Thành/pX1\n/i00231/ce5e5e5Giáp Võ Thánh/pX1\n/i00231/ce5e5e5Giáp Võ Thánh/pX1\n/i00232/c4bf842Giáp Phục Thù/pX1\n/i00232/c4bf842Giáp Xi Vương/pX1\n/i00101/ce5e5e5Moshan Pants/pX1\n/i00101/ce5e5e5Quần Sám Hối/pX1\n/i00101/ce5e5e5Quần Sám Hối/pX1\n/i00101/ce5e5e5Quần Sám Hối/pX1\n/i00102/c4bf842Scholar Pants/pX1\n/i00021/ce5e5e5Ridge Mountain Spaulders/pX1\n/i00021/ce5e5e5Ridge Mountain Spaulders/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00132/c4bf842Refined Belt/pX1\n/i00132/c4bf842Đai Sương Linh/pX1\n/i00091/ce5e5e5Ủng Hắc Thiết/pX1\n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00091/ce5e5e5Ủng Hắc Thiết/pX1\n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00114/cffa500Saint Gladiator Suit (2 Days)/pX1\n/i00061/ce5e5e5Langya Sword/pX1\n/i00062/c4bf842Sorrowful Spear/pX1\n/i00051/ce5e5e5Guardian Bow/pX1\n/i00051/ce5e5e5Guardian Bow/pX1\n/i00361/ce5e5e5Bitten Meat/pX1\nReceived: 41760 Copper	Sold successfully: \n/i00211/ce5e5e5Moshan Hat/pX1\n/i00211/ce5e5e5Moshan Hat/pX1\n/i00211/ce5e5e5Moshan Hat/pX1\n/i00211/ce5e5e5Justice Helm/pX1\n/i00231/ce5e5e5White Cliff Armor/pX1\n/i00231/ce5e5e5Guangcheng Robe/pX1\n/i00231/ce5e5e5Martial Saint Armor/pX1\n/i00231/ce5e5e5Martial Saint Armor/pX1\n/i00232/c4bf842Vengeance Armor/pX1\n/i00232/c4bf842Xi King Armor/pX1\n/i00101/ce5e5e5Moshan Pants/pX1\n/i00101/ce5e5e5Repentance Pants/pX1\n/i00101/ce5e5e5Repentance Pants/pX1\n/i00101/ce5e5e5Repentance Pants/pX1\n/i00102/c4bf842Scholar Pants/pX1\n/i00021/ce5e5e5Ridge Mountain Spaulders/pX1\n/i00021/ce5e5e5Ridge Mountain Spaulders/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00132/c4bf842Refined Belt/pX1\n/i00132/c4bf842Frost Spirit Belt/pX1\n/i00091/ce5e5e5Black Iron Boots/pX1\n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00091/ce5e5e5Black Iron Boots/pX1\n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00114/cffa500Saint Gladiator Suit (2 Days)/pX1\n/i00061/ce5e5e5Langya Sword/pX1\n/i00062/c4bf842Sorrowful Spear/pX1\n/i00051/ce5e5e5Guardian Bow/pX1\n/i00051/ce5e5e5Guardian Bow/pX1\n/i00361/ce5e5e5Bitten Meat/pX1\nReceived: 41760 Copper
+T	Sold successfully: \n/i00231/ce5e5e5Giáp Quyết Vũ/pX1\n/i00231/ce5e5e5Giáp Quyết Vũ/pX1\n/i00231/ce5e5e5Giáp Quyết Vũ/pX1\n/i00131/ce5e5e5Đai Tễ Nguyệt/pX1\n/i00131/ce5e5e5Đai Tễ Nguyệt/pX1\n/i00161/ce5e5e5Nỏ Long Vân/pX1\n/i00162/c4bf842Nỏ Đoạn Nhai/pX1\n/i00231/ce5e5e5Giáp Bạch Nhai/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00101/ce5e5e5Moshan Pants/pX1\n/i00101/ce5e5e5Moshan Pants/pX1\n/i00101/ce5e5e5Moshan Pants/pX1\n/i00102/c4bf842Scholar Pants/pX1\n/i00091/ce5e5e5White Cliff Boots/pX1\n/i00231/ce5e5e5Áo Quảng Thành/pX1\n/i00062/c4bf842Sorrowful Spear/pX1\n/i00091/ce5e5e5Ủng Hắc Thiết/pX1\n/i00092/c4bf842Vengeance Boots/pX1\n/i00132/c4bf842Đai Chân Quân/pX1\n/i00011/ce5e5e5Găng Mạch Sơn/pX1\n/i00131/ce5e5e5Dark Gray Belt/pX1\n/i00131/ce5e5e5Dark Gray Belt/pX1\n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00132/c4bf842Đai Dạ Ma/pX1\n/i00131/ce5e5e5Đai Mãnh Phong/pX1\nReceived: 36000 Copper	Sold successfully: \n/i00231/ce5e5e5Jueyu Armor/pX1\n/i00231/ce5e5e5Jueyu Armor/pX1\n/i00231/ce5e5e5Jueyu Armor/pX1\n/i00131/ce5e5e5Clear Moon Belt/pX1\n/i00131/ce5e5e5Clear Moon Belt/pX1\n/i00161/ce5e5e5Dragon Cloud Crossbow/pX1\n/i00162/c4bf842Broken Cliff Crossbow/pX1\n/i00231/ce5e5e5White Cliff Armor/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00101/ce5e5e5Moshan Pants/pX1\n/i00101/ce5e5e5Moshan Pants/pX1\n/i00101/ce5e5e5Moshan Pants/pX1\n/i00102/c4bf842Scholar Pants/pX1\n/i00091/ce5e5e5White Cliff Boots/pX1\n/i00231/ce5e5e5Guangcheng Robe/pX1\n/i00062/c4bf842Sorrowful Spear/pX1\n/i00091/ce5e5e5Black Iron Boots/pX1\n/i00092/c4bf842Vengeance Boots/pX1\n/i00132/c4bf842True Sovereign Belt/pX1\n/i00011/ce5e5e5Moshan Gloves/pX1\n/i00131/ce5e5e5Dark Gray Belt/pX1\n/i00131/ce5e5e5Dark Gray Belt/pX1\n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00132/c4bf842Night Demon Belt/pX1\n/i00131/ce5e5e5Fierce Wind Belt/pX1\nReceived: 36000 Copper
+T	Sold successfully: \n/i00361/ce5e5e5Bitten Meat/pX2\n/i00231/ce5e5e5Giáp Bạch Nhai/pX1\n/i00161/ce5e5e5Swift Shadow Crossbow/pX1\n/i00231/ce5e5e5Giáp Tụ Hải/pX1\n/i00011/ce5e5e5White Cliff Gloves/pX1\n/i00061/ce5e5e5Langya Sword/pX1\n/i00101/ce5e5e5Moshan Pants/pX1\n/i00021/ce5e5e5Ridge Mountain Spaulders/pX1\n/i00021/ce5e5e5Ridge Mountain Spaulders/pX1\n/i00051/ce5e5e5Guardian Bow/pX1\n/i00211/ce5e5e5Moshan Hat/pX1\n/i00232/c4bf842Giáp Xi Vương/pX1\n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00131/ce5e5e5Dark Gray Belt/pX1\n/i00092/c4bf842Vengeance Boots/pX1\n/i00131/ce5e5e5Đai Mãnh Phong/pX1\nReceived: 17520 Copper	Sold successfully: \n/i00361/ce5e5e5Bitten Meat/pX2\n/i00231/ce5e5e5White Cliff Armor/pX1\n/i00161/ce5e5e5Swift Shadow Crossbow/pX1\n/i00231/ce5e5e5Sea-Gathering Armor/pX1\n/i00011/ce5e5e5White Cliff Gloves/pX1\n/i00061/ce5e5e5Langya Sword/pX1\n/i00101/ce5e5e5Moshan Pants/pX1\n/i00021/ce5e5e5Ridge Mountain Spaulders/pX1\n/i00021/ce5e5e5Ridge Mountain Spaulders/pX1\n/i00051/ce5e5e5Guardian Bow/pX1\n/i00211/ce5e5e5Moshan Hat/pX1\n/i00232/c4bf842Xi King Armor/pX1\n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00131/ce5e5e5Dark Gray Belt/pX1\n/i00092/c4bf842Vengeance Boots/pX1\n/i00131/ce5e5e5Fierce Wind Belt/pX1\nReceived: 17520 Copper
+T	Sold successfully: \n/i00022/c4bf842Hộ Vai Dạ Ma/pX1\n/i00232/c4bf842Pháp Bào Tà Văn/pX1\n/i00121/ce5e5e5Flying Feather Spear/pX1\n/i00361/ce5e5e5Bitten Meat/pX34\n/i00231/ce5e5e5Giáp Bạch Nhai/pX1\n/i00152/c4bf842Skullcrusher Crossbow/pX1\n/i00151/ce5e5e5Wilderness Crossbow/pX1\n/i00011/ce5e5e5White Cliff Gloves/pX1\n/i00232/c4bf842True Lord Robe/pX1\n/i00051/ce5e5e5Guardian Bow/pX1\n/i00101/ce5e5e5Moshan Pants/pX1\n/i00051/ce5e5e5Guardian Bow/pX1\n/i00211/ce5e5e5Moshan Hat/pX1\n/i00062/c4bf842Sorrowful Spear/pX1\n/i00211/ce5e5e5Moshan Hat/pX1\n/i00241/ce5e5e5Kiếm Thất Tinh/pX1\n/i00241/ce5e5e5Kiếm Thất Tinh/pX1\n/i00131/ce5e5e5Dark Gray Belt/pX1\n/i00091/ce5e5e5Ủng Hắc Thiết/pX1\n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00131/ce5e5e5Đai Mãnh Phong/pX1\nReceived: 27840 Copper	Sold successfully: \n/i00022/c4bf842Night Demon Spaulders/pX1\n/i00232/c4bf842Evil Pattern Robe/pX1\n/i00121/ce5e5e5Flying Feather Spear/pX1\n/i00361/ce5e5e5Bitten Meat/pX34\n/i00231/ce5e5e5White Cliff Armor/pX1\n/i00152/c4bf842Skullcrusher Crossbow/pX1\n/i00151/ce5e5e5Wilderness Crossbow/pX1\n/i00011/ce5e5e5White Cliff Gloves/pX1\n/i00232/c4bf842True Lord Robe/pX1\n/i00051/ce5e5e5Guardian Bow/pX1\n/i00101/ce5e5e5Moshan Pants/pX1\n/i00051/ce5e5e5Guardian Bow/pX1\n/i00211/ce5e5e5Moshan Hat/pX1\n/i00062/c4bf842Sorrowful Spear/pX1\n/i00211/ce5e5e5Moshan Hat/pX1\n/i00241/ce5e5e5Seven Stars Sword/pX1\n/i00241/ce5e5e5Seven Stars Sword/pX1\n/i00131/ce5e5e5Dark Gray Belt/pX1\n/i00091/ce5e5e5Black Iron Boots/pX1\n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00131/ce5e5e5Fierce Wind Belt/pX1\nReceived: 27840 Copper
+T	Sold successfully: \n/i00101/ce5e5e5Quần Hắc Thiết/pX1\n/i00102/c4bf842Scholar Pants/pX1\n/i00211/ce5e5e5Moshan Hat/pX1\n/i00091/ce5e5e5Ủng Hắc Thiết/pX1\n/i00131/ce5e5e5Dark Gray Belt/pX1\n/i00131/ce5e5e5Dark Gray Belt/pX1\n/i00091/ce5e5e5Ủng Hắc Thiết/pX1\n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00131/ce5e5e5Đai Mãnh Phong/pX1\nReceived: 11500 Copper	Sold successfully: \n/i00101/ce5e5e5Black Iron Pants/pX1\n/i00102/c4bf842Scholar Pants/pX1\n/i00211/ce5e5e5Moshan Hat/pX1\n/i00091/ce5e5e5Black Iron Boots/pX1\n/i00131/ce5e5e5Dark Gray Belt/pX1\n/i00131/ce5e5e5Dark Gray Belt/pX1\n/i00091/ce5e5e5Black Iron Boots/pX1\n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00131/ce5e5e5Fierce Wind Belt/pX1\nReceived: 11500 Copper
+T	Sold successfully/i00023/c42adf8Hộ Vai Sư Tâm/p x 1	Sold successfully /i00023/c42adf8Master Heart Spaulders/p x 1
+T	Sell /i00234/cffa500Pháp Bào Hỏa Hồng/p?	Sell /i00234/cffa500Crimson Flame Robe/p?
+T	Sold successfully/i00234/cffa500Pháp Bào Hỏa Hồng/p x 1	Sold successfully /i00234/cffa500Crimson Flame Robe/p x 1
+T	Hỏa Hồng	Crimson Flame
+T	Có thù tất báo	Eye for an Eye
+T	Diệt 15 /cff0000Cướp Râu Đen/p	Defeat 15 /cff0000Blackbeard Bandits/p
+T	Đánh /cff0000Cướp Râu Đen/p, chỗ tiền này sẽ là của mi	Defeat the /cff0000Blackbeard Bandits/p, and this money will be yours.
+T	Đây là thù lao của mi, cầm lấy đi	Here is your reward—take it.
+T	Của bất nghĩa	Ill-Gotten Gains
+T	Diệt /cff0000Đao Cường/p lấy 10 /cFFFF00Tang Vật/p	Defeat /cff0000Dao Qiang/p to get 10 /cFFFF00Stolen Goods/p
+T	Ta nghe nói /cff0000Đao Cường/p vơ vét được không ít của cải. Mi hãy giúp ta hạ /cff0000Đao Cường/p cướp lại /cFFFF00Tang Vật/p, chúng ta sẽ chia nhau	I heard /cff0000Dao Qiang/p plundered quite a fortune. Help me defeat /cff0000Dao Qiang/p and recover the /cFFFF00Stolen Goods/p—we'll split them.
+T	Lần này phát tài rồi, mi 3 phần ta 7 phần	We struck it rich this time! 30% for you, 70% for me.
+T	Tang Vật	Stolen Goods
+T	Received/cffff00Tang Vật/p/cff00000/10/p	Received /cffff00Stolen Goods/p /cff00000/10/p
+T	Vật lấy từ chỗ Cường Đạo	Goods taken from the bandits
+T	Mục Sư	Priest
+T	Đầu Lĩnh Sứ Đồ	Apostle Leader
+T	Xác Tử Linh	Undead Corpse
+T	Sứ Ma	Apostle Familiar
+T	Sứ Ma Triệu Hồi	Summoned Familiar
+T	Sứ Đồ	Apostle
+T	Pháp Sư Quên-Mạt Cát	Forgotten Mage - Ma Ji
+T	Mỹ Lạp Hai Đầu	Two-Headed Mila
+T	Kị Sĩ Chết-A Bá	Death Knight - A Ba
+T	Độc Ma	Poison Demon
+T	Nội Đường Tầng 2	Inner Hall 2F
+T	Ác Ma Rối	Puppet Demon
+T	Ngưu Đầu	Minotaur
+T	Xương Tử Linh	Undead Skeleton
+T	Phá/cff0000Ác Ma Rối/p đi.	Destroy the /cff0000Puppet Demons/p.
+T	Bảo Thạch	Gem
+T	Huyết ấn Ác Ma	Demon Blood Seal
+T	Ác Ma trong mộ huyệt	Demons in the Tomb
+T	Mạt Cát	Ma Ji
+T	A Bá	A Ba
+T	Quần Bách Linh	Hundred-Spirit Pants
+T	Danh sách  nhiệm vụ đã đầy	Quest list is full
+T	Đuổi theo	Chase
+T	Găng Quảng Thành	Guangcheng Gloves
+T	Gác Mộ	Tomb Guardian
+T	Ma Dơi	Demon Bat
+T	Quần Phược Long	Dragon-Binding Pants
+T	Mũ Cực Nguyên	Polar Origin Helm
+T	Ta sẽ hạ mi	I'll take you down!
+T	Mũ Mãnh Phong	Fierce Wind Helm
+T	Hộ Vai Nghi Tế	Ceremonial Spaulders
+T	Khống chế sức mạnh Ác Ma	Control Demon Power
+T	Tiếp tục nói chuyện với /cff0000Hiền Giả/p	Continue talking to /cff0000Sage/p
+T	Ta cảm thấy phong ấn của /cff0000Mộng Yểm/p đang yếu đi. Qua 1 thời gian nữa có lẽ phong ấn sẽ mất tác dụng	I sense /cff0000Nightmare/p's seal is weakening. Before long, it may lose its effect.
+T	Giáo Đồ Đầu Lĩnh	Cultist Leader
+T	Giết!	Kill!
+T	Mộng Yểm	Nightmare
+T	Viêm Ma	Flame Demon
+T	Thiếu Niên Bị Khóa	Chained Youth
+T	Pháp Sư Xương	Skeleton Mage
+T	Yêu Tóc Rắn	Snake-Haired Demon
+T	Hỏa Linh	Fire Spirit
+T	Xương Bản Phủ	Axe Skeleton
+T	Huyết Linh	Blood Spirit
+T	Kị Sĩ Chết	Death Knight
+T	Vùng hung ác	Cursed Region
+T	Nơi này là mộ huyệt tầng 3 phong ấn /cff0000Mộng Yểm/p. Ngoài /cff0000Mộng Yểm/p ra còn có các ác ma khác. Nếu không chú ý chúng ta sẽ trở thành thức ăn cho chúng.	This is Tomb Floor 3, where /cff0000Nightmare/p is sealed. Besides /cff0000Nightmare/p, other demons lurk here. If we aren't careful, we'll become their prey.
+T	Quần Ám Thủy	Dark Water Pants
+T	Thiếu niên bị bắt	Captured Youth
+T	Tiếp tục nói chuyện với /cff0000Thiếu Niên Bị Khóa/p	Continue talking to /cff0000Chained Youth/p
+T	Demolish/cffff00Hỏa Linh/p/cff00000/15/p	Defeat /cffff00Fire Spirit/p /cff00000/15/p
+T	/cff0000Flame Demon/p appears alongside /cff0000Fire Spirits/p. As long as his flames burn, he'll keep splitting off more Fire Spirits. /cff0000Fire Spirits/p are weak, but numerous. Destroy the /cff0000Fire Spirits/p, then seize the chance to slay /cff0000Flame Demon/p.\n\n/cffff00Objective: /pDemolish/cffff00Hỏa Linh/p/cff00000/15/p\n/cffff00Reward:/pExp 5000  Silver1500  \n	/cff0000Flame Demon/p appears alongside /cff0000Fire Spirits/p. As long as his flames burn, he'll keep splitting off more Fire Spirits. /cff0000Fire Spirits/p are weak, but numerous. Destroy the /cff0000Fire Spirits/p, then seize the chance to slay /cff0000Flame Demon/p.\n\n/cffff00Objective: /pDefeat /cffff00Fire Spirit/p /cff00000/15/p\n/cffff00Reward:/pExp 5000  Silver 1500  \n
+T	Giáp Tụ Hải x 1	Sea-Gathering Armor x 1
+T	Tháp Mộng Cảnh	Dream Tower
+T	Demolish/cffff00Viêm Ma/p/cff00000/1/p	Defeat /cffff00Flame Demon/p /cff00000/1/p
+T	I am the renowned /cff0000Flame Demon/p! Who dares challenge me! (/cFFFF00Battle triggers immediately upon finishing this dialogue./p)\n\n/cffff00Objective: /pDemolish/cffff00Viêm Ma/p/cff00000/1/p\n/cffff00Reward:/pExp 5500  Silver1500  \n	I am the renowned /cff0000Flame Demon/p! Who dares challenge me! (/cFFFF00Battle triggers immediately upon finishing this dialogue./p)\n\n/cffff00Objective: /pDefeat /cffff00Flame Demon/p /cff00000/1/p\n/cffff00Reward:/pExp 5500  Silver 1500  \n
+T	/cff0000Skeleton Mage/p was a great archmage in life, but after death became a dark Skeleton Mage. /cff0000Skeleton Mage/p uses wicked sorcery to raise lifeless skeletons—to face him, we must clear out the /cff0000Axe Skeletons/p first.\n\n/cffff00Objective: /pDemolish/cffff00Xương Bản Phủ/p/cff00000/15/p\n/cffff00Reward:/pExp 5000  Silver1000  \n	/cff0000Skeleton Mage/p was a great archmage in life, but after death became a dark Skeleton Mage. /cff0000Skeleton Mage/p uses wicked sorcery to raise lifeless skeletons—to face him, we must clear out the /cff0000Axe Skeletons/p first.\n\n/cffff00Objective: /pDefeat /cffff00Axe Skeleton/p /cff00000/15/p\n/cffff00Reward:/pExp 5000  Silver 1000  \n
+T	Tâm Linh Phá Hoại	Mind Shatterer
+T	Demolish/cffff00Pháp Sư Xương/p/cff00000/1/p	Defeat /cffff00Skeleton Mage/p /cff00000/1/p
+T	Do you have a death wish? The one demon you should never have crossed is me, /cff0000Skeleton Mage/p! (/cFFFF00Battle triggers upon activation—combat starts immediately after dialogue./p)\n\n/cffff00Objective: /pDemolish/cffff00Pháp Sư Xương/p/cff00000/1/p\n/cffff00Reward:/pExp 6500  Silver2000  \n	Do you have a death wish? The one demon you should never have crossed is me, /cff0000Skeleton Mage/p! (/cFFFF00Battle triggers upon activation—combat starts immediately after dialogue./p)\n\n/cffff00Objective: /pDefeat /cffff00Skeleton Mage/p /cff00000/1/p\n/cffff00Reward:/pExp 6500  Silver 2000  \n
+T	Ủng Bách Linh	Hundred-Spirit Boots
+T	Kẻ Dẫn Tử Linh	Necromancer
+T	Demolish/cffff00Huyết Linh/p/cff00000/9/p	Defeat /cffff00Blood Spirit/p /cff00000/9/p
+T	Sold successfully: \n/i00211/ce5e5e5Mũ Mãnh Phong/pX1\n/i00211/ce5e5e5Mũ Mãnh Phong/pX1\n/i00211/ce5e5e5Mũ Mãnh Phong/pX1\n/i00212/c4bf842Purple Mist Helm/pX1\n/i00231/ce5e5e5Giáp Tụ Hải/pX1\n/i00021/ce5e5e5Ridge Mountain Spaulders/pX1\n/i00131/ce5e5e5Dark Gray Belt/pX1\n/i00131/ce5e5e5Dark Gray Belt/pX1\n/i00361/ce5e5e5Bảo Thạch/pX5\n/i00162/c4bf842Cát Bụi/pX1\nReceived: 13300 Copper	Sold successfully: \n/i00211/ce5e5e5Fierce Wind Helm/pX1\n/i00211/ce5e5e5Fierce Wind Helm/pX1\n/i00211/ce5e5e5Fierce Wind Helm/pX1\n/i00212/c4bf842Purple Mist Helm/pX1\n/i00231/ce5e5e5Sea-Gathering Armor/pX1\n/i00021/ce5e5e5Ridge Mountain Spaulders/pX1\n/i00131/ce5e5e5Dark Gray Belt/pX1\n/i00131/ce5e5e5Dark Gray Belt/pX1\n/i00361/ce5e5e5Gem/pX5\n/i00162/c4bf842Dust/pX1\nReceived: 13300 Copper
+T	đi thăm/cffde00{}Bà lão tội nghiệp/p	Visit /cffde00{}Poor Old Woman/p
+T	Bà lão tội nghiệp	Poor Old Woman
+T	Gửi bị hạn chế, dưới cấp 60 2 phút chỉ có thể gửi 1 bức thư, trên cấp 60 30 phút 1 bức	Mail restricted: below Lv 60, 1 mail every 2 min; Lv 60+, 1 mail every 30 min.
+T	Sold successfully: \n/i00211/ce5e5e5Mũ Công Chính/pX1\n/i00211/ce5e5e5Mũ Công Chính/pX1\n/i00211/ce5e5e5Mũ Mãnh Phong/pX1\n/i00212/c4bf842Broken Wind Helm/pX1\n/i00212/c4bf842Refined Helm/pX1\n/i00231/ce5e5e5Giáp Bạch Nhai/pX1\n/i00231/ce5e5e5Giáp Tụ Hải/pX1\n/i00232/c4bf842True Lord Robe/pX1\n/i00101/ce5e5e5Quần Sám Hối/pX1\n/i00101/ce5e5e5Quần Bách Linh/pX1\n/i00101/ce5e5e5Pure Brahma Pants/pX1\n/i00102/c4bf842Scholar Pants/pX1\n/i00102/c4bf842Quần Đế Hận/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00092/c4bf842Vengeance Boots/pX1\n/i00061/ce5e5e5Langya Sword/pX1\n/i00031/ce5e5e5Lưu Quang Nhẫn/pX1\n/i00121/ce5e5e5Flying Feather Spear/pX1\n/i00151/ce5e5e5Wilderness Crossbow/pX1\n/i00051/ce5e5e5Guardian Bow/pX1\n/i00052/c4bf842Tâm Linh Phá Hoại/pX1\n/i00361/ce5e5e5Tang Vật/pX5\n/i00361/ce5e5e5Bảo Thạch/pX9\nReceived: 30390 Copper	Sold successfully: \n/i00211/ce5e5e5Righteous Helm/pX1\n/i00211/ce5e5e5Righteous Helm/pX1\n/i00211/ce5e5e5Fierce Wind Helm/pX1\n/i00212/c4bf842Broken Wind Helm/pX1\n/i00212/c4bf842Refined Helm/pX1\n/i00231/ce5e5e5White Cliff Armor/pX1\n/i00231/ce5e5e5Sea-Gathering Armor/pX1\n/i00232/c4bf842True Lord Robe/pX1\n/i00101/ce5e5e5Repentance Pants/pX1\n/i00101/ce5e5e5Hundred-Spirit Pants/pX1\n/i00101/ce5e5e5Pure Brahma Pants/pX1\n/i00102/c4bf842Scholar Pants/pX1\n/i00102/c4bf842Emperor's Grudge Pants/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00092/c4bf842Vengeance Boots/pX1\n/i00061/ce5e5e5Langya Sword/pX1\n/i00031/ce5e5e5Flowing Light Blade/pX1\n/i00121/ce5e5e5Flying Feather Spear/pX1\n/i00151/ce5e5e5Wilderness Crossbow/pX1\n/i00051/ce5e5e5Guardian Bow/pX1\n/i00052/c4bf842Mind Shatterer/pX1\n/i00361/ce5e5e5Stolen Goods/pX5\n/i00361/ce5e5e5Gem/pX9\nReceived: 30390 Copper
+T	/cff0000【System】/pMi là đội viên không thể tự Nhảy bản đồ.	/cff0000【System】/pAs a party member, you cannot Map Jump on your own.
+T	Nhảy bản đồ.	Map Jump.
+T	Through this quest, exchange Knight Badges for Hero Badges to save bag space. Hero Badges yield more Gold Leaf: 34 Knight Badges = 34 Gold Leaf or 1 Hero Badge. 10 Hero Badges = 500 Gold Leaf (+47% bonus).(Nhiệm vụ này mỗi ngày có thể làm 1 lần)\n(/cffff00Through this quest, exchange Knight Badges for Hero Badges to save bag space. Hero Badges yield more Gold Leaf: 34 Knight Badges = 34 Gold Leaf or 1 Hero Badge. 10 Hero Badges = 500 Gold Leaf (+47% bonus)./p)\n\n/cffff00Objective: /pReceived/cffff00Knight Badge/p/cff000024/34/p\n/cffff00Reward:/pExp 3000  \n/i00204/cffa500Hero Badge/p    	Through this quest, exchange Knight Badges for Hero Badges to save bag space. Hero Badges yield more Gold Leaf: 34 Knight Badges = 34 Gold Leaf or 1 Hero Badge. 10 Hero Badges = 500 Gold Leaf (+47% bonus). (This quest can be done once daily)\n(/cffff00Through this quest, exchange Knight Badges for Hero Badges to save bag space. Hero Badges yield more Gold Leaf: 34 Knight Badges = 34 Gold Leaf or 1 Hero Badge. 10 Hero Badges = 500 Gold Leaf (+47% bonus)./p)\n\n/cffff00Objective: /pReceived /cffff00Knight Badge/p /cff000024/34/p\n/cffff00Reward:/pExp 3000  \n/i00204/cffa500Hero Badge/p    
+T	Túi Quà Valentine	Valentine Gift Pack
+T	Inside the tomb, /cff0000Minotaurs/p and /cff0000Undead Skeletons/p block our path. Defeat /cff0000Minotaurs/p and /cff0000Undead Skeletons/p, and we will enter the inner hall together to find the Sage.\n(/cffff00Defeat 12 /cff0000Minotaurs/p and 12 /cff0000Undead Skeletons/p /p)\n\n/cffff00Objective: /pDemolish/cffff00Ngưu Đầu/p/cff00005/12/p\nDemolish/cffff00Xương Tử Linh/p/cff00005/12/p\n/cffff00Reward:/pExp 5000  Silver3500  \n	Inside the tomb, /cff0000Minotaurs/p and /cff0000Undead Skeletons/p block our path. Defeat /cff0000Minotaurs/p and /cff0000Undead Skeletons/p, and we will enter the inner hall together to find the Sage.\n(/cffff00Defeat 12 /cff0000Minotaurs/p and 12 /cff0000Undead Skeletons/p /p)\n\n/cffff00Objective: /pDefeat /cffff00Minotaur/p /cff00005/12/p\nDefeat /cffff00Undead Skeleton/p /cff00005/12/p\n/cffff00Reward:/pExp 5000  Silver 3500  \n
+T	Ha!/cffffff丅ᕼíᑕᕼÁᗝ 乙ú/pMay quá, từ /cffa500Tân Lễ Bao/p mở được /cC63BE9Vòng Long Bảo Ngọc/p cấp truyền thuyết, mọi người mau tới kiếm lì xì đi!	Ha! /cffffff丅ᕼíᑕᕼÁᗝ 乙ú/p was so lucky—opening a /cffa500Novice Gift Pack/p yielded Legendary /cC63BE9Dragon Jade Ring/p! Hurry over and grab a Red Packet!
+T	Kiếm Càn Khôn	Qiankun Sword
+T	Demolish/cffff00Yêu Tóc Rắn/p/cff00000/1/p	Defeat /cffff00Snake-Haired Demon/p /cff00000/1/p
+T	Forcing /cff0000Snake-Haired Demon/p like me to act—I admit you have some skill. (/cFFFF00Triggered battle will begin; combat starts after dialogue./p)\n\n/cffff00Objective: /pDemolish/cffff00Yêu Tóc Rắn/p/cff00000/1/p\n/cffff00Reward:/pExp 6500  Silver2000  \n	Forcing /cff0000Snake-Haired Demon/p like me to act—I admit you have some skill. (/cFFFF00Triggered battle will begin; combat starts after dialogue./p)\n\n/cffff00Objective: /pDefeat /cffff00Snake-Haired Demon/p /cff00000/1/p\n/cffff00Reward:/pExp 6500  Silver 2000  \n
+T	Mộng Yểm biến mất	Nightmare Vanishes
+T	Đúng là ác mộng!	What a nightmare!
+T	Demolish/cffff00Kị Sĩ Chết/p/cff00000/6/p	Defeat /cffff00Death Knight/p /cff00000/6/p
+T	Demolish/cffff00Mộng Yểm/p/cff00000/1/p	Defeat /cffff00Nightmare/p /cff00000/1/p
+T	If you can defeat me, you may do as you please—but that's impossible! (/cFFFF00Battle triggers upon activation—combat starts immediately after dialogue./p)\n\n/cffff00Objective: /pDemolish/cffff00Mộng Yểm/p/cff00000/1/p\n/cffff00Reward:/pExp 6500  Silver3000  \n	If you can defeat me, you may do as you please—but that's impossible! (/cFFFF00Battle triggers upon activation—combat starts immediately after dialogue./p)\n\n/cffff00Objective: /pDefeat /cffff00Nightmare/p /cff00000/1/p\n/cffff00Reward:/pExp 6500  Silver 3000  \n
+T	Hắc Khung	Dark Sky
+T	Hoàn thành nhiệm vụ Mộ Phong Ấn	Complete Sealed Tomb Quest
+T	Mộng Yểm đã bị loại bỏ, chúng ta cũng coi như đã hoàn thành nhiệm vụ	Nightmare has been eliminated—our mission is finally complete.
+T	Hỏa Linh số lượng đông	Swarming Fire Spirits
+T	Chiến tranh Ác Ma	Demon War
+T	Mũ Hủy Diệt x 1	Destruction Helm x 1
+T	Sold successfully: \n/i00212/c4bf842Mũ Hủy Diệt/pX1\n/i00101/ce5e5e5Quần Bách Linh/pX1\n/i00211/ce5e5e5Mũ Mãnh Phong/pX1\n/i00021/ce5e5e5Hộ Vai Nghi Tế/pX1\n/i00021/ce5e5e5Hộ Vai Nghi Tế/pX1\n/i00211/ce5e5e5Mũ Quyết Vũ/pX1\nReceived: 9750 Copper	Sold successfully: \n/i00212/c4bf842Destruction Helm/pX1\n/i00101/ce5e5e5Hundred-Spirit Pants/pX1\n/i00211/ce5e5e5Fierce Wind Helm/pX1\n/i00021/ce5e5e5Ceremonial Spaulders/pX1\n/i00021/ce5e5e5Ceremonial Spaulders/pX1\n/i00211/ce5e5e5Decisive Feather Helm/pX1\nReceived: 9750 Copper
+T	Găng Xi Vương	Xi King Gloves
+T	Sold successfully: \n/i00012/c4bf842Dark Water Gloves/pX1\n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00131/ce5e5e5Dark Gray Belt/pX1\n/i00361/ce5e5e5Tang Vật/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00232/c4bf842Giáp Phục Thù/pX1\n/i00231/ce5e5e5Giáp Tụ Hải/pX1\n/i00101/ce5e5e5Pure Brahma Pants/pX1\nReceived: 10010 Copper	Sold successfully: \n/i00012/c4bf842Dark Water Gloves/pX1\n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00131/ce5e5e5Dark Gray Belt/pX1\n/i00361/ce5e5e5Stolen Goods/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00131/ce5e5e5White Cliff Belt/pX1\n/i00232/c4bf842Vengeance Armor/pX1\n/i00231/ce5e5e5Sea-Gathering Armor/pX1\n/i00101/ce5e5e5Pure Brahma Pants/pX1\nReceived: 10010 Copper
+T	Sold successfully: \n/i00211/ce5e5e5Mũ Mãnh Phong/pX1\n/i00101/ce5e5e5Quần Bách Linh/pX1\n/i00101/ce5e5e5Quần Bách Linh/pX1\n/i00101/ce5e5e5Quần Bách Linh/pX1\n/i00101/ce5e5e5Pure Brahma Pants/pX1\n/i00102/c4bf842Quần Phược Long/pX1\n/i00102/c4bf842Quần Đế Hận/pX1\n/i00102/c4bf842Python Pants/pX1\n/i00102/c4bf842Quần Phược Long/pX1\n/i00021/ce5e5e5Hộ Vai Nghi Tế/pX1\n/i00021/ce5e5e5Hộ Vai Nghi Tế/pX1\n/i00011/ce5e5e5Găng Quảng Thành/pX1\n/i00012/c4bf842Găng Xi Vương/pX1\n/i00012/c4bf842True Sovereign Gloves/pX1\n/i00062/c4bf842Kiếm Càn Khôn/pX1\n/i00062/c4bf842Hắc Khung/pX1\n/i00031/ce5e5e5Lưu Quang Nhẫn/pX1\n/i00361/ce5e5e5Bảo Thạch/pX4\nReceived: 31540 Copper	Sold successfully: \n/i00211/ce5e5e5Fierce Wind Helm/pX1\n/i00101/ce5e5e5Hundred-Spirit Pants/pX1\n/i00101/ce5e5e5Hundred-Spirit Pants/pX1\n/i00101/ce5e5e5Hundred-Spirit Pants/pX1\n/i00101/ce5e5e5Pure Brahma Pants/pX1\n/i00102/c4bf842Dragon-Binding Pants/pX1\n/i00102/c4bf842Emperor's Grudge Pants/pX1\n/i00102/c4bf842Python Pants/pX1\n/i00102/c4bf842Dragon-Binding Pants/pX1\n/i00021/ce5e5e5Ceremonial Spaulders/pX1\n/i00021/ce5e5e5Ceremonial Spaulders/pX1\n/i00011/ce5e5e5Guangcheng Gloves/pX1\n/i00012/c4bf842Xi King Gloves/pX1\n/i00012/c4bf842True Sovereign Gloves/pX1\n/i00062/c4bf842Qiankun Sword/pX1\n/i00062/c4bf842Dark Sky/pX1\n/i00031/ce5e5e5Flowing Light Blade/pX1\n/i00361/ce5e5e5Gem/pX4\nReceived: 31540 Copper
+T	Sold successfully: \n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00132/c4bf842Đai Dạ Ma/pX1\n/i00211/ce5e5e5Mũ Công Chính/pX1\nReceived: 5500 Copper	Sold successfully: \n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00132/c4bf842Night Demon Belt/pX1\n/i00211/ce5e5e5Righteous Helm/pX1\nReceived: 5500 Copper
+T	Tháp Mộng Cảnh x 1	Dream Tower x 1
+T	Lock item /i00144/cffa500Tháp Mộng Cảnh/p?	Lock item /i00144/cffa500Dream Tower/p?
+T	/i00144/cffa500Tháp Mộng Cảnh/p locked successfully!\nObtained locked stats: \n/c00ff00Unidentified Stat /p\n/c00ff00Unidentified Stat /p\n	/i00144/cffa500Dream Tower/p locked successfully!\nObtained locked stats: \n/c00ff00Unidentified Stat /p\n/c00ff00Unidentified Stat /p\n
+T	Sold successfully: \n/i00211/ce5e5e5Moshan Hat/pX1\n/i00211/ce5e5e5Mũ Công Chính/pX1\n/i00212/c4bf842Buddha Music Helm/pX1\n/i00212/c4bf842Mũ Cực Nguyên/pX1\n/i00101/ce5e5e5Quần Bách Linh/pX1\n/i00101/ce5e5e5Pure Brahma Pants/pX1\n/i00101/ce5e5e5Pure Brahma Pants/pX1\n/i00102/c4bf842Python Pants/pX1\n/i00102/c4bf842Quần Ám Thủy/pX1\n/i00091/ce5e5e5Ủng Bách Linh/pX1\n/i00091/ce5e5e5Pure Brahma Boots/pX1\n/i00052/c4bf842Tâm Linh Phá Hoại/pX1\n/i00361/ce5e5e5Bảo Thạch/pX5\nReceived: 21050 Copper	Sold successfully: \n/i00211/ce5e5e5Moshan Hat/pX1\n/i00211/ce5e5e5Righteous Helm/pX1\n/i00212/c4bf842Buddha Music Helm/pX1\n/i00212/c4bf842Polar Origin Helm/pX1\n/i00101/ce5e5e5Hundred-Spirit Pants/pX1\n/i00101/ce5e5e5Pure Brahma Pants/pX1\n/i00101/ce5e5e5Pure Brahma Pants/pX1\n/i00102/c4bf842Python Pants/pX1\n/i00102/c4bf842Dark Water Pants/pX1\n/i00091/ce5e5e5Hundred-Spirit Boots/pX1\n/i00091/ce5e5e5Pure Brahma Boots/pX1\n/i00052/c4bf842Mind Shatterer/pX1\n/i00361/ce5e5e5Gem/pX5\nReceived: 21050 Copper
+T	Sold successfully: \n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00132/c4bf842Đai Dạ Ma/pX1\n/i00211/ce5e5e5Mũ Mãnh Phong/pX1\nReceived: 5500 Copper	Sold successfully: \n/i00091/ce5e5e5Sea-Gathering Boots/pX1\n/i00132/c4bf842Night Demon Belt/pX1\n/i00211/ce5e5e5Fierce Wind Helm/pX1\nReceived: 5500 Copper
+T	Sold successfully: \n/i00211/ce5e5e5Moshan Hat/pX1\n/i00211/ce5e5e5Mũ Công Chính/pX1\n/i00211/ce5e5e5Mũ Mãnh Phong/pX1\n/i00211/ce5e5e5Mũ Mãnh Phong/pX1\n/i00211/ce5e5e5Mũ Mãnh Phong/pX1\n/i00211/ce5e5e5Mũ Quyết Vũ/pX1\n/i00212/c4bf842Dragon-Binding Helm/pX1\n/i00212/c4bf842Mũ Hủy Diệt/pX1\n/i00101/ce5e5e5Pure Brahma Pants/pX1\n/i00131/ce5e5e5Dark Gray Belt/pX1\n/i00132/c4bf842Polar Origin Belt/pX1\n/i00012/c4bf842Dark Water Gloves/pX1\n/i00361/ce5e5e5Bảo Thạch/pX6\nReceived: 21310 Copper	Sold successfully: \n/i00211/ce5e5e5Moshan Hat/pX1\n/i00211/ce5e5e5Righteous Helm/pX1\n/i00211/ce5e5e5Fierce Wind Helm/pX1\n/i00211/ce5e5e5Fierce Wind Helm/pX1\n/i00211/ce5e5e5Fierce Wind Helm/pX1\n/i00211/ce5e5e5Decisive Feather Helm/pX1\n/i00212/c4bf842Dragon-Binding Helm/pX1\n/i00212/c4bf842Destruction Helm/pX1\n/i00101/ce5e5e5Pure Brahma Pants/pX1\n/i00131/ce5e5e5Dark Gray Belt/pX1\n/i00132/c4bf842Polar Origin Belt/pX1\n/i00012/c4bf842Dark Water Gloves/pX1\n/i00361/ce5e5e5Gem/pX6\nReceived: 21310 Copper
+T	Người chơi dưới cấp 35 không thể thư trừ gửi CS	Players below Lv 35 cannot send mail (except CS).
+T	Sold successfully: \n/i00211/ce5e5e5Moshan Hat/pX1\n/i00212/c4bf842Purple Mist Helm/pX1\n/i00101/ce5e5e5Pure Brahma Pants/pX1\n/i00021/ce5e5e5Hộ Vai Nghi Tế/pX1\n/i00021/ce5e5e5Hộ Vai Nghi Tế/pX1\n/i00141/ce5e5e5Trượng Thiên Xà/pX1\n/i00162/c4bf842Cát Bụi/pX1\nReceived: 11250 Copper	Sold successfully: \n/i00211/ce5e5e5Moshan Hat/pX1\n/i00212/c4bf842Purple Mist Helm/pX1\n/i00101/ce5e5e5Pure Brahma Pants/pX1\n/i00021/ce5e5e5Ceremonial Spaulders/pX1\n/i00021/ce5e5e5Ceremonial Spaulders/pX1\n/i00141/ce5e5e5Sky Snake Staff/pX1\n/i00162/c4bf842Dust/pX1\nReceived: 11250 Copper
+T	Không thể gửi vật phẩm khóa	Cannot send locked items.
+T	Mũ Chân Quân	True Sovereign Helm
+T	Diệt Ma Ưng	Slay Demon Hawks
+T	/cFF0000Ca*rn/p, nhiều đồng đội của ta chết ở đây, ta phải tiếp tục ở đây chiến đấu với yêu quái…	/cFF0000Ca*rn/p, many of my comrades fell here—I must stay and keep fighting these monsters…
+T	Lông Ma Ưng	Demon Hawk Feather
+T	An táng	Burial
+T	Cám ơn mi	Thank you
+T	Găng Bác Học	Scholar Gloves
+T	Dực thú	Winged Beast
+T	Tộc Vạn Thú chúng ta không có cách đối phó với /cFF0000Ưng Nhân/p trên trời!/c00ff00Ca*rn/p, mi có thể giúp chúng ta không?	Our Beast Tribe has no way to fight the /cFF0000Hawkmen/p in the sky! /c00ff00Ca*rn/p, can you help us?
+T	Quần Cực Nguyên	Polar Origin Pants
+T	Ủng Hãn Dương	Hanyang Boots
+T	/c00FF00Ca*rn/p mau giúp chúng ta! Đây đều là người tộc ta… Nhưng họ đều đã biến thành Người Sói, mất đi tâm trí.	/c00FF00Ca*rn/p, hurry and help us! These are all our kin… Yet they've turned into Werewolves and lost their minds.
+T	Đai Hãn Dương	Hanyang Belt
+T	/c00ff00Ca*rn/p, đừng cậy hơn người, hợp lực đánh bại Yêu Tôn Giả mới là thượng sách	/c00ff00Ca*rn/p, don't be reckless—joining forces to defeat Demon Venerable is the wisest course.
+T	Chết đi!	Die!
+T	Pháp Bào Ám Thủy	Dark Water Robe
+T	Hộ Vai Hóa Thân	Avatar Spaulders
+T	Linh Thảo	Spirit Herb
+T	Giáp Đế Hận	Emperor's Grudge Armor
+T	Sold successfully: \n/i00012/c4bf842Găng Bác Học/pX1\n/i00011/ce5e5e5Black Iron Gloves/pX1\n/i00091/ce5e5e5Ủng Hãn Dương/pX1\n/i00091/ce5e5e5Ủng Hãn Dương/pX1\n/i00102/c4bf842Night Demon Pants/pX1\nReceived: 8500 Copper	Sold successfully: \n/i00012/c4bf842Scholar Gloves/pX1\n/i00011/ce5e5e5Black Iron Gloves/pX1\n/i00091/ce5e5e5Hanyang Boots/pX1\n/i00091/ce5e5e5Hanyang Boots/pX1\n/i00102/c4bf842Night Demon Pants/pX1\nReceived: 8500 Copper
+T	Hộ Vai Tử Vụ	Purple Mist Spaulders
+T	Summary:  và Linh Xà对话	Summary: Talk with Spirit Snake
+T	Man Yêu Vương	Barbarian Demon King
+T	Yêu Tướng	Demon General
+T	Yêu Sư	Demon Shaman
+T	Vu Độc Sư	Voodoo Master
+T	Hạ Yêu Sư	Defeat Demon Shaman
+T	Không ngờ viện binh của Yêu Vương tới nhanh tới vậy./c00ff00Ca*rn/p, hãy diệt /cff0000Man Binh/p, đừng để chúng phá cầu treo	I didn't expect the Demon King's reinforcements to arrive so fast. /c00ff00Ca*rn/p, defeat the /cff0000Barbarian Soldiers/p—don't let them destroy the suspension bridge!
+T	Nỏ Băng Nha	Ice Fang Crossbow
+T	【/c00ff00Chuyên Gia Guinness Ma Công/p】，b137954,Vô♉Danh，Chuyên Gia Guinness Ma Công online，vỗ tay nào	【/c00ff00Magic ATK Guinness Expert/p】, b137954, Vô♉Danh, Magic ATK Guinness Expert is online—give a round of applause!
+T	Demolish/cffff00Vu Độc Sư/p/cff00000/12/p	Defeat /cffff00Voodoo Master/p /cff00000/12/p
+T	Ủng Nghi Tế	Ceremonial Boots
+T	Nhìn Yêu Tướng ở trước mặt Ca*rn ngã xuống, Yêu Vương không hề lo lắng.	Watching his Demon Generals fall before Ca*rn, the Demon King shows no concern.
+T	Đai Tịnh Phạm	Pure Brahma Belt
+T	Lâu rồi không gặp, /c00ff00Ca*rn/p, Tộc Nguyệt Lang và Tộc Vạn Thú sẽ giúp mi đánh bại Yêu Vương!	Long time no see, /c00ff00Ca*rn/p! The Moon Wolf Tribe and Beast Tribe will help you defeat the Demon King!
+T	Nỏ Gián Điệp	Spy Crossbow
+T	Đai Phược Long	Dragon-Binding Belt
+T	Sold successfully: \n/i00371/ce5e5e5Linh Thảo/pX2\n/i00091/ce5e5e5Ủng Hãn Dương/pX1\nReceived: 1450 Copper	Sold successfully: \n/i00371/ce5e5e5Spirit Herb/pX2\n/i00091/ce5e5e5Hanyang Boots/pX1\nReceived: 1450 Copper
+T	Sold successfully/i00303/c42adf8Gỗ Vụn Cấp 5/p x 1	Sold successfully /i00303/c42adf8Lv 5 Scrap Wood/p x 1
+T	Cấp 5	Lv 5
+T	/i00312/c4bf842Đá Vụn Cấp 4/p x 1  /i0202050\nUnlocked    Building Material\nRare building material crafted at the National Quarry\n	/i00312/c4bf842Crushed Stone Lv 4/p x 1  /i0202050\nUnlocked    Building Material\nRare building material crafted at the National Quarry\n
+T	Are you sure you want to sell /i00312/c4bf842Đá Vụn Cấp 4/p?	Are you sure you want to sell /i00312/c4bf842Crushed Stone Lv 4/p?
+T	Sold successfully/i00312/c4bf842Đá Vụn Cấp 4/p x 1\nReceived 50 Copper	Sold successfully/i00312/c4bf842Lv 4 Scrap Stone/p x 1\nReceived 50 Copper
+T	Gần đây trong sa mạc có nhiều quái mới, nếu mi muốn tới cứ tới. Nhiệm vụ này mỗi ngày có thể hoàn thành 2 lần.	Lately, many new monsters have appeared in the desert—feel free to head there anytime. This quest can be completed twice daily.
+T	Động Kỳ Bí 1	Mystery Cave 1
+T	Cây Kì Quái	Strange Tree
+T	Thích Khách Khả Lợi	Assassin Keli
+T	Mi sẽ phải chết ở đây.	You will die here.
+T	Thích Khách	Assassin
+T	Sú Đông Hải Kể Chuyện	Su Donghai's Tale
+T	Quỷ Hút Máu	Bloodsucking Ghost
+T	Khủng Thụ	Terror Tree
+T	Hút Máu	Bloodsuck
+T	Bí bảo trong động	Hidden Cave Treasure
+T	Cấp 40 trở lên mới có thể nhận nhiệm vụ này.	Only players Lv 40 or above can accept this quest.
+T	Tầm Bảo Tạp Lợi nói chuyện	Talk to Treasure Hunter Ka Li
+T	Sold successfully: \n/i00212/c4bf842Mũ Chân Quân/pX1\n/i00022/c4bf842Cold River Spaulders/pX1\n/i00091/ce5e5e5Ủng Hãn Dương/pX1\n/i00101/ce5e5e5Fierce Wind Pants/pX1\n/i00101/ce5e5e5Fierce Wind Pants/pX1\n/i00131/ce5e5e5Đai Hãn Dương/pX1\n/i00371/ce5e5e5Linh Thảo/pX2\n/i00131/ce5e5e5Đai Tịnh Phạm/pX1\n/i00132/c4bf842Đai Phược Long/pX1\nReceived: 12950 Copper	Sold successfully: \n/i00212/c4bf842True Sovereign Helm/pX1\n/i00022/c4bf842Cold River Spaulders/pX1\n/i00091/ce5e5e5Hanyang Boots/pX1\n/i00101/ce5e5e5Fierce Wind Pants/pX1\n/i00101/ce5e5e5Fierce Wind Pants/pX1\n/i00131/ce5e5e5Hanyang Belt/pX1\n/i00371/ce5e5e5Spirit Herb/pX2\n/i00131/ce5e5e5Pure Brahma Belt/pX1\n/i00132/c4bf842Dragon-Binding Belt/pX1\nReceived: 12950 Copper
+T	Sold successfully: \n/i00211/ce5e5e5Guangcheng Hat/pX1\n/i00211/ce5e5e5Guangcheng Hat/pX1\n/i00232/c4bf842Pháp Bào Ám Thủy/pX1\n/i00101/ce5e5e5Fierce Wind Pants/pX1\n/i00022/c4bf842Hộ Vai Tử Vụ/pX1\n/i00131/ce5e5e5Đai Hãn Dương/pX1\n/i00131/ce5e5e5Đai Tịnh Phạm/pX1\n/i00091/ce5e5e5Ủng Nghi Tế/pX1\n/i00091/ce5e5e5Ủng Nghi Tế/pX1\n/i00061/ce5e5e5Nether Spring Sword/pX1\n/i00162/c4bf842God Island/pX1\n/i00162/c4bf842Nỏ Gián Điệp/pX1\n/i00152/c4bf842Nỏ Băng Nha/pX1\n/i00371/ce5e5e5Linh Thảo/pX1\nReceived: 23850 Copper	Sold successfully: \n/i00211/ce5e5e5Guangcheng Hat/pX1\n/i00211/ce5e5e5Guangcheng Hat/pX1\n/i00232/c4bf842Dark Water Robe/pX1\n/i00101/ce5e5e5Fierce Wind Pants/pX1\n/i00022/c4bf842Purple Mist Spaulders/pX1\n/i00131/ce5e5e5Hanyang Belt/pX1\n/i00131/ce5e5e5Pure Brahma Belt/pX1\n/i00091/ce5e5e5Ceremonial Boots/pX1\n/i00091/ce5e5e5Ceremonial Boots/pX1\n/i00061/ce5e5e5Nether Spring Sword/pX1\n/i00162/c4bf842God Island/pX1\n/i00162/c4bf842Spy Crossbow/pX1\n/i00152/c4bf842Ice Fang Crossbow/pX1\n/i00371/ce5e5e5Spirit Herb/pX1\nReceived: 23850 Copper
+T	Sold successfully: \n/i00011/ce5e5e5Black Iron Gloves/pX1\n/i00021/ce5e5e5Ridge Mountain Spaulders/pX1\n/i00102/c4bf842Quần Cực Nguyên/pX1\n/i00091/ce5e5e5Ủng Hãn Dương/pX1\nReceived: 6000 Copper	Sold successfully: \n/i00011/ce5e5e5Black Iron Gloves/pX1\n/i00021/ce5e5e5Ridge Mountain Spaulders/pX1\n/i00102/c4bf842Extreme Origin Pants/pX1\n/i00091/ce5e5e5Hanyang Boots/pX1\nReceived: 6000 Copper
+T	Sell /i00104/cffa500Quần Ám Mộ/p?	Sell /i00104/cffa500Dark Tomb Pants/p?
+T	Sold successfully: \n/i00101/ce5e5e5Fierce Wind Pants/pX1\n/i00021/ce5e5e5Hộ Vai Hóa Thân/pX1\n/i00091/ce5e5e5Ủng Hãn Dương/pX1\n/i00091/ce5e5e5Ủng Hãn Dương/pX1\n/i00151/ce5e5e5Nỏ Viễn Chinh/pX1\n/i00371/ce5e5e5Linh Thảo/pX2\nReceived: 7200 Copper	Sold successfully: \n/i00101/ce5e5e5Fierce Wind Pants/pX1\n/i00021/ce5e5e5Avatar Spaulders/pX1\n/i00091/ce5e5e5Hanyang Boots/pX1\n/i00091/ce5e5e5Hanyang Boots/pX1\n/i00151/ce5e5e5Expedition Crossbow/pX1\n/i00371/ce5e5e5Spirit Herb/pX2\nReceived: 7200 Copper
+T	Kiếm Xuyên Tâm(Lv 6)	Heart-Pierce Sword(Lv 6)
+T	Giúp họ hạ Cổ Thi!	Help them defeat the Ancient Corpses!
+T	Tới Cổ Mộ Tầng 2	Go to Ancient Tomb 2F
+T	Cổ Mộ Tầng 2	Ancient Tomb 2F
+T	Mũ Hãn Dương	Hanyang Helm
+T	Đai Hóa Thân	Avatar Belt
+T	/c00FF00Ca*rn/p, chúng ta mau chạy thôi...	/c00FF00Ca*rn/p, let's run quickly...
+T	/c00FF00Ca*rn/p, nếu trúng thi độc, hãy giúp ta kết liễu.	/c00FF00Ca*rn/p, if I am afflicted by corpse poison, please end me.
+T	Cổ Ly	Gu Li
+T	Ếch Độc	Poison Toad
+T	Tử khí	Death Miasma
+T	Summary: Tới Cổ Mộ Tầng 3	Summary: Go to Ancient Tomb 3F
+T	Hạ Cổ Ly	Defeat Gu Li
+T	Hỏa thiêu	Cremate
+T	Hủy quan tài, đường để tử khí thoát ra. (/c00FF00Tử Sa dùng lửa đốt quan tài.../p)	Destroy the coffin—don't let the death miasma escape. (/c00FF00Zi Sha sets fire to the coffin.../p)
+T	Đường tắt	Shortcut
+T	Demolish/cffff00Cổ Ly/p/cff00000/1/p	Defeat /cffff00Gu Li/p /cff00000/1/p
+T	Mũ Bách Linh	Hundred-Spirit Helm
+T	Huyết chú	Blood Curse
+T	Chúng ta đã phá hết huyết chú, vậy mà ở đây lại có huyết chú, chứng tỏ chủ mộ đã hồi sinh	We already broke all the blood curses, yet another one appeared here—the tomb's master has revived!
+T	Tới Chủ Mộ Thất	Go to Main Burial Chamber
+T	Võ Tướng Mất Đầu	Headless General
+T	U linh huyết chú	Phantom Blood Curse
+T	U Nữ	Nether Maiden
+T	Xương Huyết Chú	Bone Blood Curse
+T	Cổ Thi huyết chú	Ancient Corpse Blood Curse
+T	Ác QuỷXương	Bone Fiend
+T	Ác Quỷ Xương	Bone Fiend
+T	Hủ Thi	Rotting Corpse
+T	Received/cffff00Hủ Thi/p/cff00000/10/p	Received /cffff00Rotting Corpse/p /cff00000/10/p
+T	You must defeat /cFF0000Headless General/p to break the blood curse!\n\n/cffff00Objective: /pDemolish/cffff00Võ Tướng Mất Đầu/p/cff00000/1/p\n/cffff00Reward:/pExp 4000  Silver2000  \n	You must defeat /cFF0000Headless General/p to break the blood curse!\n\n/cffff00Objective: /pDefeat /cffff00Headless General/p /cff00000/1/p\n/cffff00Reward:/pExp 4000  Silver2000  \n
+T	Received/cffff00Hủ Thi/p/cff000010/10/p	Received /cffff00Rotting Corpse/p /cff000010/10/p
+T	A massive dark shadow appears...\n/cffff00Done: /pReceived/cffff00Hủ Thi/p/cff000010/10/p\n/cffff00Reward:/pExp 4000  Silver1500  \n	A massive dark shadow appears...\n/cffff00Done: /pReceived /cffff00Rotting Corpse/p /cff000010/10/p\n/cffff00Reward:/pExp 4000  Silver1500  \n
+T	Demolish/cffff00Ác Quỷ Xương/p/cff00000/1/p	Defeat /cffff00Bone Fiend/p /cff00000/1/p
+T	You must defeat /cFF0000Bone Fiend/p to break the blood curse!\n\n/cffff00Objective: /pDemolish/cffff00Ác Quỷ Xương/p/cff00000/1/p\n/cffff00Reward:/pExp 4000  Silver2000  \n	You must defeat /cFF0000Bone Fiend/p to break the blood curse!\n\n/cffff00Objective: /pDefeat /cffff00Bone Fiend/p /cff00000/1/p\n/cffff00Reward:/pExp 4000  Silver2000  \n
+T	Demolish/cffff00U Nữ/p/cff00000/1/p	Defeat /cffff00Nether Maiden/p /cff00000/1/p
+T	You must defeat /cFF0000Nether Maiden/p to break the blood curse!\n\n/cffff00Objective: /pDemolish/cffff00U Nữ/p/cff00000/1/p\n/cffff00Reward:/pExp 4000  Silver2000  \n	You must defeat /cFF0000Nether Maiden/p to break the blood curse!\n\n/cffff00Objective: /pDefeat /cffff00Nether Maiden/p /cff00000/1/p\n/cffff00Reward:/pExp 4000  Silver2000  \n
+T	Summary: Tới Chủ Mộ Thất	Summary: Go to Main Burial Chamber
+T	Quỷ Hộ Lăng	Tomb Guard Ghost
+T	Tướng Hộ Lăng	Tomb Guard General
+T	Hán Vương	Han King
+T	Quỷ Dạ Xoa	Yaksha Ghost
+T	Sư Tử Đá	Stone Lion
+T	Du Hồn	Wandering Soul
+T	Ô Dương Thú	Black Ram Beast
+T	Xạ Thủ Hộ Lăng	Tomb Guard Archer
+T	Lính Hộ Lăng	Tomb Guard Soldier
+T	Trước mặt chúng ta xuất hiện /cFF0000Lính Hộ Lăng/p, nghênh chiến thôi, /c00FF00Ca*rn/p!	/cFF0000Tomb Guard Soldiers/p have appeared ahead—prepare for battle, /c00FF00Ca*rn/p!
+T	Tộc ta không ai sống tới 40 tuổi. Nghe nói ở Mộ Hán Vương có thuật trường thọ, ta phải tới đây	No one in my clan lives past 40. I heard Han King's Tomb holds a longevity secret, so I had to come.
+T	Hủy tường quỷ	Destroy Ghost Wall
+T	Demolish/cffff00Quỷ Hộ Lăng/p/cff00000/20/p\nDemolish/cffff00Tomb Guard Shaman/p/cff00000/20/p	Defeat /cffff00Tomb Guard Ghost/p /cff00000/20/p\nDefeat /cffff00Tomb Guard Shaman/p /cff00000/20/p
+T	/cffff00Objective: /pDemolish/cffff00Quỷ Hộ Lăng/p/cff000020/20/p\nDemolish/cffff00Tomb Guard Shaman/p/cff00000/20/p\n/cFF0000Tomb Guards/p are /cFFFFFFwaiting to ambush/p us. Prepare for battle!\n	/cffff00Objective: /pDefeat /cffff00Tomb Guard Ghost/p /cff000020/20/p\nDefeat /cffff00Tomb Guard Shaman/p /cff00000/20/p\n/cFF0000Tomb Guards/p are /cFFFFFFwaiting to ambush/p us. Prepare for battle!\n
+T	Phong quan thuật	Coffin-Sealing Spell
+T	Quan tài của Hán Vương bị bùa chú, không thể dùng ngoại lực để mở. Đánh bại Tướng Hộ Lăng, phá giải bùa chú	Han King's coffin is sealed by a spell and cannot be opened by brute force. Defeat the Tomb Guard General to break the spell.
+T	Hán Vương hiện thân	Han King Appears
+T	Ra rồi! Bí tịch trường thọ chắc ở trên người /cFF0000Hán Vương/p, ra tay đi	He's out! The Longevity Manual must be on /cFF0000Han King/p—strike now!
+T	Tiệu diệt Võ Tướng bảo vệ lăng mộ đi	Eliminate the Generals guarding the tomb!
+T	Demolish/cffff00Xạ Thủ Hộ Lăng/p/cff00000/20/p\nDemolish/cffff00Tướng Hộ Lăng/p/cff00000/1/p	Defeat /cffff00Tomb Guard Archer/p /cff00000/20/p\nDefeat /cffff00Tomb Guard General/p /cff00000/1/p
+T	/c00FF00Ca*rn/p yên tâm, cái gì đáng giá sẽ thuộc về mi. Ta chỉ lấy bí tịch	Don't worry, /c00FF00Ca*rn/p—anything valuable is yours. I only want the secret manual.
+T	Thương Thanh Xà	Green Snake Spear
+T	Hán Vương Cổ Thi	Han King Ancient Corpse
+T	Hoàn thành nhiệm vụ cao cấp Mộ Hán Vương	Complete Advanced Han King Tomb Quest
+T	nhiệm vụ Mộ Hán Vương trung cấp	Intermediate Han King Tomb Quest
+T	Sold successfully: \n/i00012/c4bf842Buddha Music Gloves/pX1\n/i00211/ce5e5e5Mũ Hãn Dương/pX1\n/i00021/ce5e5e5Hundred-Spirit Shoulder Pads/pX1\n/i00211/ce5e5e5Mũ Bách Linh/pX1\n/i00321/ce5e5e5Broken Bone/pX1\n/i00321/ce5e5e5Poison Tongue/pX2\n/i00321/ce5e5e5Hủ Thi/pX2\n/i00031/ce5e5e5Tiger Fang Blade/pX1\n/i00122/c4bf842Thương Thanh Xà/pX1\nReceived: 10000 Copper	Sold successfully: \n/i00012/c4bf842Buddha Music Gloves/pX1\n/i00211/ce5e5e5Hanyang Helm/pX1\n/i00021/ce5e5e5Hundred-Spirit Shoulder Pads/pX1\n/i00211/ce5e5e5Hundred-Spirit Helm/pX1\n/i00321/ce5e5e5Broken Bone/pX1\n/i00321/ce5e5e5Poison Tongue/pX2\n/i00321/ce5e5e5Rotting Corpse/pX2\n/i00031/ce5e5e5Tiger Fang Blade/pX1\n/i00122/c4bf842Green Snake Spear/pX1\nReceived: 10000 Copper
+T	Sold successfully: \n/i00271/ce5e5e5Novice Guardian Ring/pX1\n/i00132/c4bf842Xi King Belt/pX1\n/i00131/ce5e5e5Đai Hóa Thân/pX1\n/i00131/ce5e5e5Righteous Belt/pX1\n/i00131/ce5e5e5Righteous Belt/pX1\n/i00131/ce5e5e5Righteous Belt/pX1\nReceived: 9000 Copper	Sold successfully: \n/i00271/ce5e5e5Novice Guardian Ring/pX1\n/i00132/c4bf842Xi King Belt/pX1\n/i00131/ce5e5e5Avatar Belt/pX1\n/i00131/ce5e5e5Righteous Belt/pX1\n/i00131/ce5e5e5Righteous Belt/pX1\n/i00131/ce5e5e5Righteous Belt/pX1\nReceived: 9000 Copper
+T	Giáp Đế Hận x 1	Emperor's Grudge Armor x 1
+T	Sold successfully: \n/i00232/c4bf842Giáp Đế Hận/pX1\n/i00131/ce5e5e5Đai Hãn Dương/pX1\n/i00091/ce5e5e5Ủng Nghi Tế/pX1\n/i00011/ce5e5e5Black Iron Gloves/pX1\n/i00371/ce5e5e5Linh Thảo/pX2\n/i00132/c4bf842Vengeance Belt/pX1\n/i00131/ce5e5e5Sea-Gathering Belt/pX1\n/i00211/ce5e5e5Mũ Hãn Dương/pX1\n/i00211/ce5e5e5Mũ Hãn Dương/pX1\n/i00021/ce5e5e5Hundred-Spirit Shoulder Pads/pX1\n/i00021/ce5e5e5Hundred-Spirit Shoulder Pads/pX1\nReceived: 14200 Copper	Sold successfully: \n/i00232/c4bf842Emperor's Grudge Armor/pX1\n/i00131/ce5e5e5Hanyang Belt/pX1\n/i00091/ce5e5e5Ceremonial Boots/pX1\n/i00011/ce5e5e5Black Iron Gloves/pX1\n/i00371/ce5e5e5Spirit Herb/pX2\n/i00132/c4bf842Vengeance Belt/pX1\n/i00131/ce5e5e5Sea-Gathering Belt/pX1\n/i00211/ce5e5e5Hanyang Helm/pX1\n/i00211/ce5e5e5Hanyang Helm/pX1\n/i00021/ce5e5e5Hundred-Spirit Shoulder Pads/pX1\n/i00021/ce5e5e5Hundred-Spirit Shoulder Pads/pX1\nReceived: 14200 Copper
+T	Sold successfully: \n/i00011/ce5e5e5White Cliff Gloves/pX1\n/i00321/ce5e5e5Broken Bone/pX2\n/i00321/ce5e5e5Poison Tongue/pX1\n/i00211/ce5e5e5Mũ Bách Linh/pX1\n/i00321/ce5e5e5Hủ Thi/pX2\nReceived: 2500 Copper	Sold successfully: \n/i00011/ce5e5e5White Cliff Gloves/pX1\n/i00321/ce5e5e5Broken Bone/pX2\n/i00321/ce5e5e5Poison Tongue/pX1\n/i00211/ce5e5e5Hundred-Spirit Helm/pX1\n/i00321/ce5e5e5Rotting Corpse/pX2\nReceived: 2500 Copper
+T	Bảo vệ thương lộ ở Đồng Tuyệt Vọng	Protect Trade Routes in Despair Plains
+T	Hi vọng mi có thể giúp được!	I hope you can help!
+T	[Tinh anh]Nhiệm vụ Rừng Dạ Ngữ	[Elite] Night Whisper Forest Quest
+T	Mi tới rồi ư, tới thật đúng lúc.	You're here! Right on time.
+T	Nhiệm vụ điều tra Rừng Viễn Cổ	Ancient Forest Investigation Quest
+T	Thông qua Trạm Phi Hành tới Rừng Viễn Cổ.	Travel to Ancient Forest via the Flight Station.
+T	Thủ vệ Rừng Viễn Cổ báo tin, trong rừng có chuyện lạ. Hãy tăng viện điều tra, nếu mi có thời gian hãy tới giúp.	The Ancient Forest Guard reported strange occurrences in the forest. Reinforce the investigation if you have time.
+T	Tăng viện đã tới rồi	Reinforcements Have Arrived
+T	Nhiệm vụ sự kiện Tết Mỹ Nữ	Beauty Festival Event Quest
+T	Các muội muội, ngày tết vui vẻ. Cám ơn đã ủng hộ Phong Vân. Chúc mọi người chơi game vui vẻ.	Happy festival, sisters! Thank you for supporting World of Legends. Have a great time playing!
+T	Đây là nhiệm vụ của người chơi cấp 30 trở lên	This quest is for players Lv 30 and above.
+T	Nhiệm vụ Tết Mỹ Nữ không phức tạp, sau khi hoàn thành nhiệm vụ sẽ nhận được nhiều exp và phần thưởng, ngoài ra  còn có thú cưỡi kị sĩ. Ta sẽ đưa mi tới bản đồ nhiệm vụ	The Beauty Festival quest is simple and rewards generous EXP, prizes, plus a Knight Mount upon completion. I'll send you to the quest map.
+T	Thương đội thường bị Dã Nhân tập kích. Hiện chúng ta đang triệu tập đội ngũ tới giải quyết vấn đề an toàn, Nếu mi đồng ý, ta sẽ đưa mi tới Đồng Tuyệt Vọng. Mi cũng có thể thông qua Trạm Phi Hành để đi.\n\n	Caravans are frequently ambushed by Savages. We are gathering a team to secure the route. If you agree, I'll send you to Despair Plains, or you can travel via the Flight Station.\n\n
+T	Summary: Tới Đồng Tuyệt Vong giải quyết vấn đề an toàn của thương đội!	Summary: Go to Despair Plains to secure the caravan route!
+T	 Bị Cướp Đi	 Was Robbed
+T	Giáp Công Chính	Justice Armor
+T	Mũ Hóa Thân	Avatar Helm
+T	cùng đi cướp lại hàng.	go reclaim the goods together.
+T	Hộ Vai Công Chính	Justice Spaulders
+T	bỏ chạy. Giờ hắn không rõ ở đâu, hãy đuổi theo y.	fled. His whereabouts are unknown—chase after him.
+T	Giáp Hủy Diệt	Destruction Armor
+T	Giúp tộc Dã Nhân	Help the Savage Tribe
+T	Đánh bại /cff0000Lính Vong Linh/p Nói chuyện với /cff0000Dã Nhân/p	Defeat /cff0000Undead Soldier/p, Talk to /cff0000Savage/p
+T	Là /cff0000Lính Vong Linh/p, chúng đang tấn công, hãy tới cứu /cff0000Dã Nhân/p!	It's /cff0000Undead Soldiers/p! They're attacking—go save the /cff0000Savages/p!
+T	Diệt /cff0000Lính Vong Linh/p , cứu /cff0000Dã Nhân/p!	Eliminate /cff0000Undead Soldiers/p and save /cff0000Savages/p!
+T	Lão đại, người về rồi!	Boss, you're back!
+T	Bạch Vô Thường	White Impermanence
+T	Mi mà cũng dám khiêu chiến với ta sao?	You dare challenge me?
+T	Hạ Huyết Ma	Defeat Blood Demon
+T	Hộ Vai Quyết Vũ	Jueyu Spaulders
+T	Nguồn vong linh	Source of the Undead
+T	Thực lực của Vong Linh không như trước, nhưng /cff0000Kị Sĩ Chết/p và /cff0000Vu Sư Vong Linh/p vẫn là uy hiếp của chúng ta. Hãy diệt /cff0000Kị Sĩ Chết/p và /cff0000Vu Sư Vong Linh/p.	The Undead are weaker than before, yet /cff0000Death Knights/p and /cff0000Undead Shamans/p remain a threat. Eliminate /cff0000Death Knights/p and /cff0000Undead Shamans/p.
+T	Diệt /cff0000Kị Sĩ Chết/p và /cff0000Vu Sư Vong Linh/p	Eliminate /cff0000Death Knights/p and /cff0000Undead Shamans/p
+T	Vong linh không bị diệt, chúng ta không thể an tâm.	Until the Undead are wiped out, we cannot rest easy.
+T	Oán Linh lại gần	Approaching Vengeful Spirits
+T	Cẩn thận bảo vệ Thôn Nữ, diệt /cff0000Oán Linh/p.	Protect the Village Maiden carefully and defeat /cff0000Vengeful Spirits/p.
+T	(/cFFFF00Xung quanh nổi hàn phong, một vài thiếu nữ bay trên không xuất hiện. Họ lẽ nào là Oán Linh mà Thôn Nữ nói. Hãy bảo vệ Thôn Nữ, diệt /cff0000Oán Linh/p./p)	(/cFFFF00A chilling wind rises as several floating maidens appear. Could they be the Vengeful Spirits she spoke of? Protect the Village Maiden and defeat /cff0000Vengeful Spirits/p./p)
+T	Thôn dân chết đi đều hóa thành /cff0000Oán Linh/p, tập kích người qua đường	Deceased villagers turn into /cff0000Vengeful Spirits/p and ambush passersby.
+T	Mi dám làm bị thương tỉ muội của ta.	How dare you injure my sisters!
+T	Thôn Nữ bỏ trốn	The Village Maiden Fled
+T	Nói chuyện với /cff0000Dã Nhân/p.	Talk to /cff0000Savage/p.
+T	Người con gái đó lẽ nào là oán linh trong động.	Could that girl have been a vengeful spirit from the cave?
+T	Động huyệt nguy hiểm	Dangerous Cave
+T	Oán Linh bị Thực Ma yểm bùa. Linh hồn không thể siêu thoát, thường dẫn dụ khách qua đường vào chỗ vắng giết hại, /cFFFFFFđi về phía trước/p chính là tầng 2 động huyệt! Hãy vào cứu người!	The Vengeful Spirits are cursed by Devourers and cannot pass on, luring travelers into secluded spots to slay them. /cFFFFFFHead forward/p to reach Floor 2 of the cave and save the captives!
+T	Đây, đây là?	Th-this is...?
+T	Quái vật của tầng 2	Monsters of Floor 2
+T	Diệt /cff0000Hủ Sư/p.	Eliminate /cff0000Rotting Lions/p.
+T	Đám quái vật ở tầng 2Động Hàn Băng Tầng 2 là gì? Sư Tử? Chỉ có điều cơ thể chúng đang thối rữa. Chúng sắp đánh tới, tiêu diệt chúng	What are those monsters in Frost Cave Floor 2? Lions? Only their bodies are rotting away. They're charging—destroy them!
+T	/cff0000Hủ Sư/p sắp đánh tới, hãy tiêu diệt chúng	/cff0000Rotting Lions/p are about to attack—destroy them!
+T	Động Hàn Băng càng ngày càng cổ quái	Frost Cave is growing stranger by the moment.
+T	Đã nhận đồ giám quái vật Hủ Sư	Obtained Monster Codex: Rotting Lion
+T	/cFFFFFFĐi về phía trước/p chính là tầng 2 động huyệt. Chúng ta phải cứu người rồi rời khỏi đây	/cFFFFFFAhead/p lies Floor 2 of the cave. We must rescue the captives and get out of here.
+T	Ta nghe thấy tiếng kêu trong động	I hear cries from inside the cave.
+T	Thực Ma đáng ghét.	Cursed Devourers.
+T	Người Bị Bắt	The Captives
+T	Không thể quên hình dáng những người đã chết.	I can never forget the faces of the dead.
+T	Ngăn chăn âm mưu của Thực Ma	Stop the Devourers' Plot
+T	Oán Linh Giận Dữ	Furious Vengeful Spirit
+T	Ma Đoạt Hồn	Soul-Snatching Demon
+T	Tiếng kêu trong động	Cries in the Cave
+T	Tộc nhân ta chắc bị nhốt ở đây, đi theo ta, /cFFFFFFđi theo hướng âm thanh vọng tới/p.	My tribesmen must be trapped here—follow me, /cFFFFFFhead toward the sound/p.
+T	Là Thực Ma!	It's a Devourer!
+T	Nơi bảo vệ nghiêm ngặt	Heavily Guarded Place
+T	Hạ đám /cff0000Lính Thực Ma/p, rồi vào xem có Dã Nhân ở trong không	Defeat the /cff0000Devourer Soldiers/p, then check inside for any Savages.
+T	Nhiều /cff0000Lính Thực Ma/p ở đây, người tộc ta chắc ở trong. Đánh hạ đám /cff0000Lính Thực Ma/p, sau đó vào tìm.	Many /cff0000Devourer Soldiers/p are here—my tribesmen must be inside. Defeat the /cff0000Devourer Soldiers/p, then search within.
+T	Cuối cùng đã có người tới cứu chúng ta rồi.	Someone has finally come to rescue us!
+T	Đã nhận đồ giám quái vật Lính Thực Ma	Obtained Monster Codex: Devourer Soldier
+T	Nghi thức tà ác	Evil Ritual
+T	/cff0000Oán Linh/p lại xuất hiện, hãy đi ngăn cản chúng	/cff0000Vengeful Spirits/p have appeared again—go stop them!
+T	Hiện chỉ còn mình ta. /cff0000Thực Ma/p thu thập vong linh của người chết, và dùng để thực hiện nghi tức tà ác. (/cFFFF00Đột nhiên trong động nổi âm phong, /cff0000Oán Linh/p xuất hiện trước mặt./p)	I am the only one left now. /cff0000Devourers/p gather the souls of the dead to perform an evil ritual. (/cFFFF00Suddenly a sinister wind blows through the cave, and /cff0000Vengeful Spirits/p appear before you./p)
+T	Ta đã nói sẽ không tha cho mi	I told you I wouldn't spare you!
+T	Pháp Bào Tinh Hỏa	Spark Robe
+T	Oán Linh hung ác	Wicked Vengeful Spirit
+T	Đánh bại /cff0000Oán Linh Giận Dữ/p	Defeat /cff0000Furious Vengeful Spirit/p
+T	Ngoan ngoãn giao linh hồn các mi ra!(/cFFFF00/cff0000Oán Linh Giận Dữ/p tấn công tới, Đối thoại xong lập tức vào chiến đấu./p)	Hand over your souls obediently! (/cFFFF00/cff0000Furious Vengeful Spirit/p lunges forward; combat begins right after dialogue./p)
+T	Đã tới rồi, đừng mong sống sót trở về	Now that you're here, don't expect to leave alive!
+T	Thu thập không đủ linh hồn của loài người, lẽ nào ông trời cũng muốn chúng ta hồn bay phách tán?	Not enough human souls gathered... Does heaven truly wish for our spirits to scatter into nothing?
+T	Đã nhận đồ giám quái vật Oán Linh Giận Dữ	Obtained Monster Codex: Furious Vengeful Spirit
+T	Ngăn cản Thực Ma	Stop the Devourers
+T	Theo /cff0000Oán Linh/p vào tầng 3 ngăn cản Thực Ma.	Follow /cff0000Vengeful Spirit/p to Floor 3 to stop the Devourers.
+T	Hãy ngăn đám /cff0000Thực Ma/p. Chúng đang ở tầng 3 thực hiện nghi thức hồi sinh, hãy cùng ta vào tầng 3 ngăn cản /cff0000Thực Ma/p.	Stop the /cff0000Devourers/p! They are on Floor 3 performing a resurrection ritual—come with me to Floor 3 to stop the /cff0000Devourers/p.
+T	Là Hủ Sư!	It's a Rotting Lion!
+T	Thân xác mất linh hồn	Soulless Husk
+T	Diệt 20 /cff0000Hủ Sư/p.	Eliminate 20 /cff0000Rotting Lions/p.
+T	/cff0000Hủ Sư/p đã bị Thực Ma lấy đi linh hồn. Chúng đang chặn cửa vào tầng 3, diệt /cff0000Hủ Sư/p, rồi tới ngăn cản /cff0000Thực Ma/p.	The /cff0000Rotting Lions/p have had their souls stolen by the Devourers and are blocking the Floor 3 entrance. Slay the /cff0000Rotting Lions/p, then stop the /cff0000Devourers/p.
+T	Diệt /cff0000Hủ Sư/p, rồi tới ngăn cản /cff0000Thực Ma/p.	Eliminate /cff0000Rotting Lions/p, then stop the /cff0000Devourers/p.
+T	Không có linh hồn chỉ là cái xác di động	Without a soul, it is merely a walking corpse.
+T	Vào /cFFFFFFĐộng Hàn Băng Tầng 3/p ngăn cản nghi thức của /cff0000Thực Ma/p	Enter /cFFFFFFFrost Cave Floor 3/p to stop the /cff0000Devourers/p' ritual
+T	Nghi thức của Thực Ma sắp kết thúc, chúng ta phải ngăn cản chúng. Cửa vào tầng 3 ở phía trước. Đi đi	The Devourers' ritual is nearly complete—we must stop them! The Floor 3 entrance is ahead. Go!
+T	Hình như nghi thức sắp kết thúc rồi	The ritual seems almost complete...
+T	Đã nhận đồ giám quái vật Thực Ma Ác	Obtained Monster Codex: Evil Devourer
+T	Đã nhận đồ giám quái vật Thực Ma Cuồng	Obtained Monster Codex: Frenzied Devourer
+T	Cung Phá Ma	Demon-Breaking Bow
+T	Cung Thiểm Kích	Flash Strike Bow
