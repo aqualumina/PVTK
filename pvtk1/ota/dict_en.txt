@@ -12424,3 +12424,78 @@ T	Đã nhận đồ giám quái vật Thực Ma Ác	Obtained Monster Codex: Evil
 T	Đã nhận đồ giám quái vật Thực Ma Cuồng	Obtained Monster Codex: Frenzied Devourer
 T	Cung Phá Ma	Demon-Breaking Bow
 T	Cung Thiểm Kích	Flash Strike Bow
+T	Sắt Vụn Cấp 1	Crushed Iron Lv 1
+T	Gỗ Cấp 1	Wood Lv 1
+T	Đá Cấp 1	Stone Lv 1
+T	Khoáng Cấp 1	Ore Lv 1
+T	Sắt Cấp 1	Iron Lv 1
+T	Sắt Vụn Cấp 2	Crushed Iron Lv 2
+T	Gỗ Cấp 2	Wood Lv 2
+T	Đá Cấp 2	Stone Lv 2
+T	Khoáng Cấp 2	Ore Lv 2
+T	Sắt Cấp 2	Iron Lv 2
+T	Sắt Vụn Cấp 3	Crushed Iron Lv 3
+T	Gỗ Cấp 3	Wood Lv 3
+T	Đá Cấp 3	Stone Lv 3
+T	Khoáng Cấp 3	Ore Lv 3
+T	Sắt Cấp 3	Iron Lv 3
+T	Gỗ Vụn Cấp 4	Crushed Wood Lv 4
+T	Đá Vụn Cấp 4	Crushed Stone Lv 4
+T	Sắt Vụn Cấp 4	Crushed Iron Lv 4
+T	Gỗ Cấp 4	Wood Lv 4
+T	Đá Cấp 4	Stone Lv 4
+T	Khoáng Cấp 4	Ore Lv 4
+T	Sắt Cấp 4	Iron Lv 4
+T	Gỗ Vụn Cấp 5	Crushed Wood Lv 5
+T	Đá Vụn Cấp 5	Crushed Stone Lv 5
+T	Khoáng Vụn Cấp 5	Crushed Ore Lv 5
+T	Sắt Vụn Cấp 5	Crushed Iron Lv 5
+T	Gỗ Cấp 5	Wood Lv 5
+T	Đá Cấp 5	Stone Lv 5
+T	Khoáng Cấp 5	Ore Lv 5
+T	Sắt Cấp 5	Iron Lv 5
+T	Gỗ Vụn Cấp 6	Crushed Wood Lv 6
+T	Đá Vụn Cấp 6	Crushed Stone Lv 6
+T	Khoáng Vụn Cấp 6	Crushed Ore Lv 6
+T	Sắt Vụn Cấp 6	Crushed Iron Lv 6
+T	Gỗ Cấp 6	Wood Lv 6
+T	Đá Cấp 6	Stone Lv 6
+T	Khoáng Cấp 6	Ore Lv 6
+T	Sắt Cấp 6	Iron Lv 6
+T	Gỗ Vụn Cấp 7	Crushed Wood Lv 7
+T	Đá Vụn Cấp 7	Crushed Stone Lv 7
+T	Khoáng Vụn Cấp 7	Crushed Ore Lv 7
+T	Sắt Vụn Cấp 7	Crushed Iron Lv 7
+T	Gỗ Cấp 7	Wood Lv 7
+T	Đá Cấp 7	Stone Lv 7
+T	Khoáng Cấp 7	Ore Lv 7
+T	Sắt Cấp 7	Iron Lv 7
+T	Gỗ Vụn Cấp 8	Crushed Wood Lv 8
+T	Đá Vụn Cấp 8	Crushed Stone Lv 8
+T	Khoáng Vụn Cấp 8	Crushed Ore Lv 8
+T	Sắt Vụn Cấp 8	Crushed Iron Lv 8
+T	Gỗ Cấp 8	Wood Lv 8
+T	Đá Cấp 8	Stone Lv 8
+T	Khoáng Cấp 8	Ore Lv 8
+T	Sắt Cấp 8	Iron Lv 8
+T	Gỗ Vụn Cấp 9	Crushed Wood Lv 9
+T	Đá Vụn Cấp 9	Crushed Stone Lv 9
+T	Khoáng Vụn Cấp 9	Crushed Ore Lv 9
+T	Sắt Vụn Cấp 9	Crushed Iron Lv 9
+T	Gỗ Cấp 9	Wood Lv 9
+T	Đá Cấp 9	Stone Lv 9
+T	Khoáng Cấp 9	Ore Lv 9
+T	Sắt Cấp 9	Iron Lv 9
+T	Gỗ Vụn Cấp 10	Crushed Wood Lv 10
+T	Đá Vụn Cấp 10	Crushed Stone Lv 10
+T	Khoáng Vụn Cấp 10	Crushed Ore Lv 10
+T	Sắt Vụn Cấp 10	Crushed Iron Lv 10
+T	Gỗ Cấp 10	Wood Lv 10
+T	Đá Cấp 10	Stone Lv 10
+T	Khoáng Cấp 10	Ore Lv 10
+T	Sắt Cấp 10	Iron Lv 10
+T	Chỉ có thể mở kho cá nhân ở thành cá nhân	Personal Storage can only be opened in your Personal City
+T	未腐坏的毛皮	Unspoiled Fur
+T	被咬过的肉	Bitten Meat
+T	Số lần chiến đấu với quái vật này của mi hôm nay đã hết	Your daily battle limit against this monster has been reached.
+T	Mi là đội viên không thể tự Nhảy bản đồ.	Party members cannot switch maps independently.
