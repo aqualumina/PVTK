@@ -1547,7 +1547,7 @@ T	Exp rớt:	EXP Drop:
 T	Exp rớt: 	EXP Drop: 
 T	Exp trân thú+	Pet EXP+
 T	FFDE00(Đây là 1 nhiệm vụ tinh anh, hãy tổ đội, hoặc chiêu mộ Lính Làm Thuê.) /pHạ Thực Ma Tướng Ghê Sợ	/cFFDE00(Elite Quest: party up or hire Mercenaries). /pDefeat Dread Devourer
-T	FHạ 20 Hành Thi Ghê Sợ. Gác Rừng sẽ giúp mi chiến đấu.	FHạ 20 Dread Walking Corpses. Forest Guard will fight alongside you.
+T	FHạ 20 Hành Thi Ghê Sợ. Gác Rừng sẽ giúp mi chiến đấu.	Defeat 20 Dread Walking Corpses. Forest Guard will fight alongside you.
 T	G.Hạn H.Thành	Completion Limit
 T	G.Nhập	Join
 T	G.Thiệu:	Intro:
@@ -4841,7 +4841,7 @@ T	y bảo Chó Con tinh nghịch	Discipline the Playful Pup
 T	y tìm các quan chỉ huy, xem có thể giúp được gì!	Consult commanders to see how you can help!
 T	yMột nhóm  Thủ Vệ tà linh vừa được triệu hồi. Nếu muốn phá pháp trận phải đánh bại chúng!	A group of Spirit Guardians was summoned. Slay them to break the array!
 T	zDùng thùng gỗ bên Giếng múc 1 thùng nước. /c00FF00(Nước giếng đã lấy mau giao cho Trưởng Thôn.)/p	Draw a bucket of water from the Well. /c00FF00(Deliver water to Village Chief.)/p
-T	zTới Hạ /cff0000Tà Linh Tà Ác/p. Đây là nhiệm vụ tinh anh, quái có lực công kích cao. Hãy cẩn thận	zTớDefeat /cff0000Malicious Evil Spirits/p. Elite quest: monsters deal heavy damage, be careful
+T	zTới Hạ /cff0000Tà Linh Tà Ác/p. Đây là nhiệm vụ tinh anh, quái có lực công kích cao. Hãy cẩn thận	Defeat /cff0000Malicious Evil Spirits/p. Elite quest: monsters deal heavy damage, be careful
 T	{Diệt 18 Hành Thi. Lực chiến đấu của Hành Thi rất yếu. Nhưng số lượng quá đông, hãy cẩn thận.	Slay 18 Walking Corpses. Individually weak, but overwhelming in numbers, beware.
 T	Ác Ma Cuồng Nộ!	Furious Demon!
 T	Ám Ảnh Di Động	Shadow Shift
@@ -12499,3 +12499,2245 @@ T	未腐坏的毛皮	Unspoiled Fur
 T	被咬过的肉	Bitten Meat
 T	Số lần chiến đấu với quái vật này của mi hôm nay đã hết	Your daily battle limit against this monster has been reached.
 T	Mi là đội viên không thể tự Nhảy bản đồ.	Party members cannot switch maps independently.
+T	Thế giới này quá thối nát, chỉ có tổ tiên ta mới tịnh hóa được. Lass, thế giới này sẽ được tổ tiên ta băng phong sau đó gột rửa! (/cFFFF00/cff0000Tướng Thực Ma/p đã điên cuồng, hãy ngăn cản y. Đối thoại xong lập tức vào chiến đấu./p)	This world is too rotten; only my ancestors can purify it. Lass, my ancestors shall freeze this world and cleanse it! (/cFFFF00/cff0000Devourer General/p has gone mad—stop him! Battle begins immediately after dialogue./p)
+T	Đã nhận đồ giám quái vật Tướng Thực	Obtained Monster Codex: Devourer General
+T	Đa tạ/c00FF00Alyxrad/p! Như mi đã thấy khắp nơi đều là quái vật, ta cũng hết cách rồi!	Thank you, /c00FF00Alyxrad/p! As you can see, monsters are everywhere—I'm at my wits' end!
+T	Sa Mạc Xích Viêm	Crimson Flame Desert
+T	Kệ ta...	Leave me alone...
+T	Đại Biểu Mục Dân Sa Mạc	Desert Nomad Representative
+T	Sa Mạc Xích Viêm rất nguy hiểm	Crimson Flame Desert is very dangerous
+T	Một bầy kền kền đang ăn xác	A flock of vultures is feeding on corpses
+T	Xác chết không toàn thây, ở đây có gì đó kì quái	Mutilated corpses—something strange is going on here
+T	1 con Hỏa Linh đang ở trước mặt	A Fire Spirit is right ahead
+T	Tấn công Hỏa Linh	Attack Fire Spirit
+T	Xác Du Dân	Nomad Corpse
+T	Lính Du Kỵ	Desert Ranger
+T	Nữ Du Kỵ	Female Ranger
+T	Tướng Du Kỵ	Ranger General
+T	Bọn mi đều phải chết	You must all die!
+T	Hạ Tướng Du Kỵ	Defeat Ranger General
+T	Xác Kị Binh	Cavalry Corpse
+T	Sa Mạc Xích Viêm không an toàn	Crimson Flame Desert is unsafe
+T	Tới Trại Sa mạc	Go to Desert Camp
+T	Mục dân này không tự nhiên chút nào.	This nomad doesn't seem right at all.
+T	Hạ Hoàng Thiên Bá	Defeat Huang Tianba
+T	Lính Ưng Nhân	Hawkman Soldier
+T	Hỏa Nguyên Tố	Fire Elemental
+T	Kền Kền Đói	Hungry Vulture
+T	Đa tạ/c00FF00Javy/p! Như mi đã thấy khắp nơi đều là quái vật, ta cũng hết cách rồi!	Thank you, /c00FF00Javy/p! As you can see, monsters are everywhere—I'm at my wits' end!
+T	Đa tạ/c00FF00L*na/p! Như mi đã thấy khắp nơi đều là quái vật, ta cũng hết cách rồi!	Thank you, /c00FF00L*na/p! As you can see, monsters are everywhere—I'm at my wits' end!
+T	Đa tạ/c00FF00Ca*rn/p! Như mi đã thấy khắp nơi đều là quái vật, ta cũng hết cách rồi!	Thank you, /c00FF00Ca*rn/p! As you can see, monsters are everywhere—I'm at my wits' end!
+T	Diệt Kền Kền đáng sợ	Slay the Dread Vultures
+T	Hạ 20 Kền Kền, và đuổi những con còn lại không cho chúng tấn công người qua đường.	Defeat 20 Vultures and drive off the rest so they stop attacking passersby.
+T	Kền Kền sống ở sa mạc, ăn xác chết. Khi chúng đó chúng sẽ tấn công bất cứ ai đi qua. Hãy giúp ta giảm số lượng Kền Kền	Vultures live in the desert and feed on corpses. When hungry, they attack anyone passing by. Help me thin out their numbers.
+T	Đa tạ, thế là đủ rồi. Ta không muốn tiêu diệt hết chúng.	Thank you, that's enough. I don't want to wipe them all out.
+T	Ưng Nhân uy hiếp	Hawkman Threat
+T	Diệt 16 Lính Ưng Nhân	Defeat 16 Hawkman Soldiers
+T	Gần đây, Ưng Nhân vô cùng cường bạo, không ngừng tấn công chúng ta. Vì thế 2 bên khó tránh khỏi rơi vào chiến tranh. Hãy giúp chúng ta tiêu diệt Ưng Nhân	Lately, the Hawkmen have grown aggressive and keep attacking us. War between our sides seems unavoidable—help us eliminate the Hawkmen.
+T	Nhân vật cấp 15 trở lên mới có thể nhận nhiệm vụ này	Only Lv 15+ characters can accept this quest
+T	Hỏa Nguyên Tố xâm nhập	Fire Elemental Invasion
+T	Tới Sa Mạc Xích Viêm diệt 16 Hỏa Nguyên Tố	Go to Crimson Flame Desert and defeat 16 Fire Elementals
+T	Sa Mạc Xích Viêm xuất hiện rất nhiều Hỏa Nguyên Tố. Mọi thứ chúng chạm vào đều bị đốt ra tro. Hãy giúp chúng ta giảm số lượng của chúng.	Many Fire Elementals have appeared in Crimson Flame Desert, turning everything they touch to ash. Help us reduce their numbers.
+T	Trên cấp 15 mới có thể làm nhiệm vụ này	Must be above Lv 15 to do this quest
+T	Đa tạ. Ta thật sự không biết đám Nguyên Tố bị làm sao  nữa.	Thank you. I truly don't know what's gotten into those Elementals.
+T	Đuổi bầy Kền Kền	Drive Off the Vultures
+T	Đã nhận đồ giám quái vật Kền Kền Đói	Obtained Monster Codex: Hungry Vulture
+T	Sa Mạc Xích Viêm dị biến	Crimson Flame Desert Anomaly
+T	Mọi thứ ở Sa Mạc Xích Viêm đều trở nên điên cuồng, tàn sát lẫn nhau. Chúng ta không muốn rơi vào trận hỗn loạn này, nhưng không thể ngăn cản, ngoài việc bảo về lợi ích của bản thân ra, không còn cách nào.	Everything in Crimson Flame Desert has gone mad, slaughtering one another. We don't want to be dragged into this chaos, yet we can't stop it—we have no choice but to protect our own.
+T	Mi chưa hoàn thành nhiệm vụ tương ứng.	You haven't completed the prerequisite quest yet.
+T	Vấn đề của Sa Mạc Xích Viêm vẫn chưa được giải quyết. Chém giết chỉ khiến tình hình thêm tồi tệ. Như chúng ta có cách nào đây?	Crimson Flame Desert's crisis isn't resolved yet. More bloodshed only worsens things, but what other choice do we have?
+T	Xác trên xa mạc	Corpses in the Desert
+T	Tìm  Xác Du Dân trên xa mạc	Find the Nomad Corpse in the desert
+T	Người tộc ta bị sinh vật điên cuồng tấn công. Xác của họ thành mồi cho kền kền. Hãy tìm /c00ff00Xác Du Dân/p trên sa mạc và an táng họ	Our tribesfolk were attacked by frenzied beasts, their bodies left for the vultures. Find the /c00ff00Nomad Corpse/p in the desert and lay them to rest.
+T	(Mi tìm được vết thương bằng tên trên Xác Du Dân.)	(You find arrow wounds on the Nomad Corpse.)
+T	Summary: Hạ 20 Kền Kền, và đuổi những con còn lại không cho chúng tấn công người qua đường.	Summary: Defeat 20 Vultures and drive off the rest so they stop attacking passersby.
+T	Summary: Hạ 20	Summary: Defeat 20
+T	Summary: Hạ 20 Kền	Summary: Defeat 20 Vultures
+T	Summary: Hạ 20 Kền Kền,	Summary: Defeat 20 Vultures,
+T	Summary: Hạ 20 Kền Kền, và	Summary: Defeat 20 Vultures and
+T	Summary: Hạ 20 Kền Kền, và đuổi	Summary: Defeat 20 Vultures and drive
+T	Summary: Hạ 20 Kền Kền, và đuổi những	Summary: Defeat 20 Vultures and drive off
+T	Summary: Hạ 20 Kền Kền, và đuổi những con	Summary: Defeat 20 Vultures and drive off the rest
+T	Complete quest </cff0000Đuổi bầy Kền Kền/p>\nDemolish/cffff00Kền Kền Đói/p/cff00000/20/p	Complete quest </cff0000Drive Off the Vultures/p>\nDefeat /cffff00Hungry Vulture/p /cff00000/20/p
+T	Xông vào đám Kền Kền hi vọng dọa được chúng. Kền Kền sợ hãi bay lên không. Mi cảm thấy không ổn, bởi Kền Kền trên trời càng lúc càng đông	You charge into the vultures hoping to scare them off. They take flight in fright—but something feels wrong as even more gather overhead.
+T	/cff0000Phập, phập/p Rất nhiều Kền Kền lao xuống chỗ mi. Mi đã hiểu tại sao có nhiều xác xung quanh mi	/cff0000Swoosh, swoosh!/p Swarms of vultures dive toward you. Now you see why there are so many corpses around.
+T	Đã nhận đồ giám quái vật Kền	Obtained Monster Codex: Vulture
+T	Đã nhận đồ giám quái vật Kền Kền	Obtained Monster Codex: Vulture
+T	Demolish/cffff00Lính Ưng Nhân/p/cff00000/16/p	Defeat /cffff00Hawkman Soldier/p /cff00000/16/p
+T	Summary: Diệt 16 Lính Ưng Nhân	Summary: Defeat 16 Hawkman Soldiers
+T	Demolish/cffff00Hỏa Nguyên Tố/p/cff00000/16/p	Defeat /cffff00Fire Elemental/p /cff00000/16/p
+T	Summary: Tới Sa Mạc Xích Viêm diệt 16 Hỏa Nguyên Tố	Summary: Go to Crimson Flame Desert and defeat 16 Fire Elementals
+T	Summary: Tới Sa	Summary: Go to Crimson
+T	Summary: Tới Sa Mạc	Summary: Go to Desert
+T	Summary: Tới Sa Mạc Xích	Summary: Go to Crimson Flame
+T	Summary: Tới Sa Mạc Xích Viêm	Summary: Go to Crimson Flame Desert
+T	Summary: Tới Sa Mạc Xích Viêm diệt	Summary: Go to Crimson Flame Desert and defeat
+T	Summary: Tới Sa Mạc Xích Viêm diệt 16	Summary: Go to Crimson Flame Desert and defeat 16
+T	Summary: Tới Sa Mạc Xích Viêm diệt 16 Hỏa	Summary: Go to Crimson Flame Desert and defeat 16 Fire
+T	Hỏa Nguyên	Fire Elemental
+T	Đã nhận đồ giám quái vật Lính Ưng Nhân	Obtained Monster Codex: Hawkman Soldier
+T	Đã nhận đồ giám quái vật Lính Ưng	Obtained Monster Codex: Hawkman
+T	Giáp Tinh Chú	Star-Forged Armor
+T	Đã nhận đồ giám quái vật Hỏa Nguyên Tố	Obtained Monster Codex: Fire Elemental
+T	Đã nhận đồ giám quái vật Hỏa	Obtained Monster Codex: Fire
+T	Đã nhận đồ giám quái vật Hỏa Nguyên	Obtained Monster Codex: Fire Elemental
+T	Nguyên	Elemental
+T	Nguyên Tố	Elemental
+T	Người tộc ta bị sinh vật điên cuồng tấn công. Xác của họ thành mồi cho kền kền. Hãy tìm /c00ff00Xác Du Dân/p trên sa mạc và an táng họ\n\n/cffff00Reward:/pExp 100  \n	Our tribesfolk were attacked by frenzied beasts, their bodies left for the vultures. Find the /c00ff00Nomad Corpse/p in the desert and lay them to rest.\n\n/cffff00Reward:/pExp 100  \n
+T	Người tộc ta bị sinh vật điên cuồng tấn công. Xác của họ thành mồi cho kền kền. Hãy tìm	Our tribesfolk were attacked by frenzied beasts, their bodies left for the vultures. Find
+T	Người tộc	Our tribe
+T	Người tộc ta	Our tribesfolk
+T	Người tộc ta bị	Our tribesfolk were
+T	Người tộc ta bị sinh	Our tribesfolk were attacked
+T	Người tộc ta bị sinh vật	Our tribesfolk were attacked by beasts
+T	Người tộc ta bị sinh vật điên	Our tribesfolk were attacked by frenzied
+T	Người tộc ta bị sinh vật điên cuồng	Our tribesfolk were attacked by frenzied beasts
+T	Người tộc ta bị sinh vật điên cuồng tấn	Our tribesfolk were attacked by frenzied beasts
+T	Summary: Tìm  Xác Du Dân trên xa mạc	Summary: Find the Nomad Corpse in the desert
+T	Nỏ Tận Thế	Doomsday Crossbow
+T	Lính Du Kỵ tập kích	Desert Ranger Ambush
+T	Nói chuyện với Tướng Du Kỵ	Talk to Ranger General
+T	(/c00ff00Mi định xếp gọn xác, phía sau có tiếng bước chân. Là Lính Du Kỵ trên sa mạc?/p)	(/c00ff00As you tend to the corpses, footsteps sound behind you. Desert Rangers?/p)
+T	(/c00FF00Cung tên chúng mang giống cung tên xác, lẽ nào.../p)	(/c00FF00Their bows and arrows match those on the corpses—could it be...?/p)
+T	Việc chưa xong	Unfinished Business
+T	Không thể vứt xác những người này ở đây. Mang về giao cho /c00FF00Đại Biểu Mục Dân Sa Mạc/p.	We can't leave these bodies here. Bring them back to the /c00FF00Desert Nomad Representative/p.
+T	Giao cho ta, ta mang họ về quê.	Leave them to me; I'll bring them home.
+T	Summary: Nói chuyện với Tướng Du Kỵ	Summary: Talk to Ranger General
+T	Đánh bại 10 Lính Du Kỵ và 10 Nữ Du Kỵ	Defeat 10 Desert Rangers and 10 Female Rangers
+T	Giế! (/cff0000Lính Du Kỵ chĩa vũ khí vào mi, chỉ còn cách chiến đấu, đẩy lui chúng/p)	Kill! (/cff0000The Desert Rangers aim their weapons at you—you have no choice but to fight them back!/p)
+T	Vô dụng! (/cFF0000Tướng Du Kỵ giận dữ tiêu diệt các Nữ Du Kỵ./p)	Useless! (/cFF0000The Ranger General furiously slays the Female Rangers./p)
+T	Du dân điên cuồng	Frenzied Nomads
+T	(/cFF0000Tướng Du Kỵ điên cuồng chém giết./p)	(/cFF0000The Ranger General slashes wildly in a frenzy./p)
+T	(/c00FF00Không cần lằng nhằng với Tướng Du Kỵ nữa, hắn đã mất ý chí, Lính Du Kỵ khác cũng giải tán rồi./p)	(/c00FF00No need to drag this out with the Ranger General—he's lost the will to fight, and the other Desert Rangers have scattered./p)
+T	Summary: Đánh bại 10 Lính Du Kỵ và 10 Nữ Du Kỵ	Summary: Defeat 10 Desert Rangers and 10 Female Rangers
+T	Summary: Đánh	Summary: Defeat
+T	Summary: Đánh bại 10	Summary: Defeat 10
+T	Summary: Đánh bại 10 Lính	Summary: Defeat 10 Desert
+T	Summary: Đánh bại 10 Lính Du	Summary: Defeat 10 Desert Rangers
+T	Summary: Đánh bại 10 Lính Du Kỵ	Summary: Defeat 10 Desert Rangers
+T	Summary: Đánh bại 10 Lính Du Kỵ và	Summary: Defeat 10 Desert Rangers and
+T	Summary: Đánh bại 10 Lính Du Kỵ và 10	Summary: Defeat 10 Desert Rangers and 10
+T	Summary: Đánh bại 10 Lính Du Kỵ và 10 Nữ	Summary: Defeat 10 Desert Rangers and 10 Female
+T	Nữ Du	Female Ranger
+T	Demolish/cffff00Lính Du Kỵ/p/cff00000/10/p\nDemolish/cffff00Nữ Du Kỵ/p/cff00000/10/p	Defeat /cffff00Desert Ranger/p /cff00000/10/p\nDefeat /cffff00Female Ranger/p /cff00000/10/p
+T	Đánh bại	Defeat
+T	Đánh bại 10	Defeat 10
+T	Đánh bại 10 Lính	Defeat 10 Desert
+T	Đánh bại 10 Lính Du	Defeat 10 Desert Rangers
+T	Đánh bại 10 Lính Du Kỵ	Defeat 10 Desert Rangers
+T	Đánh bại 10 Lính Du Kỵ và	Defeat 10 Desert Rangers and
+T	Đánh bại 10 Lính Du Kỵ và 10	Defeat 10 Desert Rangers and 10
+T	Đánh bại 10 Lính Du Kỵ và 10 Nữ	Defeat 10 Desert Rangers and 10 Female
+T	Đánh bại 10 Lính Du Kỵ và 10 Nữ Du	Defeat 10 Desert Rangers and 10 Female Rangers
+T	Du Kỵ	Ranger
+T	Rương Đồ	Totem Chest
+T	Rương Đồ Đằng	Totem Chest
+T	Rương Đồ Đằng Thần	Divine Totem Chest
+T	Rương Đồ Đằng Thần Linh	Divine Totem Chest
+T	Lính Vong Linh	Undead Soldier
+T	Đã nhận đồ giám quái vật Nữ Du Kỵ	Obtained Monster Codex: Female Ranger
+T	Demolish/cffff00Lính Du Kỵ/p/cff00000/10/p\nDemolish/cffff00Nữ Du Kỵ/p/cff00005/10/p	Defeat /cffff00Desert Ranger/p /cff00000/10/p\nDefeat /cffff00Female Ranger/p /cff00005/10/p
+T	Ủng Tinh Quang	Starlight Boots
+T	Đã nhận đồ giám quái vật Lính Du Kỵ	Obtained Monster Codex: Desert Ranger
+T	Ủng Bích Chúc	Jade Flame Boots
+T	Đã nhận đồ giám quái vật Lính Du	Obtained Monster Codex: Desert Ranger
+T	Demolish/cffff00Lính Du Kỵ/p/cff000010/10/p\nDemolish/cffff00Nữ Du Kỵ/p/cff000010/10/p	Defeat /cffff00Desert Ranger/p /cff000010/10/p\nDefeat /cffff00Female Ranger/p /cff000010/10/p
+T	Vô dụng! (	Useless! (
+T	Tướng Du Kỵ giận dữ tiêu diệt các Nữ Du Kỵ.	The Ranger General furiously slays the Female Rangers.
+T	Tướng Du	Ranger General
+T	Tướng Du Kỵ giận	The Ranger General angrily
+T	Tướng Du Kỵ giận dữ	The Ranger General furiously
+T	Tướng Du Kỵ giận dữ tiêu	The Ranger General furiously slays
+T	Tướng Du Kỵ giận dữ tiêu diệt	The Ranger General furiously slays
+T	Demolish/cffff00Tướng Du Kỵ/p/cff00000/1/p	Defeat /cffff00Ranger General/p /cff00000/1/p
+T	Tướng Du Kỵ điên cuồng chém giết.	The Ranger General slashes wildly in a frenzy.
+T	Tướng Du Kỵ điên	The Ranger General goes
+T	Tướng Du Kỵ điên cuồng	The Ranger General frenziedly
+T	Tướng Du Kỵ điên cuồng chém	The Ranger General frenziedly slashes
+T	Summary: Hạ Tướng Du Kỵ	Summary: Defeat Ranger General
+T	Đã nhận đồ giám quái vật Tướng Du Kỵ	Obtained Monster Codex: Ranger General
+T	Găng Toái Địa	Earthshatter Gloves
+T	Demolish/cffff00Tướng Du Kỵ/p/cff00001/1/p	Defeat /cffff00Ranger General/p /cff00001/1/p
+T	Không cần lằng nhằng với Tướng Du Kỵ nữa, hắn đã mất ý chí, Lính Du Kỵ khác cũng giải tán rồi.	No need to drag this out with the Ranger General—he's lost the will to fight, and the other Desert Rangers have scattered.
+T	Không cần	No need
+T	Không cần lằng	No need to drag
+T	Không cần lằng nhằng	No need to drag this out
+T	Không cần lằng nhằng với	No need to drag this out with
+T	Không cần lằng nhằng với Tướng	No need to drag this out with the General
+T	Không cần lằng nhằng với Tướng Du	No need to drag this out with the Ranger General
+T	Du Kỵ nữa,	Ranger General—
+T	Du Kỵ nữa, hắn	Ranger General—he
+T	Du Kỵ nữa, hắn đã	Ranger General—he has
+T	Du Kỵ nữa, hắn đã mất	Ranger General—he has lost
+T	Du Kỵ nữa, hắn đã mất ý	Ranger General—he has lost the will
+T	Du Kỵ nữa, hắn đã mất ý chí,	Ranger General—he has lost the will to fight,
+T	Du Kỵ nữa, hắn đã mất ý chí, Lính	Ranger General—he has lost the will to fight, and
+T	Du Kỵ nữa, hắn đã mất ý chí, Lính Du	Ranger General—he has lost the will to fight, and Desert Rangers
+T	Du Kỵ khác	other Rangers
+T	Du Kỵ khác cũng	other Rangers also
+T	Du Kỵ khác cũng giải	other Rangers also
+T	Du Kỵ khác cũng giải tán	other Rangers also scattered
+T	Du Kỵ khác cũng giải tán rồi.	other Rangers have scattered.
+T	Du Kỵ nữa, hắn đã mất ý chí, Lính Du Kỵ khác cũng giải tán rồi.	Ranger General—he has lost the will to fight, and the other Desert Rangers have scattered.
+T	Đã nhận đồ giám quái vật Tướng Du	Obtained Monster Codex: Ranger General
+T	Không thể vứt xác những người này ở đây. Mang về giao cho /c00FF00Đại Biểu Mục Dân Sa Mạc/p.\n\n/cffff00Reward:/pExp 100  \n	We can't leave these bodies here. Bring them back to the /c00FF00Desert Nomad Representative/p.\n\n/cffff00Reward:/pExp 100  \n
+T	Không thể vứt xác những người này ở đây. Mang về giao cho	We can't leave these bodies here. Bring them back to
+T	Không thể	Cannot
+T	Không thể vứt	Cannot abandon
+T	Không thể vứt xác	Cannot leave bodies
+T	Không thể vứt xác những	Cannot leave these bodies
+T	Không thể vứt xác những người	Cannot leave these people's
+T	Không thể vứt xác những người này	Cannot leave these bodies
+T	Đại Biểu	Representative
+T	Biểu	Rep.
+T	Biểu Mục	Nomad Rep.
+T	Mục Dân	Nomad
+T	Dân Sa	Desert Folk
+T	Sa Mạc	Desert
+T	Biểu Mục Dân Sa Mạc	Desert Nomad Representative
+T	Biểu Mục Dân	Nomad Representative
+T	Biểu Mục Dân Sa	Desert Nomad Representative
+T	Đại Biểu Mục Dân Sa Mạc\nUse auto-pathfinding?	Desert Nomad Representative\nUse auto-pathfinding?
+T	Yêu cầu của du dân	Nomad's Request
+T	Vào Trại Sa Mạc giúp Người Du Dân	Enter Desert Camp to help the Nomads
+T	Người và quái vật trở lên điên cuồng ngày 1 nhiều. Hãy giúp ta giải quyết đám quái vật này. Nếu mi /c00FF00đồng ý/p, ta sẽ dẫn mi tới doanh trại của ta.	More people and monsters are going mad every day. Help me deal with these monsters. If you /c00FF00agree/p, I'll lead you to my camp.
+T	Đây là Trại Sa Mạc, nơi ở của tộc du mục.	This is Desert Camp, home of the nomad tribe.
+T	Trại Sa Mạc	Desert Camp
+T	Sinh vật trong Sa Mạc đều điên cuồng, các thần bỏ rơi chúng ta sao?	All creatures in the desert have gone mad—have the gods abandoned us?
+T	Người Du Dân	Nomad
+T	Thủ Lĩnh Du Dân	Nomad Chief
+T	Mọi thứ trong sa mạc đều điên cuồng	Everything in the desert has gone mad
+T	Tử Báo Vương	Purple Leopard King
+T	Một con báo tím. Rất hung tàn.	A purple leopard. Extremely ferocious.
+T	Người Sa Mạc	Desert Tribesman
+T	Hình như y thần trí có vấn đề	Seems something is wrong with his mind
+T	Tới Bãi Dung Nham tầng 1	Go to Lava Grounds Floor 1
+T	Tới Sa Mạc Xích Viêm	Go to Crimson Flame Desert
+T	Hộ Săn Bắn	Hunter
+T	Hình như bị dã thú làm bị thương	Seems injured by wild beasts
+T	Lửa Mê Ảo	Illusion Flame
+T	Động huyệt cực nóng, là nguồn điên cuồng!	The scorching cave—source of the madness!
+T	Sứ Giả Địa Ngục	Hell Envoy
+T	Y là Câu Hồn sứ của địa ngục?	Is he a Soul Reaper from Hell?
+T	...(Người này nói ngôn ngữ khó nghe)	...(This person speaks an unintelligible tongue.)
+T	Lửa Địa Ngục	Hellfire
+T	Cư dân sa mạc	Desert Resident
+T	Hạ 12 Báo	Defeat 12 Leopards
+T	(Trong sa mạc có vài con Báo). /cff0000Báo/p sống ở đây đã lâu, nếu mi không hạ chúng sẽ ta sẽ không thể đi tiếp!	(Several leopards prowl the desert.) /cff0000Leopards/p have lived here long—if you don't take them down, we can't move on!
+T	Hạ 8 Báo	Defeat 8 Leopards
+T	Ta không muốn giết chúng, nhưng ta vẫn yêu tính mạng mình hơn	I don't want to kill them, but I value my own life more.
+T	Summary: Đại Biểu Mục Dân Sa Mạc	Summary: Desert Nomad Representative
+T	Summary: Vào Trại Sa Mạc giúp Người Du Dân	Summary: Enter Desert Camp to help the Nomads
+T	Summary: Vào	Summary: Enter
+T	Summary: Vào Trại	Summary: Enter Camp
+T	Summary: Vào Trại Sa	Summary: Enter Desert
+T	Summary: Vào Trại Sa Mạc	Summary: Enter Desert Camp
+T	Summary: Vào Trại Sa Mạc giúp	Summary: Enter Desert Camp to help
+T	Summary: Vào Trại Sa Mạc giúp Người	Summary: Enter Desert Camp to help the
+T	Summary: Vào Trại Sa Mạc giúp Người Du	Summary: Enter Desert Camp to help the Nomads
+T	Tới doanh trại	To the Camp
+T	Đi, ta sẽ dẫn mi tới doanh trại của ta. Hãy cầm chắc vũ khí, trên sa mạc có nhiều hiểm nguy	Come, I'll lead you to my camp. Keep your weapon ready—many dangers lurk in the desert.
+T	Đây chính là doanh trại của tộc ta	This is my tribe's camp.
+T	Phía trước là doanh địa tạm thời của tộc du mục. Chân Thần giận dữ rồi, y không chỉ khiến các loại dã thú và nguyên tố trở nên điên cuồng, mà tới người trong tộc cũng biến thành khó bảo	Ahead is the nomad tribe's temporary camp. The True God is furious—not only have beasts and elementals gone mad, even our own tribesfolk have turned unruly.
+T	Lẽ nào Chân Thần bỏ mặc chúng ta rồi.	Could the True God have forsaken us?
+T	Phía	Ahead
+T	Phía trước	Ahead is
+T	Phía trước là	Ahead is the
+T	Phía trước là doanh	Ahead is the camp
+T	Phía trước là doanh địa	Ahead is the camp
+T	Phía trước là doanh địa tạm	Ahead is the temporary camp
+T	Phía trước là doanh địa tạm thời	Ahead is the temporary camp
+T	Phía trước là doanh địa tạm thời của	Ahead is the temporary camp of
+T	Hộ Săn Bắn nhờ giúp	Hunter's Request
+T	Hiện tại Báo đã không dễ đối phó như trước. Da chúng rất đáng giá. Mi giúp ta kiếm Da Báo về đây, ta sẽ trả mi 1 giá thích hợp!	Leopards aren't as easy to handle as before, and their hides are valuable. Bring me some Leopard Hides and I'll pay you well!
+T	Da Báo đã tìm về chưa?	Have you found the Leopard Hides yet?
+T	Đây là phần thưởng mi đáng được nhận.	Here is the reward you've earned.
+T	Đã nhận đồ giám quái vật Báo	Obtained Monster Codex: Leopard
+T	Da Báo	Leopard Hide
+T	Lẽ nào	Could
+T	Lẽ nào Chân	Could the True
+T	Lẽ nào Chân Thần	Could the True God
+T	Lẽ nào Chân Thần bỏ	Could the True God have
+T	Lẽ nào Chân Thần bỏ mặc	Could the True God have forsaken
+T	Lẽ nào Chân Thần bỏ mặc chúng	Could the True God have forsaken us
+T	Lẽ nào Chân Thần bỏ mặc chúng ta	Could the True God have forsaken us
+T	(Trong sa mạc có vài con Báo).	(Several leopards prowl the desert.)
+T	Kiếm Tinh Hồn	Star Soul Sword
+T	Summary: Hạ 12 Báo	Summary: Defeat 12 Leopards
+T	Vu Sư Vong Linh	Undead Shaman
+T	Received/cffff00Da Báo/p/cff00000/8/p	Received /cffff00Leopard Hide/p /cff00000/8/p
+T	Đi, ta sẽ dẫn mi tới doanh trại của ta. Hãy cầm chắc vũ khí, trên sa mạc có nhiều hiểm nguy\n\n/cffff00Reward:/pExp 100  \n	Come, I'll lead you to my camp. Keep your weapon ready—many dangers lurk in the desert.\n\n/cffff00Reward:/pExp 100  \n
+T	Đi, ta	Come, I'll
+T	Đi, ta sẽ	Come, I will
+T	Đi, ta sẽ dẫn	Come, I will lead
+T	Đi, ta sẽ dẫn mi	Come, I will lead you
+T	Đi, ta sẽ dẫn mi tới	Come, I will lead you to
+T	Đi, ta sẽ dẫn mi tới doanh	Come, I will lead you to the camp
+T	Đi, ta sẽ dẫn mi tới doanh trại	Come, I will lead you to the camp
+T	Đi, ta sẽ dẫn mi tới doanh trại của	Come, I will lead you to my
+T	Đi, ta sẽ dẫn mi tới doanh trại của ta.	Come, I will lead you to my camp.
+T	Dã thú tập kích	Beast Ambush
+T	Sao vậy? (/c00ff00Mi nhìn xác ở gần, hình như do mãnh thú gây ra/p)Thủ lĩnh! Mau tới giúp thủ lĩnh của chúng ta! Y bị dã thú tập kích!	What's wrong? (/c00ff00You spot nearby corpses—clearly mauled by beasts./p) Chief! Hurry, save our Chief! He's being ambushed by beasts!
+T	1 con báo tím đang ở trước mặtt!	A purple leopard is right in front of you!
+T	Tử Báo Vương tập kích	Purple Leopard King Ambush
+T	Đẩy lui Tử Báo Vương	Repel Purple Leopard King
+T	Tử Báo Vương đột nhiên tấn công mi	Purple Leopard King suddenly attacks you!
+T	Tử Báo Vương vội vàng rút lui	Purple Leopard King hastily retreats
+T	Summary: Tới doanh trại	Summary: To the Camp
+T	Đại Kiếm Ma	Demon Greatsword
+T	Summary: Đẩy lui Tử Báo Vương	Summary: Repel Purple Leopard King
+T	Trượng Băng Hạch	Ice Core Staff
+T	Đã nhận đồ giám quái vật Tử Báo Vương	Obtained Monster Codex: Purple Leopard King
+T	Đã nhận đồ giám quái vật Tử	Obtained Monster Codex: Purple
+T	Đã nhận đồ giám quái vật Tử Báo	Obtained Monster Codex: Purple Leopard
+T	Vương	King
+T	Ngăn cản chúng	Stop Them
+T	Đoạt 10 Nỏ Gãy từ Người Sa Mạc	Seize 10 Broken Crossbows from Desert Tribesmen
+T	Ta hi vọng mi có thể ngăn cản người của tộc ta, tránh họ gây ra tàn sát! Nếu được, mi hãy đoạt /c00ff00vũ khí/p của chúng!	I hope you can stop my tribesfolk before they cause a slaughter! If you can, seize their /c00ff00weapons/p!
+T	Có thể đoạt /c00ff00Nỏ Gãy/p không?	Can you seize the /c00ff00Broken Crossbows/p?
+T	Ta sẽ không quên ơn mi	I won't forget your kindness.
+T	Nguyên tố điên cuồng	Frenzied Elementals
+T	Diệt 20 Lửa Mê Ảo	Defeat 20 Illusion Flames
+T	/cff0000Lửa Mê Ảo/p cứ lập lòe ở gần động điên cuồng, tập kích sinh tật lại gần! Hãy tiêu diệt chúng!	/cff0000Illusion Flames/p flicker near the madness cave and ambush anything approaching! Destroy them!
+T	Tiêu diệt /cff0000Lửa Mê Ảo/p!	Destroy the /cff0000Illusion Flames/p!
+T	/cff0000Lửa Mê Ảo/p hình như tới từ động huyệt cực nóng, chúng chắc là nguồn điên cuồng!	/cff0000Illusion Flames/p seem to come from the scorching cave—they must be the source of the madness!
+T	Doanh trại du dân	Nomad Camp
+T	Nói chuyện với Thủ Lĩnh Du Dân	Talk to Nomad Chief
+T	Đa tạ mi, Người Lạ. Người tộc ta cũng bị điên cuồng giống đám báo này. Thậm chí ta không thể trở về doanh địa.	Thank you, Stranger. My tribesfolk have gone mad just like these leopards. I can't even return to my camp.
+T	Mi đồng ý giúp ta không? (/c00FF00Thủ Lĩnh Du Dân nhìn mi./p)	Will you help me? (/c00FF00The Nomad Chief looks at you./p)
+T	Nguồn gốc điên cuồng	Source of Madness
+T	Nguồn gốc điên cuồng bắt nguồn từ động huyệt cực nóng trong sa mạc, nó khiến mọi sinh vật trong sa mạc trở nên điên cuồng. Chúng sẽ tấn công mọi người lạ đi qua	The madness stems from a scorching cave in the desert, driving every creature here insane so they attack any stranger passing by.
+T	Phải phá động huyệt thì mọi việc sẽ hồi phục lại bình thường. Mi có đồng ý giúp không?	We must destroy the cave to restore things to normal. Will you help?
+T	Nguồn điên cuồng	Source of Madness
+T	Tới động huyệt cực nóng tìm Lính Du Kỵ	Go to the scorching cave to find Desert Ranger
+T	Lính Du Kỵ thân tín nhất của ta đã tới tới gần động cực nóng, định dùng thuốc nổ phá nguồn điên cuồng! Hãy đi giúp y!	My most trusted Desert Ranger has approached the scorching cave to blow up the source of madness with explosives! Go help him!
+T	Đột huyệt cực nóng trước mặt là nguồn điên cuồng.	The scorching cave ahead is the source of the madness.
+T	Nguồn	Source
+T	Nguồn gốc	Origin
+T	Nguồn gốc điên	Source of madness
+T	Nguồn gốc điên cuồng bắt	The source of madness
+T	Nguồn gốc điên cuồng bắt nguồn	The source of madness stems
+T	Nguồn gốc điên cuồng bắt nguồn từ	The source of madness stems from
+T	Thê tử báo thù	Wife's Vengeance
+T	Hạ 20 Người Du Dân	Defeat 20 Nomads
+T	Các người giết chồng ta, ta sẽ giết hết bọn ngươi! Mi giúp ta tiêu diệt /cff000Người Du Dân/p đáng ghét!	You killed my husband—I'll kill you all! Help me wipe out those detestable /cff000Nomads/p!
+T	Diệt sạch đám/cff000Người Du Dân/p đáng ghét!	Wipe out those detestable /cff000Nomads/p!
+T	Giết! Giết hết chúng.	Kill! Kill them all!
+T	Đã nhận đồ giám quái vật Người Du Dân	Obtained Monster Codex: Nomad
+T	Nỏ Gãy	Broken Crossbow
+T	Vũ khí của dân du mục	Nomad tribe's weapon
+T	Phải	Must
+T	Phải phá	Must destroy
+T	Phải phá động	Must destroy the cave
+T	Phải phá động huyệt	Must destroy the cave
+T	Phải phá động huyệt thì	Must destroy the cave so
+T	Phải phá động huyệt thì mọi	Must destroy the cave so everything
+T	Phải phá động huyệt thì mọi việc	Must destroy the cave so everything
+T	Phải phá động huyệt thì mọi việc sẽ	Must destroy the cave so everything will
+T	Phải phá động huyệt thì mọi việc sẽ hồi	Must destroy the cave so everything will return
+T	Received/cffff00Nỏ Gãy/p/cff00000/10/p	Received /cffff00Broken Crossbow/p /cff00000/10/p
+T	Ta hi vọng mi có thể ngăn cản người của tộc ta, tránh họ gây ra tàn sát! Nếu được, mi hãy đoạt	I hope you can stop my tribesfolk before they cause a slaughter! If you can, seize
+T	Ta hi vọng	I hope
+T	Ta hi vọng mi	I hope you
+T	Ta hi vọng mi có	I hope you can
+T	Ta hi vọng mi có thể	I hope you can
+T	Ta hi vọng mi có thể ngăn	I hope you can stop
+T	Ta hi vọng mi có thể ngăn cản	I hope you can stop
+T	Ta hi vọng mi có thể ngăn cản người	I hope you can stop my tribesfolk
+T	Cung Liệt Tâm	Heartrend Bow
+T	Summary: Đoạt 10 Nỏ Gãy từ Người Sa Mạc	Summary: Seize 10 Broken Crossbows from Desert Tribesmen
+T	Summary: Đoạt	Summary: Seize
+T	Summary: Đoạt 10	Summary: Seize 10
+T	Summary: Đoạt 10 Nỏ	Summary: Seize 10 Broken
+T	Summary: Đoạt 10 Nỏ Gãy	Summary: Seize 10 Broken Crossbows
+T	Summary: Đoạt 10 Nỏ Gãy từ	Summary: Seize 10 Broken Crossbows from
+T	Summary: Đoạt 10 Nỏ Gãy từ Người	Summary: Seize 10 Broken Crossbows from Desert
+T	Summary: Đoạt 10 Nỏ Gãy từ Người Sa	Summary: Seize 10 Broken Crossbows from Desert Tribesmen
+T	Demolish/cffff00Lửa Mê Ảo/p/cff00000/20/p	Defeat /cffff00Illusion Flame/p /cff00000/20/p
+T	Summary: Diệt 20 Lửa Mê Ảo	Summary: Defeat 20 Illusion Flames
+T	Demolish/cffff00Người Du Dân/p/cff00000/20/p	Defeat /cffff00Nomad/p /cff00000/20/p
+T	Summary: Hạ 20 Người Du Dân	Summary: Defeat 20 Nomads
+T	Oán Linh	Vengeful Spirit
+T	Đã nhận đồ giám quái vật Người	Obtained Monster Codex: Nomad
+T	Đã nhận đồ giám quái vật Người Du	Obtained Monster Codex: Nomad
+T	Pháp Bào Dự Ngôn	Prophecy Robe
+T	Hủ Sư	Rotting Lion
+T	Lính Thực Ma	Devourer Soldier
+T	Mọi thứ	Everything
+T	Mọi thứ trong	Everything in
+T	Mọi thứ trong sa	Everything in the
+T	Mọi thứ trong sa mạc	Everything in the desert
+T	Mọi thứ trong sa mạc đều	Everything in the desert has
+T	Mọi thứ trong sa mạc đều điên	Everything in the desert has gone
+T	Received/cffff00Nỏ Gãy/p/cff00002/10/p	Received /cffff00Broken Crossbow/p /cff00002/10/p
+T	Có thể đoạt	Can you seize
+T	Demolish/cffff00Người Du Dân/p/cff000012/20/p	Defeat /cffff00Nomad/p /cff000012/20/p
+T	Diệt sạch đám	Wipe out those
+T	Thực Ma Cuồng	Frenzied Devourer
+T	Thực Ma Ác	Evil Devourer
+T	Completed quest </cffff00Thê tử báo thù/p>\nUse auto-pathfinding?	Completed quest </cffff00Wife's Vengeance/p>\nUse auto-pathfinding?
+T	Demolish/cffff00Người Du Dân/p/cff000020/20/p	Defeat /cffff00Nomad/p /cff000020/20/p
+T	Received/cffff00Da Báo/p/cff00003/8/p	Received /cffff00Leopard Hide/p /cff00003/8/p
+T	Đã nhận đồ giám quái vật Lửa Mê Ảo	Obtained Monster Codex: Illusion Flame
+T	Đã nhận đồ giám quái vật Lửa	Obtained Monster Codex: Flame
+T	Đã nhận đồ giám quái vật Lửa Mê	Obtained Monster Codex: Illusion Flame
+T	Completed quest </cffff00Ngăn cản chúng/p>\nUse auto-pathfinding?	Completed quest </cffff00Stop Them/p>\nUse auto-pathfinding?
+T	Tăng Oanh Long	Zeng Honglong
+T	Received/cffff00Nỏ Gãy/p/cff000010/10/p	Received /cffff00Broken Crossbow/p /cff000010/10/p
+T	Hiện	Now
+T	Hiện tại Báo	Leopards now
+T	Hiện tại Báo đã	Leopards are
+T	Hiện tại Báo đã không	Leopards are no
+T	Hiện tại Báo đã không dễ	Leopards are no longer
+T	Hiện tại Báo đã không dễ đối	Leopards are no longer easy
+T	Hiện tại Báo đã không dễ đối phó	Leopards are no longer easy to handle
+T	Hiện tại Báo đã không dễ đối phó như	Leopards are no longer easy to handle as
+T	Mi giúp	Help me
+T	Mi giúp ta	You help me
+T	Mi giúp ta kiếm	Help me gather
+T	Mi giúp ta kiếm Da	Help me gather Leopard
+T	Mi giúp ta kiếm Da Báo	Help me gather Leopard Hides
+T	Mi giúp ta kiếm Da Báo về	Help me bring back Leopard Hides
+T	Mi giúp ta kiếm Da Báo về đây,	Bring me Leopard Hides,
+T	Mi giúp ta kiếm Da Báo về đây, ta	Bring me Leopard Hides, I
+T	Mi giúp ta kiếm Da Báo về đây, ta sẽ	Bring me Leopard Hides, and I will
+T	Demolish/cffff00Lửa Mê Ảo/p/cff000012/20/p	Defeat /cffff00Illusion Flame/p /cff000012/20/p
+T	Completed quest </cffff00Nguyên tố điên cuồng/p>\nUse auto-pathfinding?	Completed quest </cffff00Frenzied Elementals/p>\nUse auto-pathfinding?
+T	Nguyên tố	Elemental
+T	Nguyên tố điên	Frenzied Elemental
+T	Răng	Tooth
+T	Demolish/cffff00Lửa Mê Ảo/p/cff000020/20/p	Defeat /cffff00Illusion Flame/p /cff000020/20/p
+T	Lính Du Kỵ thân tín nhất của ta đã tới tới gần động cực nóng, định dùng thuốc nổ phá nguồn điên cuồng! Hãy đi giúp y!\n\n/cffff00Reward:/pExp 100  \n	My most trusted Desert Ranger has approached the scorching cave to blow up the source of madness with explosives! Go help him!\n\n/cffff00Reward:/pExp 100  \n
+T	Lính Du	Desert Ranger
+T	Lính Du Kỵ thân	My trusted Desert Ranger
+T	Lính Du Kỵ thân tín	My trusted Desert Ranger
+T	Lính Du Kỵ thân tín nhất	My most trusted Desert Ranger
+T	Lính Du Kỵ thân tín nhất của	My most trusted Desert Ranger
+T	Lính Du Kỵ thân tín nhất của ta	My most trusted Desert Ranger
+T	Lính Du Kỵ thân tín nhất của ta đã	My most trusted Desert Ranger has
+T	Lính Du Kỵ thân tín nhất của ta đã tới	My most trusted Desert Ranger has approached
+T	Summary: Tới động huyệt cực nóng tìm Lính Du Kỵ	Summary: Go to the scorching cave to find Desert Ranger
+T	Summary: Tới động	Summary: Go to the cave
+T	Summary: Tới động huyệt	Summary: Go to the cave
+T	Summary: Tới động huyệt cực	Summary: Go to the scorching
+T	Summary: Tới động huyệt cực nóng	Summary: Go to the scorching cave
+T	Summary: Tới động huyệt cực nóng tìm	Summary: Go to the scorching cave to find
+T	Summary: Tới động huyệt cực nóng tìm Lính	Summary: Go to the scorching cave to find Desert
+T	Tới động huyệt cực nóng tìm Lính Du Kỵ\nUse auto-pathfinding?	Go to the scorching cave to find Desert Ranger\nUse auto-pathfinding?
+T	Tới động	Go to the cave
+T	Tới động huyệt	Go to the cave
+T	Tới động huyệt cực	Go to the scorching
+T	Tới động huyệt cực nóng	Go to the scorching cave
+T	Tới động huyệt cực nóng tìm	Go to the scorching cave to find
+T	Tới động huyệt cực nóng tìm Lính	Go to the scorching cave to find Desert
+T	Tới động huyệt cực nóng tìm Lính Du	Go to the scorching cave to find Desert Ranger
+T	Completed quest </cffff00Nguồn điên cuồng/p>\nUse auto-pathfinding?	Completed quest </cffff00Source of Madness/p>\nUse auto-pathfinding?
+T	Nguồn điên	Source of madness
+T	Quần Sát Thủ	Assassin Pants
+T	Nói chuyện với Sứ Giả Địa Ngục	Talk to Hell Envoy
+T	Mi hãy cầm thuốc nổ phá tan cái động huyệt này đi!	Take these explosives and blow this cave apart!
+T	Địa ngục quỷ đạo, người thường không thể lại gần (/c00ff00Chúng tới từ động huyệt đó, lẽ nào đó là…Địa ngục?/p)	The infernal path of Hell—mortals dare not approach! (/c00ff00They came from that cave... could that be Hell?/p)
+T	Hoàn thành nhiệm vụ Sa Mạc sơ cấp	Complete the beginner Desert quest
+T	Đó là cửa vào địa ngục? Với mi nó là thứ hấp dẫn, nhưng với tộc của ta đó lại là hiểm họa. Ta phải hủy cửa vào địa ngục	That's the entrance to Hell? To you it may seem tempting, but to my tribe it's a calamity. I must destroy that Hellgate.
+T	Khi mi đủ thực lực hãy tới đây, ta sẽ không ngăn mi vào động huyệt!	Come back when you're strong enough, and I won't stop you from entering the cave!
+T	Vào địa ngục	Enter Hell
+T	Vào Bãi Dung Nham tìm Lính Du Kỵ	Enter Lava Grounds to find Desert Ranger
+T	Nếu mi muốn vào động huyệt rực lửa này ta cũng không cản, tuy nhiên sẽ rất nguy hiểm, ta sẽ tiễn mi một đoạn	If you insist on entering this fiery cave, I won't stop you—but it's perilous. I'll see you part of the way.
+T	Cẩn thận, chúng ta đã tới địa ngục.	Careful, we've arrived in Hell.
+T	Hạ 20 /cFF0000Lửa Địa Ngục/p	Defeat 20 /cFF0000Hellfire/p
+T	!/c00FF00Ca*rn/p, giúp chúng ta đẩy lui /cFF0000Ác Quỷ địa ngục/p!	!/c00FF00Ca*rn/p, help us repel the /cFF0000Hell Demons/p!
+T	Bọn mi dám khiêu chiến với sức mạnh địa ngục?	You dare challenge the power of Hell?
+T	Câu Hồn Sứ	Soul Reaper
+T	Đột huyệt cực nóng trước mặt là nguồn điên cuồng.\n/cffff00Reward:/pExp 100  \n	The scorching cave ahead is the source of the madness.\n/cffff00Reward:/pExp 100  \n
+T	Đột huyệt	Cave
+T	Đột huyệt cực	Scorching cave
+T	Đột huyệt cực nóng	Scorching cave
+T	Đột huyệt cực nóng trước	The scorching cave ahead
+T	Đột huyệt cực nóng trước mặt	The scorching cave ahead
+T	Đột huyệt cực nóng trước mặt là	The scorching cave ahead is
+T	Đột huyệt cực nóng trước mặt là nguồn	The scorching cave ahead is the source
+T	Mi hãy cầm thuốc nổ phá tan cái động huyệt này đi!\n\n/cffff00Reward:/pExp 100  \n	Take these explosives and blow this cave apart!\n\n/cffff00Reward:/pExp 100  \n
+T	Mi hãy	Take
+T	Mi hãy cầm	Take these
+T	Mi hãy cầm thuốc	Take these explosives
+T	Mi hãy cầm thuốc nổ	Take these explosives
+T	Mi hãy cầm thuốc nổ phá	Take these explosives and blow
+T	Mi hãy cầm thuốc nổ phá tan	Take these explosives and blow apart
+T	Mi hãy cầm thuốc nổ phá tan cái	Take these explosives and blow this
+T	Mi hãy cầm thuốc nổ phá tan cái động	Take these explosives and blow this cave
+T	Summary: Nói chuyện với Sứ Giả Địa Ngục	Summary: Talk to Hell Envoy
+T	Nói chuyện với Sứ Giả Địa Ngục\nUse auto-pathfinding?	Talk to Hell Envoy\nUse auto-pathfinding?
+T	!/c00FF00Javy/p, giúp chúng ta đẩy lui /cFF0000Ác Quỷ địa ngục/p!	!/c00FF00Javy/p, help us repel the /cFF0000Hell Demons/p!
+T	Đã nhận đồ giám quái vật Lửa Địa Ngục	Obtained Monster Codex: Hellfire
+T	!/c00FF00Alyxrad/p, giúp chúng ta đẩy lui /cFF0000Ác Quỷ địa ngục/p!	!/c00FF00Alyxrad/p, help us repel the /cFF0000Hell Demons/p!
+T	Rời khỏi đây, phía trước không phải nơi tốt lành gì.	Leave this place; nothing good lies ahead.
+T	Hỏa Nguyên Tố thoát ra khỏi động huyệt. Mi cảm thấy ma lực đáng sợ hấp dẫn mi (/cFF0000Đó là sức mạnh của địa ngục!/p)	Fire Elementals pour out of the cave. You feel a terrifying magic drawing you in. (/cFF0000That's the power of Hell!/p)
+T	Đánh bại Sứ Giả Địa Ngục	Defeat Hell Envoy
+T	Theo ta xuống địa ngục đi!	Follow me down to Hell!
+T	Có sức mạnh như mi có lẽ có thể giúp Tiểu Diêm Vương...(/cff00002 Sứ Giả Địa Ngục nói với nhau rồi biến mất./p)	With strength like yours, you might be able to help Little Yama... (/cff0000The two Hell Envoys confer and vanish./p)
+T	Địa ngục quỷ đạo, người thường không thể lại gần (/c00ff00Chúng tới từ động huyệt đó, lẽ nào đó là…Địa ngục?/p)\n/cffff00Reward:/pExp 100  \n	The infernal path of Hell—mortals dare not approach! (/c00ff00They came from that cave... could that be Hell?/p)\n/cffff00Reward:/pExp 100  \n
+T	Địa ngục quỷ đạo, người thường không thể lại gần (	The infernal path of Hell—mortals dare not approach! (
+T	Chúng tới từ động huyệt đó, lẽ nào đó là…Địa ngục?	They came from that cave... could that be Hell?
+T	Địa ngục	Hell
+T	Địa ngục quỷ	Infernal path
+T	Địa ngục quỷ đạo,	The infernal path of Hell—
+T	Địa ngục quỷ đạo, người	The infernal path of Hell—mortals
+T	Địa ngục quỷ đạo, người thường	The infernal path of Hell—mortals
+T	Địa ngục quỷ đạo, người thường không	The infernal path of Hell—mortals dare not
+T	Chúng	They
+T	Chúng tới	They came
+T	Chúng tới từ	They came from
+T	Chúng tới từ động	They came from that cave
+T	Rời khỏi	Leave
+T	Rời khỏi đây,	Leave this place;
+T	Rời khỏi đây, phía	Leave this place; ahead
+T	Rời khỏi đây, phía trước	Leave this place; ahead is
+T	Rời khỏi đây, phía trước không	Leave this place; nothing
+T	Rời khỏi đây, phía trước không phải	Leave this place; nothing good
+T	Rời khỏi đây, phía trước không phải nơi	Leave this place; nothing good lies
+T	Hỏa Nguyên Tố thoát ra khỏi động huyệt. Mi cảm thấy ma lực đáng sợ hấp dẫn mi (	Fire Elementals pour out of the cave. You feel a terrifying magic drawing you in. (
+T	Đó là sức mạnh của địa ngục!	That's the power of Hell!
+T	Hỏa Nguyên Tố thoát	Fire Elementals pour
+T	Hỏa Nguyên Tố thoát ra	Fire Elementals pour out
+T	Hỏa Nguyên Tố thoát ra khỏi	Fire Elementals pour out of
+T	Hỏa Nguyên Tố thoát ra khỏi động	Fire Elementals pour out of the cave
+T	Hỏa Nguyên Tố thoát ra khỏi động huyệt.	Fire Elementals pour out of the cave.
+T	Đó là	That is
+T	Đó là sức	That is the power
+T	Đó là sức mạnh	That is the power
+T	Đó là sức mạnh của	That is the power of
+T	Đó là sức mạnh của địa	That is the power of Hell
+T	Demolish/cffff00Lửa Địa Ngục/p/cff00000/20/p	Defeat /cffff00Hellfire/p /cff00000/20/p
+T	, giúp chúng ta đẩy lui	, help us repel
+T	Ác Quỷ địa ngục	Hell Demons
+T	Ác Quỷ địa	Hell Demons
+T	Hạ 20	Defeat 20
+T	Đã nhận đồ giám quái vật Lửa Địa	Obtained Monster Codex: Hellfire
+T	Ngục	Hell
+T	Completed quest </cffff00Hộ Săn Bắn nhờ giúp/p>\nUse auto-pathfinding?	Completed quest </cffff00Hunter's Request/p>\nUse auto-pathfinding?
+T	Hộ Săn	Hunter
+T	Hộ Săn Bắn nhờ	Hunter's Request
+T	Received/cffff00Da Báo/p/cff00008/8/p	Received /cffff00Leopard Hide/p /cff00008/8/p
+T	Đây là phần	Here is the
+T	Đây là phần thưởng	Here is the reward
+T	Đây là phần thưởng mi	Here is the reward you
+T	Đây là phần thưởng mi đáng	Here is the reward you have earned
+T	Đây là phần thưởng mi đáng được	This is the reward you deserve
+T	Động	A
+T	Động huyệt	A cavern
+T	Động huyệt cực	A scorching
+T	Động huyệt cực nóng,	A scorching cavern,
+T	Động huyệt cực nóng, là	A scorching cavern, the
+T	Động huyệt cực nóng, là nguồn	A scorching cavern, the source
+T	Động huyệt cực nóng, là nguồn điên	A scorching cavern, the source of madness
+T	Demolish/cffff00Lửa Địa Ngục/p/cff00004/20/p	Defeat /cffff00Hellfire/p /cff00004/20/p
+T	...(Người	...(This
+T	...(Người này	...(This person
+T	...(Người này nói	...(This person speaks
+T	...(Người này nói ngôn	...(This person speaks an
+T	...(Người này nói ngôn ngữ	...(This person speaks an unintelligible
+T	...(Người này nói ngôn ngữ khó	...(This person speaks an unintelligible
+T	Demolish/cffff00Lửa Địa Ngục/p/cff000012/20/p	Defeat /cffff00Hellfire/p /cff000012/20/p
+T	Đã nhận đồ giám quái vật Sứ Giả Địa Ngục	Obtained Hell Envoy Monster Codex
+T	Bãi Dung Nham Tầng 1	Lava Grounds Floor 1
+T	Tiểu Diêm Vương	Little Yama
+T	Ta phải đoạt lại quyền thống trị địa ngục!	I must reclaim dominion over the underworld!
+T	Hắc Quỷ Vương không phải nhân vật dễ đối phó.	The Black Demon King is no easy foe.
+T	Đám Hỏa Nguyên Tố chặn đường.	A pack of Fire Elementals blocks the way.
+T	Chỉ Huy Hắc Quỷ	Black Demon Commander
+T	Hắc Quỷ	Black Demon
+T	Ở địa ngục kẻ nào nắm đấm to, kẻ đó có đạo lý	In the underworld, might makes right.
+T	Tới Bãi Dung Nham tầng 2	To Lava Grounds Floor 2
+T	Tướng Ưng Nhân	Hawkman General
+T	Kẻ mạnh làm vua!	The strong rule!
+T	Chướng khí khiến ta không thể thở...	The miasma makes it impossible to breathe...
+T	Quỷ Tướng	Demon General
+T	Kỵ Binh Âm Ty	Nether Cavalry
+T	Thủ hạ của ta lại thêm 1 oan hồn rồi	My ranks just gained another restless soul.
+T	Hạ Nhân Quỷ	Demon Servant
+T	Bãi Dung Nham	Lava Grounds
+T	Tới thăm dò Bãi Dung Nham	Explore the Lava Grounds
+T	Ta chỉ có thể đưa  mi tới đây, chướng khí địa ngục khiến ta không thể thở...(/c00ff00Mi gật đầu, chướng khí không ảnh hưởng tới mi./p)	I can only take you this far; the underworld miasma suffocates me... (/c00ff00You nod; the miasma has no effect on you./p)
+T	Ở đây sao lại có kẻ địch? (/c00ff00Mi cảnh giác nắm chắc vũ khí./p)Hừm, Tiểu Diêm Vương không có hứng với người phàm.	Why are there enemies here? (/c00ff00You grip your weapon warily./p) Humph, Little Yama has no interest in mortals.
+T	Completed quest </cffff00Lửa Địa Ngục/p>\nUse auto-pathfinding?	Completed quest </cffff00Hellfire/p>\nUse auto-pathfinding?
+T	Demolish/cffff00Lửa Địa Ngục/p/cff000020/20/p	Defeat /cffff00Hellfire/p /cff000020/20/p
+T	Bọn mi	How dare
+T	Bọn mi dám	How dare you
+T	Bọn mi dám khiêu	How dare you challenge
+T	Bọn mi dám khiêu chiến	How dare you challenge
+T	Bọn mi dám khiêu chiến với	How dare you challenge the
+T	Bọn mi dám khiêu chiến với sức	How dare you challenge the might
+T	Bọn mi dám khiêu chiến với sức mạnh	How dare you challenge the might
+T	Demolish/cffff00Sứ Giả Địa Ngục/p/cff00000/1/p	Defeat /cffff00Hell Envoy/p /cff00000/1/p
+T	Sứ Giả	Hell
+T	Sứ Giả Địa	Hell Envoy
+T	Summary: Đánh bại Sứ Giả Địa Ngục	Summary: Defeat the Hell Envoy
+T	Demolish/cffff00Sứ Giả Địa Ngục/p/cff00001/1/p	Defeat /cffff00Hell Envoy/p /cff00001/1/p
+T	Có sức mạnh như mi có lẽ có thể giúp Tiểu Diêm Vương...(	With strength like yours, perhaps you could help Little Yama... (
+T	2 Sứ Giả Địa Ngục nói với nhau rồi biến mất.	The two Hell Envoys whisper to each other and vanish.
+T	Có sức	With
+T	Có sức mạnh	With strength
+T	Có sức mạnh như	With strength like
+T	Có sức mạnh như mi	With strength like yours,
+T	Có sức mạnh như mi có	With strength like yours, perhaps
+T	Có sức mạnh như mi có lẽ	With strength like yours, perhaps
+T	Có sức mạnh như mi có lẽ có	With strength like yours, perhaps you
+T	Có sức mạnh như mi có lẽ có thể	With strength like yours, perhaps you could
+T	Có sức mạnh như mi có lẽ có thể giúp	With strength like yours, perhaps you could help
+T	2 Sứ	The two
+T	2 Sứ Giả	The two Envoys
+T	2 Sứ Giả Địa	The two Hell
+T	Địa Ngục	Underworld
+T	Địa Ngục nói	Envoys speak
+T	Địa Ngục nói với nhau rồi biến mất.	Hell Envoys whisper to each other and vanish.
+T	Địa Ngục nói với	Envoys whisper to
+T	Địa Ngục nói với nhau	Envoys whisper to each other
+T	Địa Ngục nói với nhau rồi	Envoys whisper to each other and
+T	Địa Ngục nói với nhau rồi biến	Envoys whisper to each other and vanish
+T	Hỏa Nguyên Tố quy thuận	Fire Elementals Submit
+T	Diệt 20 Hỏa Nguyên Tố	Defeat 20 Fire Elementals
+T	Trước khi Hắc Vô Thường giúp ta thu thập đủ binh lực, ta phải dựa vào bản thân thôi. Mi hãy giúp ta tới tiêu diệt /cff0000Hỏa Nguyên Tố/p, để chúng quy thuận ta.	Before Black Impermanence gathers enough troops, I must rely on myself. Go defeat the /cff0000Fire Elementals/p so they submit to me.
+T	Mi giúp ta đi tiêu diệt /cff0000Hỏa Nguyên Tố/p!	Go defeat the /cff0000Fire Elementals/p for me!
+T	Mi mạnh hơn ta tưởng tượng đấy, nhưng sự việc chưa kết thúc đâu.	You are stronger than I thought, but this is far from over.
+T	Đã nhận đồ giám quái vật Sứ	Obtained Monster Codex: Hell
+T	Đã nhận đồ giám quái vật Sứ Giả	Obtained Monster Codex: Hell Envoy
+T	Đã nhận đồ giám quái vật Sứ Giả Địa	Obtained Monster Codex: Hell Envoy
+T	Đó là cửa	Is that the
+T	Đó là cửa vào	Is that the entrance
+T	Đó là cửa vào địa	Is that the entrance to
+T	Đó là cửa vào địa ngục?	Is that the entrance to hell?
+T	Đó là cửa vào địa ngục? Với	Is that the entrance to hell? For
+T	Đó là cửa vào địa ngục? Với mi	Is that the entrance to hell? For you
+T	Đó là cửa vào địa ngục? Với mi nó	Is that the entrance to hell? For you it
+T	Đó là cửa vào địa ngục? Với mi nó là	Is that the entrance to hell? For you it is
+T	Khi mi đủ	When you are
+T	Khi mi đủ thực	When you are strong
+T	Khi mi đủ thực lực	When you are strong enough,
+T	Khi mi đủ thực lực hãy	When you are strong enough, come
+T	Khi mi đủ thực lực hãy tới	When you are strong enough, come here
+T	Khi mi đủ thực lực hãy tới đây,	When you are strong enough, come here,
+T	Khi mi đủ thực lực hãy tới đây, ta	When you are strong enough, come here, I
+T	Khi mi đủ thực lực hãy tới đây, ta sẽ	When you are strong enough, come here, I will
+T	Nếu mi muốn vào động huyệt rực lửa này ta cũng không cản, tuy nhiên sẽ rất nguy hiểm, ta sẽ tiễn mi một đoạn\n\n/cffff00Reward:/pExp 100  \n	If you wish to enter this blazing cavern, I won't stop you—though it's perilous. I'll see you part of the way.\n\n/cffff00Reward:/pExp 100  \n
+T	Nếu mi	If you
+T	Thương Hổ Cư	Crouching Tiger Spear
+T	Nếu mi muốn	If you wish
+T	Nếu mi muốn vào	If you wish to enter
+T	Nếu mi muốn vào động	If you wish to enter this
+T	Nếu mi muốn vào động huyệt	If you wish to enter this cavern
+T	Nếu mi muốn vào động huyệt rực	If you wish to enter this blazing
+T	Nếu mi muốn vào động huyệt rực lửa	If you wish to enter this blazing cavern
+T	Vào Bãi Dung Nham tìm Lính Du Kỵ\nUse auto-pathfinding?	Enter Lava Grounds to find the Desert Ranger\nUse auto-pathfinding?
+T	Summary: Vào Bãi Dung Nham tìm Lính Du Kỵ	Summary: Enter Lava Grounds to find the Desert Ranger
+T	Summary: Vào Bãi	Summary: Enter Lava
+T	Summary: Vào Bãi Dung	Summary: Enter Lava Grounds
+T	Summary: Vào Bãi Dung Nham	Summary: Enter Lava Grounds
+T	Summary: Vào Bãi Dung Nham tìm	Summary: Enter Lava Grounds to find
+T	Summary: Vào Bãi Dung Nham tìm Lính	Summary: Enter Lava Grounds to find the
+T	Summary: Vào Bãi Dung Nham tìm Lính Du	Summary: Enter Lava Grounds to find the Desert
+T	Thế lực địa ngục	Underworld Forces
+T	Tại Bãi Dung Nham đi theo Tiểu Diêm Vương	Follow Little Yama in the Lava Grounds
+T	Đi theo ta, đừng lãng phí thời gian ở đây, ta còn phải đi dạy bảo bọn Ưng Nhân đáng ghét!	Follow me. Don't waste time here—I still have to teach those pesky Hawkmen a lesson!
+T	Nhìn thấy đám Ưng Nhân kia chưa?	See those Hawkmen over there?
+T	Cảnh cáo Ưng Nhân	Warn the Hawkmen
+T	Hạ Ưng Nhân nhận 8 lông vũ giao cho Tướng Ưng Nhân	Defeat Hawkmen for 8 Feathers and give them to the Hawkman General
+T	Tìm thủ lĩnh của Ưng Nhân, giao Lông Ưng Nhân cho y. Để y biết thủ đoạn của ta cũng hề kém Hắc Quỷ Vương!	Find the Hawkman leader and deliver the Hawkman Feathers to him. Let him see my methods are no weaker than the Black Demon King's!
+T	Ta là Tướng Ưng Nhân, tại sao mi tàn sát tộc nhân của ta!	I am the Hawkman General! Why do you slaughter my kin?!
+T	Cẩn thận, chúng ta đã tới địa ngục.\n/cffff00Reward:/pExp 100  \n	Careful, we have reached the underworld.\n/cffff00Reward:/pExp 100  \n
+T	Ta chỉ có thể đưa  mi tới đây, chướng khí địa ngục khiến ta không thể thở...(/c00ff00Mi gật đầu, chướng khí không ảnh hưởng tới mi./p)\n\n/cffff00Reward:/pExp 100  \n	I can only take you this far; the underworld miasma suffocates me... (/c00ff00You nod; the miasma has no effect on you./p)\n\n/cffff00Reward:/pExp 100  \n
+T	Ta chỉ có thể đưa  mi tới đây, chướng khí địa ngục khiến ta không thể thở...(	I can only take you this far; the underworld miasma suffocates me... (
+T	Mi gật đầu, chướng khí không ảnh hưởng tới mi.	You nod; the miasma has no effect on you.
+T	Ta chỉ	I can
+T	Ta chỉ có	I can only
+T	Ta chỉ có thể	I can only
+T	Ta chỉ có thể đưa	I can only take
+T	Ta chỉ có thể đưa  mi	I can only take you
+T	Ta chỉ có thể đưa  mi tới	I can only take you this
+T	Ta chỉ có thể đưa  mi tới đây,	I can only take you this far,
+T	Ta chỉ có thể đưa  mi tới đây, chướng	I can only take you this far, the miasma
+T	Mi gật	You nod,
+T	Mi gật đầu,	You nod,
+T	Mi gật đầu, chướng	You nod, the miasma
+T	Mi gật đầu, chướng khí	You nod, the miasma has
+T	Tới thăm dò Bãi Dung Nham\nUse auto-pathfinding?	Explore the Lava Grounds\nUse auto-pathfinding?
+T	Summary: Tới thăm dò Bãi Dung Nham	Summary: Explore the Lava Grounds
+T	Người phàm, mi đồng ý giúp ta đoạt lại quyền thống trị địa ngục chứ? Mi sẽ được báo đáp nhiều hơn mi tưởng tượng nhiều lần	Mortal, will you help me reclaim dominion over the underworld? Your reward will exceed anything you can imagine.
+T	Nếu không chiến thắng Hắc Quỷ Vương, tất cả sẽ kết thúc, bao gồm cả thế giới của mi	If we fail to defeat the Black Demon King, everything ends—including your world.
+T	Diệt Ưng Nhân	Eliminate Hawkmen
+T	Hạ 20 Ưng Nhân	Defeat 20 Hawkmen
+T	/cff0000Ưng Nhân/p đã phản bội ta! Hãy giết chúng, ta muốn nghe tiếng kêu gào của chúng!	The /cff0000Hawkmen/p have betrayed me! Slay them—I want to hear their cries!
+T	Tiêu diệt Ưng Nhân, ta muốn nghe tiếng kêu gào của chúng.	Destroy the Hawkmen; I want to hear their screams.
+T	/cFF0000Trút cơn thịnh nộ của Tiểu Diêm Vương lên Tướng Ưng Nhân/p	/cFF0000Unleash Little Yama's wrath upon the Hawkman General/p
+T	Lông Ưng Nhân	Hawkman Feather
+T	Ở đây sao lại có kẻ địch? (/c00ff00Mi cảnh giác nắm chắc vũ khí./p)Hừm, Tiểu Diêm Vương không có hứng với người phàm.\n/cffff00Reward:/pExp 100  \n	Why are there enemies here? (/c00ff00You grip your weapon warily./p) Humph, Little Yama has no interest in mortals.\n/cffff00Reward:/pExp 100  \n
+T	Ở đây sao lại có kẻ địch? (	Why are there enemies here? (
+T	Mi cảnh giác nắm chắc vũ khí.	You grip your weapon warily.
+T	)Hừm, Tiểu Diêm Vương không có hứng với người phàm.	) Humph, Little Yama has no interest in mortals.
+T	Mi cảnh	You grip
+T	Mi cảnh giác	You warily
+T	)Hừm,	) Humph,
+T	)Hừm, Tiểu	) Humph, Little
+T	)Hừm, Tiểu Diêm	) Humph, Little Yama
+T	Diêm	Yama
+T	Diêm Vương	Yama
+T	Diêm Vương không	Yama has no
+T	Diêm Vương không có hứng với người phàm.	Yama has no interest in mortals.
+T	Diêm Vương không có	Yama has no
+T	Diêm Vương không có hứng	Yama has no interest
+T	Diêm Vương không có hứng với	Yama has no interest in
+T	Diêm Vương không có hứng với người	Yama has no interest in mortals
+T	Nếu không	If we
+T	Nếu không chiến	If we fail
+T	Nếu không chiến thắng	If we fail to defeat
+T	Nếu không chiến thắng Hắc	If we fail to defeat the Black
+T	Nếu không chiến thắng Hắc Quỷ	If we fail to defeat the Black Demon
+T	Nếu không chiến thắng Hắc Quỷ Vương,	If we fail to defeat the Black Demon King,
+T	Vương,	King,
+T	Vương, tất	King, all
+T	Vương, tất cả	King, everything
+T	Vương, tất cả sẽ	King, everything will
+T	Vương, tất cả sẽ kết	King, everything ends
+T	Vương, tất cả sẽ kết thúc,	King, everything ends,
+T	Vương, tất cả sẽ kết thúc, bao	King, everything ends, including
+T	Vương, tất cả sẽ kết thúc, bao gồm	King, everything ends, including
+T	Vương, tất cả sẽ kết thúc, bao gồm cả	King, everything ends, including your
+T	Đã nhận đồ giám quái vật Tướng Ưng Nhân	Obtained Hawkman General Monster Codex
+T	Đánh bại thủ lĩnh của Ưng Nhân	Defeat the Hawkman Leader
+T	(/c00ff00Mi giao Lông Ưng Nhân cho thủ lĩnh của họ Đây là gây hấn./p)Nếu mi thắng ta, ta sẽ quy thuận Tiểu Diêm Vương!	(/c00ff00You hand the Hawkman Feathers to their leader as a provocation./p) If you beat me, I will submit to Little Yama!
+T	Nếu sau này Tiểu Diêm Vương có sai khiến, Ưng Nhân chúng ta sẽ tuân lệnh hành sự!	Whenever Little Yama commands, we Hawkmen shall obey!
+T	Đai Dật Ảnh	Fleet Shadow Belt
+T	Vương, tất cả sẽ kết thúc, bao gồm cả thế giới của mi	King, everything ends, including your world.
+T	Demolish/cffff00Hỏa Nguyên Tố/p/cff00000/20/p	Defeat /cffff00Fire Elemental/p /cff00000/20/p
+T	Trước khi Hắc Vô Thường giúp ta thu thập đủ binh lực, ta phải dựa vào bản thân thôi. Mi hãy giúp ta tới tiêu diệt	Before Black Impermanence gathers enough troops, I must rely on myself. Go defeat the
+T	, để chúng quy thuận ta.	, so they submit to me.
+T	Trước khi	Before
+T	Trước khi Hắc	Before Black
+T	Trước khi Hắc Vô	Before Black
+T	Trước khi Hắc Vô Thường	Before Black Impermanence
+T	Trước khi Hắc Vô Thường giúp	Before Black Impermanence helps
+T	Trước khi Hắc Vô Thường giúp ta	Before Black Impermanence helps me
+T	Trước khi Hắc Vô Thường giúp ta thu	Before Black Impermanence gathers
+T	Quần Tinh Quang	Starlight Pants
+T	Quân đoàn Hắc Quỷ	Black Demon Legion
+T	Diệt Hắc Quỷ và quan chỉ huy ở Bãi Dung Nham Tầng 1	Defeat Black Demons and their Commander in Lava Grounds Floor 1
+T	Đây là cứ điểm của Hắc Quỷ Vương ở Bãi Dung Nham Tầng 1. Tiêu diệt /cff0000Hắc Quỷ/p, và /cff0000quan chỉ huy/p của y!	This is the Black Demon King's stronghold on Lava Grounds Floor 1. Destroy the /cff0000Black Demons/p and their /cff0000Commander/p!
+T	Mi làm tốt lắm, sau khi ta đoạt lại được quyền thống trị, sẽ trọng thưởng cho mi	Well done. Once I reclaim my throne, I shall reward you handsomely.
+T	Đã nhận đồ giám quái vật Hắc Quỷ	Obtained Black Demon Monster Codex
+T	Đã nhận đồ giám quái vật Chỉ Huy Hắc Quỷ	Obtained Black Demon Commander Monster Codex
+T	Găng Tinh Hỏa	Spark Gloves
+T	Thăm dò địa ngục	Explore the Underworld
+T	Tìm Quỷ Tướng	Find the Demon General
+T	Đi tiếp là Bãi Dung Nham Tầng 2, Quỷ Tướng trấn thủ cửa vào. Mi hãy giúp ta đi thăm dò môi trường bên trong đó.	Ahead lies Lava Grounds Floor 2, guarded by the Demon General. Go scout the area inside for me.
+T	Có Tướng Mất Đầu khổng lồ chặn đường đi của mi! (/cFF0000Người hắn phát ra khí tức đáng sợ./p)	A giant Headless General blocks your path! (/cFF0000He radiates a terrifying aura./p)
+T	Hạ 9 Kỵ Binh Âm Ty	Defeat 9 Nether Cavalry
+T	Ta là Quỷ Tướng dưới cờ Hắc Quỷ Vương, trấn thủ cửa vào tầng 2 địa ngục, kẻ nào vào, giết! /cff0000Kỵ Binh Âm Ty/p, chặn chúng lại!	I am the Demon General under the Black Demon King, guarding the Floor 2 gate. Intruders die! /cff0000Nether Cavalry/p, stop them!
+T	/cff0000Kỵ Binh Âm Ty/p, chặn chúng lại!	/cff0000Nether Cavalry/p, stop them!
+T	Mi là kẻ nào mà dám khiêu chiến với địa ngục	Who dares challenge the underworld?!
+T	Đã nhận đồ giám quái vật Kỵ Binh Âm Ty	Obtained Nether Cavalry Monster Codex
+T	Đã nhận đồ giám quái vật Quỷ Tướng	Obtained Demon General Monster Codex
+T	Đánh bại Quỷ Tướng	Defeat the Demon General
+T	Mi dám đánh quân tinh nhuệ của ta! Tội không thể tha	You dare strike my elite troops?! Unforgivable!
+T	/cFF0000Hắc Quỷ Vương/p có lệnh: Kẻ nào thắng ta có thể tùy ý đi lại ở địa ngục! Tới đi, Hắc Quỷ Vương đang đợi mi	/cFF0000Black Demon King/p's decree: Whoever defeats me may roam the underworld freely! Go on—the Black Demon King awaits you.
+T	Quần Tễ Nguyệt	Clear Moon Pants
+T	Mũ Tinh Quang	Starlight Helm
+T	Bãi Dung Nham Tầng 2	Lava Grounds Floor 2
+T	Hắc Quỷ Vương	Black Demon King
+T	Đây là địa ngục.	This is hell.
+T	Nghiệp Hỏa	Karma Fire
+T	Nham Sư	Lava Lion
+T	Bãi Dung Nham tầng 3	Lava Grounds Floor 3
+T	Sức mạnh địa ngục chỉ mang tới đau khổ và phá hoại	The power of hell brings only pain and ruin.
+T	Về Bãi Dung Nham tầng 1	Return to Lava Grounds Floor 1
+T	Quỷ Đố Kị	Envious Imp
+T	Tiểu Quỷ	Imp
+T	Âm Hủ Sư	Nether Rotting Lion
+T	Dực Sư Âm Ty	Nether Winged Lion
+T	Hắc ám địa ngục	Darkness of Hell
+T	Hạ Tiểu Quỷ lấy 8 Tử Tâm	Defeat Imps for 8 Dead Hearts
+T	Nội tâm /cff0000Tiểu Quỷ/p đầy tham lam, thù hận! Hãy hạ Tiểu Quỷ lấy /cff0000tim/p của hắn.	An /cff0000Imp/p's heart brims with greed and malice! Slay Imps and take their /cff0000hearts/p.
+T	Tiểu Quỷ lấy 8 Tử Tâm	Defeat Imps for 8 Dead Hearts
+T	Thấy chưa? Hắc ám thế đấy	See? That is how dark it is.
+T	Nghiệp Hỏa địa ngục	Hellfire Karma
+T	Hạ Nghiệp Hỏa lấy 8 Nghiệp Hỏa	Defeat Karma Fire for 8 Karma Fires
+T	Chỉ có tinh phách của Nghiệp Hỏa - /cff0000Nghiệp Hỏa/p là nóng nhất. Mi hãy lấy 1 ít trên người Nghiệp Hỏa về đây.	Only the essence of Karma Fire—/cff0000Karma Fire/p—burns hottest. Bring some back from them.
+T	Thấy chưa? Nóng thế đấy…	See? That is how scorching it is...
+T	Đói khát	Starvation
+T	Tới chỗ Nham Sư lấy 8 Thịt Thối	Obtain 8 Rotten Meat from Lava Lions
+T	Mi sẽ không biết đói khát thực sự là sao đâu. Tới chỗ Nham Sư lấy ít /cff0000Thịt Thối/p, rồi tới tìm ta.	You don't know true hunger. Get some /cff0000Rotten Meat/p from the Lava Lions, then find me.
+T	Thấy chưa? Ăn thứ này vào, mới gọi là đói khát thực sự.	See? Eating this is what true hunger feels like.
+T	Đã nhận đồ giám quái vật Tiểu Quỷ	Obtained Imp Monster Codex
+T	Mũ Võ Thánh	Martial Saint Helm
+T	Đã nhận đồ giám quái vật Kỵ Binh Âm	Obtained Monster Codex: Nether
+T	Âm Ty	Nether
+T	Đã nhận đồ giám quái vật Quỷ	Obtained Monster Codex: Demon
+T	Phần thưởng nhiệm vụ (Diệt Ưng Nhân)	Quest Reward (Eliminate Hawkmen)
+T	Phần thưởng nhiệm vụ (Thế lực địa ngục)	Quest Reward (Underworld Forces)
+T	Phần thưởng nhiệm vụ (Hỏa Nguyên Tố quy thuận)	Quest Reward (Fire Elementals Submit)
+T	Phần thưởng nhiệm vụ (Tiểu Diêm Vương)	Quest Reward (Little Yama)
+T	Phần thưởng nhiệm vụ (Bãi Dung Nham)	Quest Reward (Lava Grounds)
+T	Phần thưởng nhiệm vụ (Vào địa ngục)	Quest Reward (Enter the Underworld)
+T	Phần thưởng nhiệm vụ (Hoàn thành nhiệm vụ Sa Mạc sơ cấp)	Quest Reward (Complete Basic Desert Quest)
+T	Phần thưởng nhiệm vụ (Câu Hồn Sứ)	Quest Reward (Soul Reaper)
+T	Cẩn thận, chúng ta đã tới địa ngục.\n	Careful, we have reached the underworld.\n
+T	Tiểu Quỷ đố kị	Envious Imp
+T	Hạ 12 Nghiệp Hỏa và 12 Nham Sư	Defeat 12 Karma Fires and 12 Lava Lions
+T	Hạ /cff0000Nghiệp Hỏa/p và đám /cff0000Nham Sư/p! Ta sẽ tặng mi đồ đáng giá của địa ngục	Defeat /cff0000Karma Fire/p and those /cff0000Lava Lions/p! I'll give you a worthy underworld treasure.
+T	Chúng chết cả rồi! Cái gì? Ta không có đồ gì đáng giá! (/c00ff00Đám tiểu quỷ đáng ghét thật khiến người ta muốn đá cho một cái/p)	They're all dead! What? I have nothing valuable! (/c00ff00What an annoying little imp—makes you want to kick him/p)
+T	Tử Tâm	Dead Heart
+T	Tâm tạng của 1 viên đá	Heart of a stone
+T	Thịt Thối	Rotten Meat
+T	Đã nhận đồ giám quái vật Nghiệp Hỏa	Obtained Karma Fire Monster Codex
+T	Nóng như lửa	Hot as fire
+T	Đã nhận đồ giám quái vật Nham Sư	Obtained Lava Lion Monster Codex
+T	Thịt thối	Rotten meat
+T	Sức mạnh địa ngục	Power of Hell
+T	Ở Bãi Dung Nham Tầng 2 đi theo Hắc Quỷ Vương	Follow the Black Demon King in Lava Grounds Floor 2
+T	Đi theo ta, ta sẽ cho mi thấy địa ngục hắc ám, thiêu đốt, đói rét mang lại cho mi điều gì….	Follow me, and I will show you what hell's darkness, torment, and hunger bring...
+T	Hắc Quỷ Vương niệm bùa chú, một con quái thú khổng lồ dần hiện hình…	The Black Demon King chants a spell, and a colossal beast slowly materializes...
+T	Hạ Hủ Sư và 3 Dực Sư Âm Ty	Defeat Rotting Lion and 3 Nether Winged Lions
+T	Ta vừa dùng Tử Tâm, Nghiệp Hỏa, Thịt Thối gọi đám quái vật này ra, hãy thử sức mạnh của chúng đi.	I summoned these beasts with Dead Hearts, Karma Fire, and Rotten Meat—test their might!
+T	Thấy chưa? Sức mạnh của địa ngục chỉ có tàn phá và đau khổ.	See? Hell's power holds nothing but ruin and suffering.
+T	Đã nhận đồ giám quái vật Dực Sư Âm Ty	Obtained Nether Winged Lion Monster Codex
+T	Đã nhận đồ giám quái vật Âm Hủ Sư	Obtained Nether Rotting Lion Monster Codex
+T	Tới Bãi Dung Nham Tầng 3	Go to Lava Grounds Floor 3
+T	……Tới Bãi Dung Nham tầng 3 đi! Mi sẽ thấy địa ngục ngoài sức mạnh và tàn phá ra không còn gì khác!	...Go to Lava Grounds Floor 3! You'll see hell is nothing beyond brute strength and destruction!
+T	Đây là Bãi Dung Nham tầng 3, không có sức mạnh không thể vào!	This is Lava Grounds Floor 3. None without strength may enter!
+T	Bãi Dung Nham Tầng 3	Lava Grounds Floor 3
+T	Ngưu Quỷ	Ox Demon
+T	Mi là viên quân của bên nào, Tiểu Diêm Vương hay Hắc Quỷ Vương?	Whose champion are you—Little Yama's or the Black Demon King's?
+T	Hắc Vô Thường	Black Impermanence
+T	Dực Sư	Winged Lion
+T	Hỏa Tinh Linh	Fire Spirit
+T	Nham Sư Đáng Sợ	Fierce Lava Lion
+T	Đại Đao	Greatblade
+T	Ta là Hắc Quỷ Vương	I am the Black Demon King
+T	Yêu thú mạnh nhất	Strongest Fiend
+T	Hạ Hủ Sư và Mỹ Lạp	Defeat Rotting Lion and Myra
+T	/cff0000Hủ Sư/p và /cff0000Mỹ Lạp/p là yêu thú mạnh nhất của Hắc Quỷ Vương, hãy hạ chúng.	/cff0000Rotting Lion/p and /cff0000Myra/p are the Black Demon King's strongest fiends. Defeat them.
+T	Hạ Hủ Sư và Mỹ Lạp, Hắc Quỷ Vương sẽ không đáng sợ nữa	Defeat Rotting Lion and Myra, and the Black Demon King will be far less fearsome.
+T	Nhóm Hắc Quỷ	Black Demon Pack
+T	Hạ 20 Nghiệp Hỏa và 20 Nham Sư	Defeat 20 Karma Fires and 20 Lava Lions
+T	Số lượng Nghiệp Hỏa và Hủ Sư, ta không thể ứng phó nổi, hãy giúp ta tiêu diệt chúng!	There are too many Karma Fires and Rotting Lions for me to handle—help me destroy them!
+T	Làm rất tốt! Tình hình ngày càng có lợi với ta.	Well done! The tide is turning in my favor.
+T	Găng Phong Ngữ	Wind Whisper Gloves
+T	Mi đã chiến đấu 1000 trận rồi, nếu đánh tiếp cũng không có exp	You have fought 1000 battles; further combat grants no EXP.
+T	Hạ Hắc Quỷ Vương	Defeat Black Demon King
+T	Thắng bại đã rõ, mi đi hạ Hắc Quỷ Vương đi.	Victory is assured—go defeat the Black Demon King.
+T	Đi hạ Hắc Quỷ Vương đi!	Go defeat the Black Demon King!
+T	Kẻ phản bội ta sẽ không có kết cục tốt đẹp! /c00ff00Javy/p, mi lập được đại công! Ta sẽ trọng thưởng!	Traitors to me never meet a good end! /c00ff00Javy/p, you have done a great deed! I shall reward you richly!
+T	Đã nhận đồ giám quái vật Hắc Quỷ Vương	Obtained Black Demon King Monster Codex
+T	Găng Tinh Quang	Starlight Gloves
+T	Lời hứa Tiểu Diêm Vương	Little Yama's Promise
+T	Nói chuyện với Tiểu Diêm Vương	Talk to Little Yama
+T	Đây là Nhẫn Địa Ngục, tượng trưng sức mạnh đi ngục, đeo nó vào tay, lát giao cho Ngưu Quỷ, nó sẽ ghi nhớ sức mạnh của mi, sau này mi cần ta giúp, ta có thể cho mi mượn sức mạnh của địa ngục	This is the Hell Ring, emblem of underworld power. Put it on, then give it to the Ox Demon—it will imprint your strength so I can lend you hell's power whenever you need my aid.
+T	Mi đeo Nhẫn Địa Ngục vào tay, nó không ngừng hút sức mạnh của mi. (/c00ff00Mau giao nó cho Ngưu Quỷ.../p)	You slip on the Hell Ring, and it steadily drains your power. (/c00ff00Hurry and give it to the Ox Demon.../p)
+T	Hộ Vai Dạ Ma	Night Demon Spaulders
+T	Mũ Sương Linh	Frost Spirit Helm
+T	Unlocked    Quest Item\nDa Báo\n	Unlocked    Quest Item\nLeopard Pelt\n
+T	Đã nhận đồ giám quái vật Hắc	Obtained Monster Codex: Black
+T	Sold successfully: \n/i00211/ce5e5e5Mũ Công Chính/pX1\nReceived: 1500 Copper	Sold successfully: \n/i00211/ce5e5e5Justice Helm/pX1\nReceived: 1500 Copper
+T	Áo Mãnh Phong	Fierce Wind Robe
+T	Quần Dật Ảnh	Fleet Shadow Pants
+T	鹰身人羽毛	Hawkman Feather
+T	Sold successfully: \n/i00211/ce5e5e5Mũ Bách Linh/pX1\n/i00211/ce5e5e5Mũ Võ Thánh/pX1\n/i00211/ce5e5e5Mũ Võ Thánh/pX1\n/i00231/ce5e5e5Áo Mãnh Phong/pX1\n/i00231/ce5e5e5Pháp Bào Tinh Hỏa/pX1\n/i00101/ce5e5e5Quần Toái Địa/pX1\n/i00101/ce5e5e5Quần Dật Ảnh/pX1\n/i00101/ce5e5e5Quần Chân Linh/pX1\n/i00102/c4bf842Quần Thanh Thần/pX1\n/i00102/c4bf842Quần Tinh Quang/pX1\n/i00021/ce5e5e5Hundred-Spirit Shoulder Pads/pX1\n/i00131/ce5e5e5Đai Dật Ảnh/pX1\n/i00092/c4bf842Ủng Tinh Quang/pX1\n/i00011/ce5e5e5Găng Phong Ngữ/pX1\n/i00011/ce5e5e5Găng Phong Ngữ/pX1\n/i00011/ce5e5e5Găng Phong Ngữ/pX1\n/i00011/ce5e5e5Găng Tinh Hỏa/pX1\n/i00012/c4bf842Găng Tinh Quang/pX1\n/i00062/c4bf842Kiếm Tinh Hồn/pX1\n/i00062/c4bf842Hồn Thiết/pX1\n/i00152/c4bf842Tăng Oanh Long/pX1\n/i00321/ce5e5e5Broken Bone/pX1\n/i00321/ce5e5e5Poison Tongue/pX2\n/i00321/ce5e5e5Hủ Thi/pX2\n/i00161/ce5e5e5Nỏ Gãy/pX8\n/i00351/ce5e5e5Lông Ưng Nhân/pX1\n/i00311/ce5e5e5Tử Tâm/pX3\n/i00341/ce5e5e5Nghiệp Hỏa/pX1\n/i00321/ce5e5e5Thịt Thối/pX1\nReceived: 52650 Copper	Sold successfully: \n/i00211/ce5e5e5Hundred-Spirit Helm/pX1\n/i00211/ce5e5e5Martial Saint Helm/pX1\n/i00211/ce5e5e5Martial Saint Helm/pX1\n/i00231/ce5e5e5Fierce Wind Robe/pX1\n/i00231/ce5e5e5Spark Robe/pX1\n/i00101/ce5e5e5Earthshatter Pants/pX1\n/i00101/ce5e5e5Fleet Shadow Pants/pX1\n/i00101/ce5e5e5True Spirit Pants/pX1\n/i00102/c4bf842Azure God Pants/pX1\n/i00102/c4bf842Starlight Pants/pX1\n/i00021/ce5e5e5Hundred-Spirit Shoulder Pads/pX1\n/i00131/ce5e5e5Fleet Shadow Belt/pX1\n/i00092/c4bf842Starlight Boots/pX1\n/i00011/ce5e5e5Wind Whisper Gloves/pX1\n/i00011/ce5e5e5Wind Whisper Gloves/pX1\n/i00011/ce5e5e5Wind Whisper Gloves/pX1\n/i00011/ce5e5e5Spark Gloves/pX1\n/i00012/c4bf842Starlight Gloves/pX1\n/i00062/c4bf842Star Soul Sword/pX1\n/i00062/c4bf842Soul Iron/pX1\n/i00152/c4bf842Roaring Dragon Fist/pX1\n/i00321/ce5e5e5Broken Bone/pX1\n/i00321/ce5e5e5Poison Tongue/pX2\n/i00321/ce5e5e5Rotting Corpse/pX2\n/i00161/ce5e5e5Broken Crossbow/pX8\n/i00351/ce5e5e5Hawkman Feather/pX1\n/i00311/ce5e5e5Dead Heart/pX3\n/i00341/ce5e5e5Karma Fire/pX1\n/i00321/ce5e5e5Rotten Meat/pX1\nReceived: 52650 Copper
+T	May quá,	So lucky,
+T	May quá, từ	So lucky, from
+T	Đây là Sở Kĩ Năng Tu Chân	This is the Taoist Skill Hall
+T	Nơi này là quân doanh	This is the Military Camp
+T	Phá Giáp Xạ Kích	Armor-Piercing Shot
+T	Hàn Băng Tiễn	Frost Arrow
+T	Đại Địa Kích	Earth Strike
+T	Liệt Viêm Tiễn	Blazing Flame Arrow
+T	Phá Giáp Xạ Kích(Overstep rank)	Armor-Piercing Shot (Overstep)
+T	Hàn Băng Tiễn(Overstep rank)	Frost Arrow (Overstep)
+T	Đại Địa Kích(Overstep rank)	Earth Strike (Overstep)
+T	Liệt Viêm Tiễn(Overstep rank)	Blazing Flame Arrow (Overstep)
+T	Chiến Thuật Thủ (Chém)	Tactician (Slash)
+T	Chiến Thuật Thủ (Đâm)	Tactician (Pierce)
+T	Giỏi Quân Phòng	Military Defense Mastery
+T	Linh Thú Thủ Hộ	Spirit Beast Guardian
+T	Ma Sủng Cường Hóa	Pet Enhancement
+T	Sủng Hiệp Thủ (Chém)	Pet Guard (Slash)
+T	Sủng Hiệp Thủ (Đâm)	Pet Guard (Pierce)
+T	Sủng Hiệp Thủ (Ma công)	Pet Guard (Magic ATK)
+T	Rương	Chest
+T	Áp Chế Công	Suppression Strike
+T	Áp Chế Công(Overstep rank)	Suppression Strike (Overstep)
+T	Mũ Toái Địa	Earthshatter Helm
+T	Quần Tinh Chú	Star-Cast Pants
+T	Đai Toái Địa	Earthshatter Belt
+T	Hài Sương Linh	Frost Spirit Shoes
+T	Găng Thanh Thần	Azure God Gloves
+T	Sold successfully: \n/i00211/ce5e5e5Mũ Công Chính/pX1\n/i00211/ce5e5e5Mũ Toái Địa/pX1\n/i00212/c4bf842Purple Mist Helm/pX1\n/i00212/c4bf842Refined Abyss Helm/pX1\n/i00231/ce5e5e5Giáp Công Chính/pX1\n/i00231/ce5e5e5Pháp Bào Tinh Hỏa/pX1\n/i00231/ce5e5e5Giáp Võ Thánh/pX1\n/i00232/c4bf842Giáp Hủy Diệt/pX1\n/i00101/ce5e5e5Quần Chân Linh/pX1\n/i00101/ce5e5e5Quần Chân Linh/pX1\n/i00101/ce5e5e5Quần Tễ Nguyệt/pX1\n/i00102/c4bf842Quần Tinh Chú/pX1\n/i00131/ce5e5e5Đai Toái Địa/pX1\n/i00092/c4bf842Hài Sương Linh/pX1\n/i00012/c4bf842Găng Thanh Thần/pX1\n/i00241/ce5e5e5Black Iron Sword/pX1\n/i00062/c4bf842Kiếm Tinh Hồn/pX1\n/i00032/c4bf842Long Quyển Phong/pX1\n/i00121/ce5e5e5Thương Phục Ưng/pX1\n/i00121/ce5e5e5Thương Hổ Cư/pX1\n/i00122/c4bf842Thương Cương Phong/pX1\n/i00052/c4bf842Crystal Bow/pX1\n/i00321/ce5e5e5Hủ Thi/pX2\n/i00161/ce5e5e5Nỏ Gãy/pX6\nReceived: 55300 Copper	Sold successfully: \n/i00211/ce5e5e5Justice Helm/pX1\n/i00211/ce5e5e5Earthshatter Helm/pX1\n/i00212/c4bf842Purple Mist Helm/pX1\n/i00212/c4bf842Refined Abyss Helm/pX1\n/i00231/ce5e5e5Justice Armor/pX1\n/i00231/ce5e5e5Spark Robe/pX1\n/i00231/ce5e5e5Martial Saint Armor/pX1\n/i00232/c4bf842Destruction Armor/pX1\n/i00101/ce5e5e5True Spirit Pants/pX1\n/i00101/ce5e5e5True Spirit Pants/pX1\n/i00101/ce5e5e5Clear Moon Pants/pX1\n/i00102/c4bf842Star-Cast Pants/pX1\n/i00131/ce5e5e5Earthshatter Belt/pX1\n/i00092/c4bf842Frost Spirit Shoes/pX1\n/i00012/c4bf842Azure God Gloves/pX1\n/i00241/ce5e5e5Black Iron Sword/pX1\n/i00062/c4bf842Star Soul Sword/pX1\n/i00032/c4bf842Dragon Whirlwind/pX1\n/i00121/ce5e5e5Falcon Spear/pX1\n/i00121/ce5e5e5Crouching Tiger Spear/pX1\n/i00122/c4bf842Steel Wind Spear/pX1\n/i00052/c4bf842Crystal Bow/pX1\n/i00321/ce5e5e5Rotting Corpse/pX2\n/i00161/ce5e5e5Broken Crossbow/pX6\nReceived: 55300 Copper
+T	Gỗ Vụn Cấp 5 x 2	Lv 5 Wood Scrap x 2
+T	Quản Xưởng Sắt	Ironworks Manager
+T	Quốc gia chưa xây dựng Xưởng Sắt. Mi hãy nói chuyện với lãnh đạo quốc gia	The nation hasn't built an Ironworks yet. Speak with your nation leader.
+T	Quốc gia	The nation
+T	Quốc gia chưa	The nation hasn't
+T	Quốc gia chưa xây	The nation hasn't built
+T	Quốc gia chưa xây dựng	The nation hasn't built
+T	Quốc gia chưa xây dựng Xưởng	The nation hasn't built an
+T	Quốc gia chưa xây dựng Xưởng Sắt.	The nation hasn't built an Ironworks.
+T	Sắt.	Ironworks.
+T	Sắt. Mi	Ironworks. Speak
+T	Sắt. Mi hãy	Ironworks. Speak
+T	Sắt. Mi hãy nói	Ironworks. Speak
+T	Sắt. Mi hãy nói chuyện	Ironworks. Speak
+T	Sắt. Mi hãy nói chuyện với	Ironworks. Speak with
+T	Sắt. Mi hãy nói chuyện với lãnh	Ironworks. Speak with your
+T	Sắt. Mi hãy nói chuyện với lãnh đạo	Ironworks. Speak with your nation
+T	Sắt. Mi hãy nói chuyện với lãnh đạo quốc gia	Ironworks. Speak with your nation leader
+T	Ngục Long	Hell Dragon
+T	Đai Phong Ngữ	Wind Whisper Belt
+T	Cánh Thiên Ma Kinh Thần	Fearsome Demon Wings
+T	Mi đã chiến đấu 1200 trận rồi, nếu đánh tiếp cũng không có exp và vật phẩm rớt!	You have fought 1200 battles; further combat grants no EXP or item drops!
+T	Kẻ phản bội ta sẽ không có kết cục tốt đẹp! /c00ff00L*na/p, mi lập được đại công! Ta sẽ trọng thưởng!	Traitors to me never meet a good end! /c00ff00L*na/p, you have done a great deed! I shall reward you richly!
+T	Ủng Toái Địa	Earthshatter Boots
+T	Túi đã đầy, hãy làm trống rồi lấy	Bag is full; free up space and try again.
+T	Sold successfully: \n/i00211/ce5e5e5Mũ Võ Thánh/pX1\n/i00212/c4bf842Mũ Sương Linh/pX1\n/i00212/c4bf842Mũ Tinh Quang/pX1\n/i00231/ce5e5e5Áo Mãnh Phong/pX1\n/i00231/ce5e5e5Áo Mãnh Phong/pX1\n/i00231/ce5e5e5Pháp Bào Tinh Hỏa/pX1\n/i00101/ce5e5e5Quần Tễ Nguyệt/pX1\n/i00022/c4bf842Hộ Vai Dạ Ma/pX1\n/i00131/ce5e5e5Righteous Belt/pX1\n/i00131/ce5e5e5Đai Dật Ảnh/pX1\n/i00011/ce5e5e5Găng Toái Địa/pX1\n/i00011/ce5e5e5Găng Tinh Hỏa/pX1\n/i00121/ce5e5e5Thương Hổ Cư/pX1\n/i00122/c4bf842Silver Phoenix Spear/pX1\n/i00162/c4bf842Nỏ Tận Thế/pX1\n/i00051/ce5e5e5Cung Linh Huyền/pX1\n/i00051/ce5e5e5Cung Liệt Tâm/pX1\n/i00321/ce5e5e5Broken Bone/pX2\n/i00321/ce5e5e5Poison Tongue/pX1\n/i00321/ce5e5e5Hủ Thi/pX2\n/i00161/ce5e5e5Nỏ Gãy/pX6\n/i00351/ce5e5e5Lông Ưng Nhân/pX12\nReceived: 41050 Copper	Sold successfully: \n/i00211/ce5e5e5Martial Saint Helm/pX1\n/i00212/c4bf842Frost Spirit Helm/pX1\n/i00212/c4bf842Starlight Helm/pX1\n/i00231/ce5e5e5Fierce Wind Robe/pX1\n/i00231/ce5e5e5Fierce Wind Robe/pX1\n/i00231/ce5e5e5Spark Robe/pX1\n/i00101/ce5e5e5Clear Moon Pants/pX1\n/i00022/c4bf842Night Demon Spaulders/pX1\n/i00131/ce5e5e5Righteous Belt/pX1\n/i00131/ce5e5e5Fleet Shadow Belt/pX1\n/i00011/ce5e5e5Earthshatter Gloves/pX1\n/i00011/ce5e5e5Spark Gloves/pX1\n/i00121/ce5e5e5Crouching Tiger Spear/pX1\n/i00122/c4bf842Silver Phoenix Spear/pX1\n/i00162/c4bf842Doomsday Crossbow/pX1\n/i00051/ce5e5e5Mystic Bowstring Bow/pX1\n/i00051/ce5e5e5Heartrending Bow/pX1\n/i00321/ce5e5e5Broken Bone/pX2\n/i00321/ce5e5e5Poison Tongue/pX1\n/i00321/ce5e5e5Rotting Corpse/pX2\n/i00161/ce5e5e5Broken Crossbow/pX6\n/i00351/ce5e5e5Hawkman Feather/pX12\nReceived: 41050 Copper
+T	Sold successfully: \n/i00211/ce5e5e5Mũ Võ Thánh/pX1\n/i00011/ce5e5e5Găng Phong Ngữ/pX1\n/i00011/ce5e5e5Găng Phong Ngữ/pX1\nReceived: 5500 Copper	Sold successfully: \n/i00211/ce5e5e5Martial Saint Helm/pX1\n/i00011/ce5e5e5Wind Whisper Gloves/pX1\n/i00011/ce5e5e5Wind Whisper Gloves/pX1\nReceived: 5500 Copper
+T	Rương Tử Thần Ngôn (Khóa)	Death Word Chest (Bound)
+T	Rươn	Ches
+T	Đằng	Totem
+T	Thần	God
+T	Ngôn	Word
+T	(Khóa)	(Bound)
+T	(Khóa	(Bound
+T	(Khó	(Bou
+T	Đèn.Vong	Soul Lamp
+T	Mi đã	You have
+T	Mi đã chiến	You have fought
+T	Mi đã chiến đấu	You have fought
+T	Mi đã chiến đấu 1200	You have fought 1200
+T	Mi đã chiến đấu 1200 trận	You have fought 1200 battles
+T	Mi đã chiến đấu 1200 trận rồi,	You have fought 1200 battles,
+T	Mi đã chiến đấu 1200 trận rồi, nếu	You have fought 1200 battles; if
+T	Mi đã chiến đấu 1000	You have fought 1000
+T	Mi đã chiến đấu 1000 trận	You have fought 1000 battles
+T	Mi đã chiến đấu 1000 trận rồi,	You have fought 1000 battles,
+T	Mi đã chiến đấu 1000 trận rồi, nếu	You have fought 1000 battles; if
+T	LB Hùng Vươn	Hung King Pac
+T	LB Hùng Vươ	Hung King Pa
+T	LB Hùng Vư	Hung King P
+T	LB Hùng V	Hung King
+T	LB Hùng	Hung Kin
+T	LB Hùn	Hung Ki
+T	LB Hù	Hung
+T	Hùng Vương	Hung King
+T	Hùng Vươn	Hung Kin
+T	Hùng Vươ	Hung Ki
+T	Hùng Vư	Hung K
+T	Hùng V	Hung
+T	Hùng	Hung
+T	Vươn	King
+T	Cao Cấ	(Hig
+T	Hùng Vương（Cao Cấp）	Hung King Pack (High)
+T	Hùng Vương（	Hung King (
+T	Hùng Vương（Cao Cấp	Hung King (High
+T	Vương（	King (
+T	Vương（Cao Cấp	King (High
+T	Vương（Cao Cấp）	King (High)
+T	Cánh	Wings
+T	Cánh Thiên	Fearsome
+T	Thiên	Heaven
+T	Thiên Ma	Heaven Demon
+T	Thiên Ma Kinh	Fearsome Demon
+T	Kinh Thần	Fearsome
+T	Thiên Ma Kinh Thần	Fearsome Demon
+T	Đằng Thần	Lamp God
+T	Thần Linh	Divine Spirit
+T	Rương Tử	Death
+T	Rương Tử Thần	Death God
+T	Thần Ngôn	God Word
+T	Thần Ngôn (Khóa)	God Word (Bound)
+T	Hứa Nguyện· Ma Pháp Kết Giới	Wish: Magic Barrier
+T	Lĩnh Hội-Cách Tư Duy	Comprehend: Mindset
+T	Lĩnh Hội-Triệu Vong Giả	Comprehend: Soul Summoner
+T	Huyết Vụ Kết Giới	Blood Mist Barrier
+T	Ước-Hồi Phục Tự Nhiên(Lv 8)	Pact: Natural Recovery(Lv 8)
+T	Ước-Phòng Băng Hoại(Lv 9)	Pact: Defense Collapse(Lv 9)
+T	Hứa Nguyện· Ma Pháp Kết Giới(Lv 9)	Wish: Magic Barrier(Lv 9)
+T	/cffff00Ước-Hồi Phục Tự Nhiên/p (Lv 8)    Active\nFront-Back 2 (Self)    Blessing\n/c00ff00Max HP Recovery +8%\n/p/c00ff00Max MP Recovery +8%\n/pLasts 2 rounds \nSkill consumed:  370 MP\n　\n	/cffff00Pact: Natural Recovery/p (Lv 8)    Active\nFront-Back 2 (Self)    Blessing\n/c00ff00Max HP Recovery +8%\n/p/c00ff00Max MP Recovery +8%\n/pLasts 2 rounds \nSkill consumed:  370 MP\n　\n
+T	/cffff00Lĩnh Hội-Triệu Vong Giả/p (Lv 1)    Active\nSelf    Blessing\n/c00ff00Revive and restore HP and MP5%\n/p/c00ff00HP Regen per turn+100,Physical Immunity\n/pLasts 2 rounds \nSkill consumed:  3000 MP\nChance to learn new skill and upgrade old skill upon leveling up.\n	/cffff00Comprehend: Soul Summoner/p (Lv 1)    Active\nSelf    Blessing\n/c00ff00Revive and restore HP and MP5%\n/p/c00ff00HP Regen per turn+100,Physical Immunity\n/pLasts 2 rounds \nSkill consumed:  3000 MP\nChance to learn new skill and upgrade old skill upon leveling up.\n
+T	Sold successfully: \n/i00211/ce5e5e5Mũ Võ Thánh/pX1\n/i00211/ce5e5e5Mũ Võ Thánh/pX1\n/i00101/ce5e5e5Quần Tễ Nguyệt/pX1\n/i00131/ce5e5e5Đai Toái Địa/pX1\n/i00131/ce5e5e5Đai Phong Ngữ/pX1\n/i00011/ce5e5e5Găng Phong Ngữ/pX1\n/i00011/ce5e5e5Găng Phong Ngữ/pX1\n/i00011/ce5e5e5Găng Phong Ngữ/pX1\n/i00042/c4bf842Ngục Long/pX1\nReceived: 18250 Copper	Sold successfully: \n/i00211/ce5e5e5Martial Saint Helm/pX1\n/i00211/ce5e5e5Martial Saint Helm/pX1\n/i00101/ce5e5e5Clear Moon Pants/pX1\n/i00131/ce5e5e5Earthshatter Belt/pX1\n/i00131/ce5e5e5Wind Whisper Belt/pX1\n/i00011/ce5e5e5Wind Whisper Gloves/pX1\n/i00011/ce5e5e5Wind Whisper Gloves/pX1\n/i00011/ce5e5e5Wind Whisper Gloves/pX1\n/i00042/c4bf842Hell Dragon/pX1\nReceived: 18250 Copper
+T	Cách thăng cấp quốc gia	How to Upgrade Nation
+T	Thăng cấp quốc gia cần độ phồn vinh. Độ phồn vinh mỗi ngày sẽ giảm 10% mức tối đa	Upgrading a nation requires Prosperity. Prosperity decays by 10% of its max daily.
+T	Thăng cấp quốc gia cần độ phồn vinh, độ phồn vinh có thể tra trong giao diện quốc gia. Thăng lên cấp 2 cần 10000, cấp 3 cần 40000. Độ phồn vinh mỗi ngày sẽ giảm 10% mức tối đa. Dùng Chỉ Lệnh Thư tăng độ phồn vinh làm nhiệm vụ chăm chỉ có thể nhanh chóng thăng cấp quốc gia	Upgrading a nation requires Prosperity (viewable in the Nation menu): Lv 2 needs 10,000, Lv 3 needs 40,000. Prosperity decays by 10% of max daily. Use Command Scrolls and do quests diligently to level up quickly.
+T	Thăng cấp	Upgrade
+T	Thăng cấp quốc	Upgrade nation
+T	Độ phồn	Prosperity
+T	Độ phồn vinh	Prosperity
+T	Độ phồn vinh mỗi	Prosperity daily
+T	Kho phúc lợi hệ thống quốc gia	Nation System Welfare Vault
+T	Vật phẩm cống hiến	Contribution Items
+T	Chuyên Gia Guinness Ma Công	Magic ATK Guinness Expert
+T	Trứng Bạo Tẩu Bí Ngô(Tiến hóa)	Rampaging Pumpkin Egg (Evolved)
+T	Thần Thánh Kỵ Sĩ	Holy Knight
+T	Tử Cấm Thành	Forbidden City
+T	Nguyện Nha Sơn Động	Wishfang Cavern
+T	Ta không thích chiến đấu.	I don't like fighting.
+T	Tu Chân-Long Vận	Taoist - Dragon Fortune
+T	Mi là người tới tham gia thảo phạt ma vật sao?	Have you come to join the demon-slaying campaign?
+T	Cẩn thận, yêu ma ở đây rất mạnh.	Be careful—the demons here are very strong.
+T	Tọa Lang	Frost Wolf
+T	(Tọa Lang rất đáng sợ, hơi thở ra có thể đóng băng con mồi)	(The Frost Wolf is terrifying; its breath can freeze prey solid.)
+T	Khiêu chiến Tọa Lang	Challenge the Frost Wolf
+T	Tọa Lang không phải quái vật thường, bình thường không xuất hiện trong thế giới này, chắc do điều gì đó gọi nó tới	The Frost Wolf is no ordinary beast; it rarely appears in this world—something must have summoned it.
+T	Sói Băng	Ice Wolf
+T	Người Sói Huyết Tinh	Bloodcrystal Werewolf
+T	Hàn Lãnh Khí	Freezing Aura
+T	Thổi Hàn Lãnh	Frost Breath
+T	Tường Băng Thủ	Ice Wall Guard
+T	怪物技能	Monster Skill
+T	Hổng khiếu	Roar
+T	Lính Tây Thành	Western City Guard
+T	Tên này không giống người tốt.	This guy doesn't look trustworthy.
+T	Thị Vệ Trưởng	Guard Captain
+T	Quân Thị Vệ	Royal Guard
+T	Sử Ngọc	Shi Yu
+T	Cấm Vệ	Imperial Guard
+T	Núi Tử Vân	Purple Cloud Mtn
+T	Sát Thủ Tây Vực	Western Regions Assassin
+T	Diêm Vương muốn canh 3 mi chết, thì không thể để tới canh 5	When Yama decrees you die at midnight, you won't live till dawn.
+T	Hạ Sát Thủ Tây Vực	Defeat the Western Regions Assassin
+T	Nàng ta là?	Who is she?
+T	Sát Thủ	Assassin
+T	Đá Vụn Cấp 4 x 1	Lv 4 Stone Scrap x 1
+T	Tới Chân Núi Tử Vân tìm Thị Vệ Trưởng	Find the Guard Captain at Foot of Purple Cloud Mtn
+T	Chắc mi là /c00FF00Alyxrad/p! Ta đợi mi lâu rồi, phía trước là Thị Vệ Trưởng, để y dẫn đường cho mi!	You must be /c00FF00Alyxrad/p! I've been waiting. The Guard Captain is ahead—let him lead the way!
+T	Cấp 40 trở lên mới có thể mở nhiệm vụ ở đây	Must be Lv 40+ to unlock quests here.
+T	Ai? Đường này không đi được.	Who goes there? This path is blocked.
+T	Phụ bản tổ đội	Party Dungeon
+T	Thế giới đã thay đổi, sức mạnh tà ác đang xâm chiếm. 21:00-22:00 mỗi tối, trên Thế Giới thường xuyên xuất hiện nhiều quái vật tấn công các nước. Bổn cung hiệu triệu toàn thể các nghĩa sĩ hãy nghênh chiến	The world has changed as evil forces invade. Every night from 21:00-22:00, monsters spawn across the World to assault nations. I summon all righteous warriors to fight back!
+T	Hạ quái vật cấp khác nhau có thể nhận  được điểm Vinh Dự. /c00FF00Chỉ có 15 lần chiến đấu đầu tiên được nhận tích điểm/p. Vì thế hãy chiến đấu với quái vật cấp cao để nhận được tích điểm cao nhất. Trong thời gian chỉ định, nếu mọi người chơi trong Thế Giới hợp tác hạ hết được mọi quái vật. Mọi người chơi sẽ nhận được phần thưởng x2 tích điểm.	Defeating monsters of various levels grants Honor Points. /c00FF00Only your first 15 battles grant points/p, so fight high-level monsters to maximize your score. If all players clear every monster within the time limit, everyone earns 2x points!
+T	Tiệm tích điểm	Points Shop
+T	Điểm Vinh Dự nhận được trong phó bản Quái Vật Công Thành có thể tới tiệm Tích Điểm đổi vật phẩm, vật phẩm trong tiệm này có thể thay đổi, vật phẩm và trang bị có thể đổi cũng có thể thay đổi.	Honor Points earned from the Monster Siege dungeon can be exchanged for items at the Points Shop. Available items and gear may rotate.
+T	Received/cffff00Thịt Thối/p/cff00000/8/p	Received /cffff00Rotten Meat/p /cff00000/8/p
+T	Mi sẽ không biết đói khát thực sự là sao đâu. Tới chỗ Nham Sư lấy ít	You don't know true hunger. Get some
+T	, rồi tới tìm ta.	, then find me.
+T	Mi sẽ	You don't
+T	Mi sẽ không	You don't
+T	Mi sẽ không biết	You don't know
+T	Mi sẽ không biết đói	You won't know hunger
+T	Mi sẽ không biết đói khát	You won't know hunger and thirst
+T	Mi sẽ không biết đói khát thực	You won't know true hunger
+T	Mi sẽ không biết đói khát thực sự	You won't know true hunger
+T	Mi sẽ không biết đói khát thực sự là	You won't know what true hunger is
+T	Thịt	Meat
+T	Thối	Rotten
+T	Received/cffff00Nghiệp Hỏa/p/cff00000/8/p	Received /cffff00Karma Fire/p /cff00000/8/p
+T	Chỉ có tinh phách của Nghiệp Hỏa -	Only with the essence of Karma Fire -
+T	Nghiệp	Karma
+T	Nghiệ	Karm
+T	Nghiệp Hỏa về	Karma Fire back
+T	Nghiệp Hỏa về đây.	Karma Fire back here.
+T	Completed quest </cffff00Hắc ám địa ngục/p>\nUse auto-pathfinding?	Completed quest </cffff00Dark Hell/p>\nUse auto-pathfinding?
+T	Received/cffff00Tử Tâm/p/cff00008/8/p	Received /cffff00Dead Heart/p /cff00008/8/p
+T	Completed quest </cffff00Nghiệp Hỏa địa ngục/p>\nUse auto-pathfinding?	Completed quest </cffff00Karma Fire Hell/p>\nUse auto-pathfinding?
+T	Nghiệp Hỏa địa	Karma Fire Hell
+T	Summary: Ở Bãi Dung Nham Tầng 2 đi theo Hắc Quỷ Vương	Summary: Follow Black Demon King on Lava Grounds Floor 2
+T	Summary: Ở	Summary: On
+T	Summary: Ở Bãi	Summary: On Lava
+T	Summary: Ở Bãi Dung	Summary: On Lava
+T	Summary: Ở Bãi Dung Nham	Summary: On Lava Grounds
+T	Summary: Ở Bãi Dung Nham Tầng	Summary: On Lava Grounds Floor
+T	Summary: Ở Bãi Dung Nham Tầng 2	Summary: On Lava Grounds Floor 2
+T	Summary: Ở Bãi Dung Nham Tầng 2 đi	Summary: Go on Lava Grounds Floor 2
+T	Summary: Ở Bãi Dung Nham Tầng 2 đi theo	Summary: Follow on Lava Grounds Floor 2
+T	Summary: Hạ Hủ Sư và 3 Dực Sư Âm Ty	Summary: Defeat Rotting Lion and 3 Nether Winged Lions
+T	Demolish/cffff00Âm Hủ Sư/p/cff00000/1/p\nDemolish/cffff00Dực Sư Âm Ty/p/cff00000/3/p	Defeat /cffff00Dark Rotting Lion/p /cff00000/1/p\nDefeat /cffff00Nether Winged Lion/p /cff00000/3/p
+T	……Tới Bãi Dung Nham tầng 3 đi! Mi sẽ thấy địa ngục ngoài sức mạnh và tàn phá ra không còn gì khác!\n\n/cffff00Reward:/pExp 100  \n	……Go to Lava Grounds Floor 3! You will see that hell has nothing left besides power and destruction!\n\n/cffff00Reward:/pExp 100  \n
+T	……Tới	……Go
+T	……Tới Bãi	……Go to Lava
+T	……Tới Bãi Dung	……Go to Lava
+T	……Tới Bãi Dung Nham	……Go to Lava Grounds
+T	……Tới Bãi Dung Nham tầng	……Go to Lava Grounds Floor
+T	……Tới Bãi Dung Nham tầng 3	……Go to Lava Grounds Floor 3
+T	……Tới Bãi Dung Nham tầng 3 đi!	……Go to Lava Grounds Floor 3!
+T	……Tới Bãi Dung Nham tầng 3 đi! Mi	……Go to Lava Grounds Floor 3! You
+T	Mi sẽ thấy	You will see
+T	Mi sẽ thấy địa	You will see hell
+T	Mi sẽ thấy địa ngục	You will see hell
+T	Mi sẽ thấy địa ngục ngoài	You will see hell besides
+T	Mi sẽ thấy địa ngục ngoài sức	You will see hell besides power
+T	Mi sẽ thấy địa ngục ngoài sức mạnh	You will see hell besides power
+T	Mi sẽ thấy địa ngục ngoài sức mạnh và tàn phá ra không còn gì khác!	You will see that hell has nothing left besides power and destruction!
+T	Summary: Tới Bãi Dung Nham Tầng 3	Summary: Go to Lava Grounds Floor 3
+T	Ta là quân liên minh của Tiểu Diêm Vương	I am an ally of Little Yama
+T	Ta là liên quân của Tiểu Diêm Vương!	I am an ally of Little Yama!
+T	Giúp Tiểu Diêm Vương chiến thắng Hắc Quỷ Vương, sẽ có hậu thưởng!	Help Little Yama defeat Black Demon King for a generous reward!
+T	Ta là quân liên minh của Hắc Quỷ Vương	I am an ally of Black Demon King
+T	Giúp Hắc Quỷ Vương đánh bại Tiểu Diêm Vương!	Help Black Demon King defeat Little Yama!
+T	Giao Nhẫn Địa Ngục cho Ngưu Quỷ	Deliver Hell Ring to Ox Demon
+T	Ngưu Quỷ cẩn thận nhận lấy	Ox Demon carefully accepts it
+T	Qủy binh địa ngục sẽ trở thành đồng minh của mi. Loạt nhiệm vụ Sa Mạc Thất Hồn kết thúc./c00FF00Mi nhận được sự giúp đỡ của chủ địa ngục, quân đội trở nên hùng mạnh. Về thành đi. Còn nhiều nhiệm vụ đợi mi/p	Hell Soldiers will become your allies. The Soul-Lost Desert questline ends./c00FF00With the Underworld Lord's aid, your army grows mighty. Return to the city—more quests await you./p
+T	Nhẫn Địa Ngục	Hell Ring
+T	Đây là Bãi Dung Nham tầng 3, không có sức mạnh không thể vào!\n/cffff00Reward:/pExp 100  \n	This is Lava Grounds Floor 3; the weak cannot enter!\n/cffff00Reward:/pExp 100  \n
+T	Đây là Bãi	This is Lava
+T	Đây là Bãi Dung	This is Lava
+T	Đây là Bãi Dung Nham	This is Lava Grounds
+T	Đây là Bãi Dung Nham tầng	This is Lava Grounds Floor
+T	Đây là Bãi Dung Nham tầng 3,	This is Lava Grounds Floor 3,
+T	Đây là Bãi Dung Nham tầng 3, không	This is Lava Grounds Floor 3, without
+T	Kẻ phản bội ta sẽ không có kết cục tốt đẹp! /c00ff00Alyxrad/p, mi lập được đại công! Ta sẽ trọng thưởng!	Traitors to me will meet no good end! /c00ff00Alyxrad/p, you have done a great deed! I will reward you handsomely!
+T	Summary: Hạ Hủ Sư và Mỹ Lạp	Summary: Defeat Rotting Lion and Mila
+T	Demolish/cffff00Âm Hủ Sư/p/cff00000/1/p\nDemolish/cffff00Mỹ Lạp/p/cff00000/1/p	Defeat /cffff00Dark Rotting Lion/p /cff00000/1/p\nDefeat /cffff00Mila/p /cff00000/1/p
+T	Summary: Hạ 20 Nghiệp Hỏa và 20 Nham Sư	Summary: Defeat 20 Karma Fire and 20 Magma Lions
+T	Summary: Hạ 20 Nghiệp	Summary: Defeat 20 Karma
+T	Summary: Hạ 20 Nghiệp Hỏa	Summary: Defeat 20 Karma Fire
+T	Summary: Hạ 20 Nghiệp Hỏa và	Summary: Defeat 20 Karma Fire and
+T	Summary: Hạ 20 Nghiệp Hỏa và 20	Summary: Defeat 20 Karma Fire and 20
+T	Summary: Hạ 20 Nghiệp Hỏa và 20 Nham	Summary: Defeat 20 Karma Fire and 20 Magma
+T	Demolish/cffff00Nghiệp Hỏa/p/cff00000/20/p\nDemolish/cffff00Nham Sư/p/cff00000/20/p	Defeat /cffff00Karma Fire/p /cff00000/20/p\nDefeat /cffff00Magma Lion/p /cff00000/20/p
+T	Quần Lê Minh	Dawn Pants
+T	4区1线	S4 Ch.1
+T	6区1线	S6 Ch.1
+T	10区1线	S10 Ch.1
+T	3区1线	S3 Ch.1
+T	8区1线	S8 Ch.1
+T	Raclette(Male) Lv 44\nEastern Swordsman\nMap:  Bãi Dung Nham Tầng 3\n	Raclette(Male) Lv 44\nEastern Swordsman\nMap:  Lava Grounds Floor 3\n
+T	Map:  Bãi Dung Nham Tầng 3	Map:  Lava Grounds Floor 3
+T	Phước lành kỳ diệu	Miraculous Blessing
+T	Kiếm Xuyên Tâm	Heart-Piercing Sword
+T	Chào /c00FF00Raclette/p. Ta là sứ truyền lệnh của Tây Thành. Phụng mệnh Tây Thành Chủ mời /c00FF00Raclette/p tới Núi Tử Vân. Nếu được ta sẽ dẫn mi tới. Sau này mi có thể thông qua Trạm Phi Hành hoặc bản đồ thế giới để tới.	Greetings, /c00FF00Raclette/p. I am the herald of the Western City. By order of the Western City Lord, I invite /c00FF00Raclette/p to Purple Cloud Mountain. If you wish, I can escort you there. Later, you may travel via the Flight Station or the World Map.
+T	Thăng lên thành cấp 6	Upgrade to City Lv 6
+T	Hoàn thành các nhiệm vụ trong thành, tăng độ phồn vinh lên 4500. Thành sẽ có thể thăng cấp.	Complete city quests to raise Prosperity to 4500, and the city can be upgraded.
+T	Thăng lên thành cấp 6, điều kiện đầu tiên là  độ phồn vinh của thành đạt 4500 , các NPC trong thành đều có nhiệm vụ tăng độ phồn vinh. Lưu ý biểu tượng nhiệm vụ trên đầu họ /cFFDE00(!)/p, hãy đối thoại với họ. Điều kiện thứ 2 là hoàn thành nhiệm vụ  Đồng minh của Thành Thái Dương ! Cố lên!	To upgrade to City Lv 6, first raise City Prosperity to 4500; city NPCs offer Prosperity quests—look for /cFFDE00(!)/p above their heads and talk to them. Second, complete the 'Sun City Ally' quest! Good luck!
+T	Thăng cấp thành cấp 5 cần 4500 phồn vinh, các NPC trong thành đều có nhiệm vụ tăng độ phồn vinh. Lưu ý biểu tượng nhiệm vụ trên đầu họ /cFFDE00(!)/pHãy nói chuyện với họ. Cố lên!	Upgrading to City Lv 5 requires 4500 Prosperity; city NPCs offer Prosperity quests—look for /cFFDE00(!)/p above their heads and talk to them. Good luck!
+T	Trượng Hung Lang	Fierce Wolf Staff
+T	Hộp Vũ Khí Nhẹ Cấp 20	Lv.20 Light Weapon Box
+T	Rương Vũ Khí Nhẹ Cấp 30 (Khóa)	Lv.30 Light Weapon Chest (Bound)
+T	Alyxrad(Male) Lv 38\nWestern Warrior\nMap:  Bãi Dung Nham Tầng 3\n	Alyxrad(Male) Lv 38\nWestern Warrior\nMap:  Lava Grounds Floor 3\n
+T	Rương Vũ Khí Nặng Cấp 30 (Khóa)	Lv.30 Heavy Weapon Chest (Bound)
+T	Hộp Phục Sức Cấp 30	Lv.30 Accessory Box
+T	Hộp Phòng Cụ Cấp 30	Lv.30 Armor Box
+T	Thưởng Sa Mạc Thất Hồn II	Soul-Lost Desert Reward II
+T	Cuộn Giám Định	Appraisal Scroll
+T	Rương Vũ Khí Nặng Cấp 40 (Khóa)	Lv.40 Heavy Weapon Chest (Bound)
+T	Quyển Sửa Dã Ngoại	Field Repair Scroll
+T	Nguyên tố tự nhiên của Bạc Tuyệt Vọng dùng để hợp thành	Natural element of Despair Silver used for synthesis
+T	Mỹ Lạp	Mila
+T	Rương Vật Liệu II (Gỗ)	Material Chest II (Wood)
+T	Phần thưởng nhiệm vụ (Phụ bản tổ đội)	Quest Reward (Team Dungeon)
+T	Thưởng Rừng Tinh Linh III	Spirit Forest Reward III
+T	Chúc mừng bạn rút được Kim Diệp x 5	Congrats! You drew Gold Leaf x 5
+T	Chúc	Congrats
+T	Chúc mừng	Congratulations
+T	Chúc mừng bạn	Congratulations
+T	Chúc mừng bạn rút	Congrats! You drew
+T	Chúc mừng bạn rút được	Congrats! You drew
+T	Chúc mừng bạn rút được Kim	Congrats! You drew Gold
+T	Chúc mừng bạn rút được Kim Diệp	Congrats! You drew Gold Leaf
+T	Diệp	Leaf
+T	Diệp x	Leaf x
+T	Diệp x 5	Leaf x 5
+T	/c00FF00Alyxrad/p, chúng ta có tập kích quân đội Tà Linh giáo đoàn không?Mở nhiệm vụ này cần chi  tiền cọc. Hoàn thành xong nhiệm vụ sẽ trả lại tiền cọc tiền cọc. Thất bại sẽ không trả lại. Nhiệm vụ này không thể thực hiện 1 mình. Không bị người chơi khác phá hoại. /c00FF00Quái trong nhiệm vụ Vô Song tuy yếu nhưng số lượng nhiều, cần đảm bảo bản thân đủ năng lực hồi phục và thuốc. Hạ quái đều rớt trang bị, bao gồm trang bị hiếm có, sử thi và trang bị nhiệm vụ. Hãy đảm bảo trước khi tham gia nhiệm vụ, túi còn đủ chỗ trống./p	/c00FF00Alyxrad/p, shall we raid the Evil Spirit Cult army? Starting this quest costs a deposit, refunded upon completion and forfeited on failure. This quest cannot be done solo and cannot be disrupted by other players. /c00FF00Monsters in Musou Quests are weak but numerous; ensure you have enough recovery and potions. Monsters drop gear including Rare, Epic, and quest gear. Make sure your bag has enough free space before joining./p
+T	/c00FF00Alyxrad/p! Có 1 đội dung binh cướp bóc thành chúng ta, chúng ta phải tiêu diệt chúng. Mở nhiệm vụ này cần chi 30 Kim Diệp tiền cọc. Hoàn thành xong nhiệm vụ sẽ trả lại tiền cọc tiền cọc. Thất bại sẽ không trả lại. /c00FF00Nhiệm vụ này nên tổ đội thực hiện, sẽ bị người chơi khác phá hoại, hãy cẩn thận/p. Trong nhiệm vụ Vô Song, hạ quái vật sẽ rớt trang bị bao gồm trang bị hiếm có, sử thi và trang bị nhiệm vụ. Hãy đảm bảo trước khi tham gia nhiệm vụ, túi còn đủ chỗ trống./c00FF00Nhiệm vụ này 1 ngày có thể hoàn thành 1 lần./p	/c00FF00Alyxrad/p! A mercenary squad is plundering our city; we must eliminate them. Starting this quest costs a 30 Gold Leaf deposit, refunded upon completion and forfeited on failure. /c00FF00Recommended for teams; other players can disrupt you, beware!/p In Musou Quests, defeating monsters drops Rare, Epic, and quest gear. Make sure your bag has enough space before joining./c00FF00Can be completed once per day./p
+T	/c00FF00Alyxrad, mộ huyệt gần thành xuất hiện nhiều vong linh. Trong nội bộ của chúng có kẻ lãnh đạo. Cẩn thận. /pMở nhiệm vụ này cần bỏ ra 30 Vàng tiền cọc, hoàn thành xong sẽ trả lại. Nếu thất bại sẽ không trả. /c00FF00Nhiệm vụ này tổ đội thực hiện.Sẽ bị người chơi khác phá hoại. /p. Trong nhiệm vụ Vô Song, tiêu diệt quái vật có cơ hội rớt trang bị hiếm có, sử thi, và trang bị của nhiệm vụ. Hãy đảm bảo trước khi tham gia nhiệm vụ, túi còn đủ vị trí trống. /c00FF00Nhiệm vụ này mỗi ngày chỉ có thể làm 1 lần/p	/c00FF00Alyxrad, many undead have appeared in the catacombs near the city. There is a leader among them. Be careful. /pStarting this quest requires a 30 Gold deposit, refunded upon completion and forfeited on failure. /c00FF00This is a team quest and can be disrupted by other players. /pIn Musou Quests, defeating monsters has a chance to drop Rare, Epic, and quest gear. Ensure your bag has enough space. /c00FF00Can only be done once per day./p
+T	Through this quest, exchange Knight Badges for Hero Badges to save bag space. Hero Badges yield more Gold Leaf: 34 Knight Badges = 34 Gold Leaf or 1 Hero Badge. 10 Hero Badges = 500 Gold Leaf (+47% bonus).(Nhiệm vụ này mỗi ngày có thể làm 1 lần)	Through this quest, exchange Knight Badges for Hero Badges to save bag space. Hero Badges yield more Gold Leaf: 34 Knight Badges = 34 Gold Leaf or 1 Hero Badge. 10 Hero Badges = 500 Gold Leaf (+47% bonus). (Once daily)
+T	Demolish/cffff00Nghiệp Hỏa/p/cff00008/20/p\nDemolish/cffff00Nham Sư/p/cff000020/20/p	Defeat /cffff00Karma Fire/p /cff00008/20/p\nDefeat /cffff00Magma Lion/p /cff000020/20/p
+T	Số lượng	Quantity
+T	Số lượng Nghiệp	Quantity of Karma
+T	Số lượng Nghiệp Hỏa	Quantity of Karma Fire
+T	Số lượng Nghiệp Hỏa và	Quantity of Karma Fire and
+T	Số lượng Nghiệp Hỏa và Hủ	Quantity of Karma Fire and Rotting
+T	Số lượng Nghiệp Hỏa và Hủ Sư,	Quantity of Karma Fire and Rotting Lions,
+T	Số lượng Nghiệp Hỏa và Hủ Sư, ta	Quantity of Karma Fire and Rotting Lions, I
+T	Số lượng Nghiệp Hỏa và Hủ Sư, ta không	Quantity of Karma Fire and Rotting Lions, I don't
+T	Lôi Kỳ Lân	Thunder Kirin
+T	Thần Thú mạnh	Mighty Sacred Beast
+T	Javy(Female) Lv 38\nEastern Swordsman\nMap:  Bãi Dung Nham Tầng 3\n	Javy(Female) Lv 38\nEastern Swordsman\nMap:  Lava Grounds Floor 3\n
+T	Những trang bị này sau khi phân giải có thể nhận hạt ma lực.	Dismantling this equipment grants Magic Particles.
+T	Demolish/cffff00Nghiệp Hỏa/p/cff000016/20/p\nDemolish/cffff00Nham Sư/p/cff000020/20/p	Defeat /cffff00Karma Fire/p /cff000016/20/p\nDefeat /cffff00Magma Lion/p /cff000020/20/p
+T	Demolish/cffff00Âm Hủ Sư/p/cff00000/1/p\nDemolish/cffff00Mỹ Lạp/p/cff00001/1/p	Defeat /cffff00Dark Rotting Lion/p /cff00000/1/p\nDefeat /cffff00Mila/p /cff00001/1/p
+T	Vương, hãy	King, please
+T	Vương, hãy hạ	King, defeat
+T	Vương, hãy hạ chúng.	King, defeat them.
+T	Summary: Hạ Hắc Quỷ Vương	Summary: Defeat Black Demon King
+T	Demolish/cffff00Hắc Quỷ Vương/p/cff00000/1/p	Defeat /cffff00Black Demon King/p /cff00000/1/p
+T	Đây là Nhẫn Địa Ngục, tượng trưng sức mạnh đi ngục, đeo nó vào tay, lát giao cho Ngưu Quỷ, nó sẽ ghi nhớ sức mạnh của mi, sau này mi cần ta giúp, ta có thể cho mi mượn sức mạnh của địa ngục\n\n/cffff00Reward:/pExp 100  \n/i00321/ce5e5e5Nhẫn Địa Ngục/p	This is the Hell Ring, symbolizing underworld power. Wear it on your hand and later hand it to Ox Demon—it will remember your strength, and when you need my help later, I can lend you the power of hell.\n\n/cffff00Reward:/pExp 100  \n/i00321/ce5e5e5Hell Ring/p
+T	Đây là	This is
+T	Đây là Nhẫn	This is the Ring
+T	Đây là Nhẫn Địa	This is the Hell
+T	Đây là Nhẫn Địa Ngục,	This is the Hell Ring,
+T	Đây là Nhẫn Địa Ngục, tượng	This is the Hell Ring, symbolizing
+T	Đây là Nhẫn Địa Ngục, tượng trưng	This is the Hell Ring, symbolizing
+T	Đây là Nhẫn Địa Ngục, tượng trưng sức	This is the Hell Ring, symbolizing power
+T	Summary: Nói chuyện với Tiểu Diêm Vương	Summary: Talk to Little Yama
+T	Summary: Nói	Summary: Talk
+T	Summary: Nói chuyện	Summary: Talk
+T	Summary: Nói chuyện với Tiểu	Summary: Talk to Little
+T	Summary: Nói chuyện với Tiểu Diêm	Summary: Talk to Little Yama
+T	Nhẫn Địa Ngục, hãy giao cho Ngưu Quỷ	Hell Ring, deliver it to Ox Demon
+T	Summary: Giao Nhẫn Địa Ngục cho Ngưu Quỷ	Summary: Deliver Hell Ring to Ox Demon
+T	Summary: Giao Nhẫn	Summary: Deliver Ring
+T	Summary: Giao Nhẫn Địa	Summary: Deliver Hell
+T	Summary: Giao Nhẫn Địa Ngục	Summary: Deliver Hell Ring
+T	Summary: Giao Nhẫn Địa Ngục cho	Summary: Deliver Hell Ring to
+T	Summary: Giao Nhẫn Địa Ngục cho Ngưu	Summary: Deliver Hell Ring to Ox
+T	Đao Hộ Sơn	Mountain Guard Blade
+T	Hộp Vũ Khí Nhẹ Cấp 30	Lv.30 Light Weapon Box
+T	Có thể nhận được phòng cụ Chiến Sĩ, Hiệp Khách thích hợp cấp 35-45. Có cơ hội nhận được trang bị sử thi.	Contains Warrior and Swordsman armor suitable for Lv 35-45. Chance to obtain Epic gear.
+T	Hộp Phòng Cụ Cấp 40	Lv.40 Armor Box
+T	/i00072/c4bf842Hộp Vũ Khí Nhẹ Cấp 30/p x 1  /i02020100\nUnlocked    Normal Item\n/c00ff00Open directly/p           \nRange: Single Target\nCan obtain sword, blade, crossbow, staff, or bow suitable for Lv 25-35. Chance to obtain epic gear.\n	/i00072/c4bf842Lv.30 Light Weapon Box/p x 1  /i02020100\nUnlocked    Normal Item\n/c00ff00Open directly/p           \nRange: Single Target\nCan obtain sword, blade, crossbow, staff, or bow suitable for Lv 25-35. Chance to obtain epic gear.\n
+T	/i00283/c42adf8Lv 40 Armor Chest (Bound)/p x 1  /i02020100\nUnlocked    Normal Item\n/c00ff00Requires Skeleton Key\n/pRange: Single Target\nCó thể nhận được phòng cụ Chiến Sĩ, Hiệp Khách thích hợp cấp 35-45. Có cơ hội nhận được trang bị sử thi.\n	/i00283/c42adf8Lv 40 Armor Chest (Bound)/p x 1  /i02020100\nUnlocked    Normal Item\n/c00ff00Requires Skeleton Key\n/pRange: Single Target\nContains Warrior and Swordsman armor suitable for Lv 35-45. Chance to obtain Epic gear.\n
+T	Có thể	Can
+T	Có thể nhận	Can obtain
+T	Có thể nhận được	Can obtain
+T	Có thể nhận được phòng	Can obtain armor
+T	Có thể nhận được phòng cụ	Can obtain armor
+T	Có thể nhận được phòng cụ Chiến	Can obtain Warrior armor
+T	Có thể nhận được phòng cụ Chiến Sĩ,	Can obtain Warrior,
+T	Có thể nhận được phòng cụ Chiến Sĩ, Hiệp	Can obtain Warrior, Swordsman
+T	Hiệp Khách	Swordsman
+T	Hiệp Khách thích	Swordsman suitable
+T	Hiệp Khách thích hợp	Swordsman suitable
+T	Hiệp Khách thích hợp cấp	Swordsman suitable Lv
+T	Hiệp Khách thích hợp cấp 35-45.	Swordsman suitable for Lv 35-45.
+T	Hiệp Khách thích hợp cấp 35-45. Có	Swordsman suitable for Lv 35-45. Has
+T	Hiệp Khách thích hợp cấp 35-45. Có cơ	Swordsman suitable for Lv 35-45. Chance
+T	Hiệp Khách thích hợp cấp 35-45. Có cơ hội nhận được trang bị sử thi.	Swordsman suitable for Lv 35-45. Chance to obtain Epic gear.
+T	Cung Linh Huyền	Mystic Spirit Bow
+T	Mũ Thái Cực	Taiji Helm
+T	Mũ Thái Cực x 1	Taiji Helm x 1
+T	Sold successfully: \n/i00111/ce5e5e5Butterfly Blossom (2 Days)/pX1\n/i00032/c4bf842Đao Hộ Sơn/pX1\n/i00051/ce5e5e5Cung Linh Huyền/pX1\n/i00341/ce5e5e5Nghiệp Hỏa/pX5\nReceived: 8750 Copper	Sold successfully: \n/i00111/ce5e5e5Butterfly Blossom (2 Days)/pX1\n/i00032/c4bf842Mountain Guard Blade/pX1\n/i00051/ce5e5e5Mystic Spirit Bow/pX1\n/i00341/ce5e5e5Karma Fire/pX5\nReceived: 8750 Copper
+T	Thành của người khác	Other Player's City
+T	Raclette(Male) Lv 44\nEastern Swordsman\nMap:  Thành của người khác\n	Raclette(Male) Lv 44\nEastern Swordsman\nMap:  Other Player's City\n
+T	Map:  Thành của người khác	Map:  Other Player's City
+T	Cuộn Giám Định x 2	Appraisal Scroll x 2
+T	/i00073/c42adf8Thưởng Sa Mạc Thất Hồn II/p x 1  /i02020100\nAuto-lock    Normal Item\n/c00ff00Open directly/p           \nRange: Single Target\nReward for completing this quest stage\n	/i00073/c42adf8Soul-Lost Desert Reward II/p x 1  /i02020100\nAuto-lock    Normal Item\n/c00ff00Open directly/p           \nRange: Single Target\nReward for completing this quest stage\n
+T	Thưởng Sa Mạc Thất Hồn II x 1	Soul-Lost Desert Reward II x 1
+T	Javy(Female) Lv 38\nEastern Swordsman\nMap:  Thành của người khác\n	Javy(Female) Lv 38\nEastern Swordsman\nMap:  Other Player's City\n
+T	/i00283/c42adf8Rương Vũ Khí Nặng Cấp 40 (Khóa)/p x 1  /i02020100\nUnlocked    Normal Item\n/c00ff00Requires Skeleton Key\n/pRange: Single Target\nCan obtain sword, blade, polearm, heavy crossbow, heavy weapon suitable for Lv 35-45. Chance to obtain epic gear.\n	/i00283/c42adf8Lv.40 Heavy Weapon Chest (Bound)/p x 1  /i02020100\nUnlocked    Normal Item\n/c00ff00Requires Skeleton Key\n/pRange: Single Target\nCan obtain sword, blade, polearm, heavy crossbow, heavy weapon suitable for Lv 35-45. Chance to obtain epic gear.\n
+T	Rương Vũ	Weapon Chest
+T	Rương Vũ Khí	Weapon Chest
+T	Rương Vũ Khí Nặng	Heavy Weapon Chest
+T	Rương Vũ Khí Nặng Cấp	Heavy Weapon Chest Lv.
+T	Rương Vũ Khí Nặng Cấp 40	Lv.40 Heavy Weapon Chest
+T	Rương Vũ Khí Nặng Cấp 40 (Khóa) x 1	Lv.40 Heavy Weapon Chest (Bound) x 1
+T	Are you sure you want to sell /i00283/c42adf8Rương Vũ Khí Nặng Cấp 40 (Khóa)/p?	Are you sure you want to sell /i00283/c42adf8Lv.40 Heavy Weapon Chest (Bound)/p?
+T	Khóa)	(Bound)
+T	Sold successfully/i00283/c42adf8Rương Vũ Khí Nặng Cấp 40 (Khóa)/p x 1\nReceived 100 Copper	Sold successfully /i00283/c42adf8Lv.40 Heavy Weapon Chest (Bound)/p x 1\nReceived 100 Copper
+T	Khí Nặng	Heavy Weapon
+T	Khí Nặng Cấp	Heavy Weapon Lv.
+T	Cấp 40	Lv.40
+T	Cấp 40 (Khóa)	Lv.40 (Bound)
+T	Khí Nặng Cấp 40 (Khóa)	Lv.40 Heavy Weapon (Bound)
+T	Khí Nặng Cấp 40	Lv.40 Heavy Weapon
+T	Mũ Bích Ngọc	Jasper Helm
+T	Mũ Bạch Ngân	Silver Helm
+T	Cung Vũ Dực	Featherwing Bow
+T	Ngưng Sương	Frost
+T	Đai Ám Thủy	Dark Water Belt
+T	Hộ Vai Thổ Năng	Earth Power Spaulders
+T	Ủng Sát Thủ	Assassin Boots
+T	Giáp Mãng Xà	Python Armor
+T	Giáp Văn Chướng	Miasma Armor
+T	/i00282/c4bf842Rương Vũ Khí Nhẹ Cấp 30 (Khóa)/p x 1  /i02020100\nUnlocked    Normal Item\n/c00ff00Requires Skeleton Key\n/pRange: Single Target\nCan obtain sword, blade, crossbow, staff, or bow suitable for Lv 25-35. Chance to obtain epic gear.\n	/i00282/c4bf842Lv.30 Light Weapon Chest (Bound)/p x 1  /i02020100\nUnlocked    Normal Item\n/c00ff00Requires Skeleton Key\n/pRange: Single Target\nCan obtain sword, blade, crossbow, staff, or bow suitable for Lv 25-35. Chance to obtain epic gear.\n
+T	Rương Vũ Khí Nhẹ Cấp 30 (Khóa) x 1	Lv.30 Light Weapon Chest (Bound) x 1
+T	Hiện số lớn nhất là 996, phần thưởng có thể nhiều người nhận, không rút được số lớn nhất hoặc số may mắn có thể tiếp tục thử vận may!	Current highest number is 996. Rewards can be shared by multiple winners; if you don't draw the highest or lucky number, keep trying your luck!
+T	Hộ Vai Thổ Năng x 1	Earth Power Spaulders x 1
+T	Mũ Bạch Ngân x 1	Silver Helm x 1
+T	/i00263/c42adf8{}Sách Hiệp Khách-Thiên Tàm Công/p	/i00263/c42adf8{}Swordsman Book - Heavenly Silkworm Art/p
+T	Sách Hiệp Khách-Thiên Tàm Công	Swordsman Book - Heavenly Silkworm Art
+T	Sách	Book
+T	Sách Hiệp	Swordsman Book
+T	Sách Hiệp Khách-Thiên	Swordsman Book - Heavenly
+T	Khách-Thiên	Swordsman - Heavenly
+T	Khách-Thiên Tàm	Swordsman - Heavenly Silkworm
+T	Tàm Công	Silkworm Art
+T	Khách-Thiên Tàm Công	Swordsman - Heavenly Silkworm Art
+T	/i00205/cc63be9{}Dây Thiên Ma Kinh Thần/p/i00334/cffa500{}Bàn Cổ Ngọc Thạch/p	/i00205/cc63be9{}Sky Demon Soulshock Sash/p/i00334/cffa500{}Pangu Jade/p
+T	/c00ff00Nyamuk/p, chuẩn bị xong chưa? Các huynh đệ xung phong!	/c00ff00Nyamuk/p, are you ready? Brothers, charge!
+T	Trúng kế rồi, chúng đã chôn /cff0000thuốc nổ/p !/c00ff00Nyamuk/p, tránh ra!!	It's a trap—they planted /cff0000explosives/p! /c00ff00Nyamuk/p, get back!!
+T	/c00ff00Nyamuk/p, cuối cùng tìm được mọi người rồi!	/c00ff00Nyamuk/p, finally found everyone!
+T	LB Hùng Vương（Cao Cấp）	Hung King Pack (High)
+T	LB Hùng Vương	Hung King Pack
+T	Cao Cấp	High
+T	LB Hùng Vương（	Hung King Pack (
+T	LB Hùng Vương（Cao Cấp	Hung King Pack (High
+T	Ác Ma	Demon
+T	/cff0000Đao Lục Bì/p là ác ma biết thuật ẩn thân, hành tung của chúng ta đều bị chúng phát hiện. /c00ff00Nyamuk/p, cầm vũ khí tiêu diệt /cff0000Đao Lục Bì/p!	/cff0000Greenhide Blade/p are demons skilled in stealth; they've spotted all our movements. /c00ff00Nyamuk/p, grab your weapon and defeat /cff0000Greenhide Blade/p!
+T	Không ngờ hôm nay ta có thể đối thoại với mi. /c00ff00Nyamuk/p, ngăn cản  y, không để /cff0000Lợi Nhẫn/p phá hoại trung tâm rừng.	Who knew I could speak with you today. /c00ff00Nyamuk/p, stop him—don't let /cff0000Sharp Blade/p destroy the heart of the forest.
+T	Ngôn (Khóa)	Word (Bound)
+T	（Cao Cấp	(High
+T	（Cao Cấp）	(High)
+T	Giáp Ấu Lân	Qilin Scale Armor
+T	Đai Phụng Tiên	Fengxian Belt
+T	Đai Phụng Tiên x 1	Fengxian Belt x 1
+T	Tiệm không tồn tại	Shop does not exist
+T	Giáp Ấu Lân x 1	Qilin Scale Armor x 1
+T	Đai Phụng	Fengxian Belt
+T	Phụng	Feng
+T	Tiên	xian
+T	Phụng Tiên	Fengxian
+T	Ủng Hắc Thiết	Black Iron Boots
+T	Đã nhận đồ giám quái vật Lợi Nhẫn	Obtained Monster Codex: Sharp Blade
+T	Đá +2 Chuẩn Ma Pháp	+2 Magic Hit Stone
+T	Đá +2	+2 Stone
+T	Đá +2 Chuẩn	+2 Hit Stone
+T	Chuẩn	Hit
+T	Chuẩn Ma	Magic Hit
+T	Ta cảm thấy trong mộ huyệt có ma lực kì quái. /c00ff00Nyamuk/p, hãy vào trong xem sao.	I sense a strange demonic aura inside the tomb. /c00ff00Nyamuk/p, go inside and investigate.
+T	/c00E0FByjaey6u/p ấn tượng đầu về bạn không tồi, mau kết bạn với TA.	/c00E0FByjaey6u/p First impressions of you aren't bad, add ME as a friend quickly!
+T	Ủng Hắc	Black Boots
+T	Hắc Thiết	Black Iron
+T	+2 Chuẩn	+2 Hit
+T	Chuẩ	Hit
+T	Pháp	Magic
+T	+2 Chuẩn Ma Pháp	+2 Magic Hit
+T	+2 Chuẩn Ma	+2 Magic Hit
+T	Đã nhận đồ	Obtained
+T	Đã nhận đồ giám	Obtained Codex
+T	Đã nhận đồ giám quái	Obtained Monster Codex
+T	Đã nhận đồ giám quái vật	Obtained Monster Codex
+T	Đã nhận đồ giám quái vật Lợi	Obtained Monster Codex: Sharp
+T	Phụn	Feng
+T	Ta cảm thấy trong mộ huyệt có ma lực kì quái. /c00ff00Nyamuk/p, hãy vào trong xem sao.\n\n/cffff00Reward:/pExp 100  \n	I sense a strange demonic aura inside the tomb. /c00ff00Nyamuk/p, go inside and investigate.\n\n/cffff00Reward:/pExp 100  \n
+T	Ta cảm thấy trong mộ huyệt có ma lực kì quái.	I sense a strange demonic aura inside the tomb.
+T	, hãy vào trong xem sao.	, go inside and investigate.
+T	Ta cảm	I sense
+T	Ta cảm thấy	I sense
+T	Ta cảm thấy trong	I sense inside
+T	Ta cảm thấy trong mộ	I sense inside the tomb
+T	Ta cảm thấy trong mộ huyệt	I sense inside the tomb
+T	Ta cảm thấy trong mộ huyệt có	I sense inside the tomb
+T	Ta cảm thấy trong mộ huyệt có ma	I sense demonic inside the tomb
+T	Ta cảm thấy trong mộ huyệt có ma lực	I sense demonic aura inside the tomb
+T	, hãy	, please
+T	, hãy vào	, go
+T	, hãy vào trong	, go inside
+T	, hãy vào trong xem	, go inside and check
+T	Chỉ cần khống chế được /cff0000Mộng Yểm/p, cả thế giới này sẽ là của chúng ta. Chả bao lâu nữa /cff0000Mộng Yểm/p sẽ hồi sinh!! (/cFFFF00Kích phát chiến đấu với /cff0000Sứ Đồ/p, đối thoại xong lập tức vào chiến đấu./p)	Once we control /cff0000Nightmare/p, this entire world will be ours. Soon /cff0000Nightmare/p will revive!! (/cFFFF00Triggers battle with /cff0000Apostle/p right after dialogue./p)
+T	Quái vật tầng 2 không dễ đối phó như mi tưởng tượng, /c00ff00Nyamuk/p, hãy mạnh hơn lên đi.	Floor 2 monsters aren't as easy as you think, /c00ff00Nyamuk/p—get stronger.
+T	/c00ff00Nyamuk/p, tới rất đúgn lúc. Hiền Giả đã biết mọi chuyện xả ra trong mộ huyệt, y vừa phá phong ấn Đầu Lĩnh Sứ Đồ để lại, vào mộ huyệt tầng 2. Chúng ta cùng /cFFFFFFvào tầng 2/p giúp Hiền Giả ngăn cản Sứ Đồ	/c00ff00Nyamuk/p, you arrived right on time. The Sage already knows what happened in the tomb; he just broke the seal left by the Apostle Leader and entered F2. Let's /cFFFFFFenter F2/p to help the Sage stop the Apostles
+T	/c00ff00Nyamuk/p, tới rất đúgn lúc. Hiền Giả đã biết mọi chuyện xả ra trong mộ huyệt, y vừa phá phong ấn Đầu Lĩnh Sứ Đồ để lại, vào mộ huyệt tầng 2. Chúng ta cùng /cFFFFFFvào tầng 2/p giúp Hiền Giả ngăn cản Sứ Đồ\n\n/cffff00Reward:/pExp 200  \n	/c00ff00Nyamuk/p, you arrived right on time. The Sage already knows what happened in the tomb; he just broke the seal left by the Apostle Leader and entered F2. Let's /cFFFFFFenter F2/p to help the Sage stop the Apostles\n\n/cffff00Reward:/pExp 200  \n
+T	, tới rất đúgn lúc. Hiền Giả đã biết mọi chuyện xả ra trong mộ huyệt, y vừa phá phong ấn Đầu Lĩnh Sứ Đồ để lại, vào mộ huyệt tầng 2. Chúng ta cùng	, you arrived right on time. The Sage already knows what happened in the tomb; he just broke the seal left by the Apostle Leader and entered F2. Let's
+T	, tới	, arrived
+T	, tới rất	, arrived right
+T	, tới rất đúgn	, arrived right
+T	, tới rất đúgn lúc.	, arrived right on time.
+T	, tới rất đúgn lúc. Hiền	, arrived right on time. The Sage
+T	, tới rất đúgn lúc. Hiền Giả	, arrived right on time. The Sage
+T	, tới rất đúgn lúc. Hiền Giả đã	, arrived right on time. The Sage has
+T	2. Chúng	F2. Let's
+T	2. Chúng ta	F2. Let's
+T	2. Chúng ta cùng	F2. Let's
+T	Lĩnh	Leader
+T	Lĩnh Sứ	Apostle Leader
+T	Lĩnh Sứ Đồ	Apostle Leader
+T	Lĩnh Sứ Đồ để	Apostle Leader left
+T	Lĩnh Sứ Đồ để lại,	Apostle Leader left,
+T	Lĩnh Sứ Đồ để lại, vào	Apostle Leader left, entered
+T	Lĩnh Sứ Đồ để lại, vào mộ	Apostle Leader left, entered tomb
+T	Lĩnh Sứ Đồ để lại, vào mộ huyệt	Apostle Leader left, entered tomb
+T	Lĩnh Sứ Đồ để lại, vào mộ huyệt tầng	Apostle Leader left, entered tomb F
+T	Hiền	Sage
+T	Cao Cấp）	High)
+T	Loài người có thể dùng sức mạnh Ác Ma, chỉ cần đủ mạnh để ác ma khuất phục. Nếu Ác Ma rơi vào tay kẻ tà ác /cff0000Sứ Đồ/p, sẽ khiến chúng càng thêm ác độc.	Humans can wield Demon power if they are strong enough to subdue them. If Demons fall into the hands of the wicked /cff0000Apostles/p, they will grow even more evil.
+T	<yyyyfvf>Vừa khảm viên bảo thạch thứ 10!	<yyyyfvf> has just socketed the 10th gem!
+T	<yyyyfvf>Vừa khảm viên bảo thạch thứ 11!	<yyyyfvf> has just socketed the 11th gem!
+T	<yyyyfvf>Vừa	<yyyyfvf> just
+T	<yyyyfvf>Vừa khảm	<yyyyfvf> just socketed
+T	<yyyyfvf>Vừa khảm viên	<yyyyfvf> just socketed the
+T	Ánh Sáng Thế Giới Vĩnh Hằng	Eternal World Light
+T	Dây Thiên Ma Kinh Thần (Mạnh)	Sky Demon Soulshock Sash (Strong)
+T	Ánh Sáng	Light
+T	Sáng	Light
+T	Sáng Thế	World Light
+T	Vĩnh	Eternal
+T	Vĩnh Hằng	Eternal
+T	Hằng	Eternal
+T	Sáng Thế Giới Vĩnh Hằng	Eternal World Light
+T	Sáng Thế Giới	World Light
+T	Sáng Thế Giới Vĩnh	Eternal World Light
+T	Dây Thiên	Sky Sash
+T	Dây Thiên Ma	Sky Demon Sash
+T	Dây Thiên Ma Kinh	Sky Demon Soulshock
+T	Kinh Thần (Mạnh)	Soulshock (Strong)
+T	(Mạnh)	(Strong)
+T	/cffde00{}Nhận Ma Thạch cơ sở（Nhiệm vụ hằng ngày)/p	/cffde00{}Obtain Basic Magic Stone (Daily Quest)/p
+T	Nhận Ma Thạch cơ sở（Nhiệm vụ hằng ngày)	Obtain Basic Magic Stone (Daily Quest)
+T	Nhận Ma	Obtain Magic
+T	Nhận Ma Thạch	Obtain Magic Stone
+T	Thạch	Stone
+T	Thạch cơ	Basic Stone
+T	Thạch cơ sở	Basic Stone
+T	Thạch cơ sở（	Basic Stone (
+T	Thạch cơ sở（Nhiệm	Basic Stone (Quest
+T	Nhiệm	Quest
+T	Nhiệm vụ hằng	Daily Quest
+T	Nhiệm vụ hằng ngày)	Daily Quest)
+T	Thạch cơ sở（Nhiệm vụ hằng ngày)	Basic Stone (Daily Quest)
+T	Thạch cơ sở（Nhiệm vụ	Basic Stone (Quest
+T	Thạch cơ sở（Nhiệm vụ hằng	Basic Stone (Daily
+T	Hộ Vai Dực Vân	Cloudwing Spaulders
+T	Hộ Vai	Spaulders
+T	Vai Dực	Wing Spaulders
+T	Dực Vân	Cloudwing
+T	Vai Dực Vân	Cloudwing Spaulders
+T	Ánh Sáng Thế	World Light
+T	Ánh Sáng Thế Giới	World Light
+T	Ánh Sáng Thế Giới Vĩnh	Eternal World Light
+T	Hộ Vai Dực	Wing Spaulders
+T	Thuẫn U Hồn	Nether Soul Shield
+T	Thuẫn	Shield
+T	Thuẫn U	Nether Shield
+T	/c00E0FBl1qm3sq/p ấn tượng đầu về bạn không tồi, mau kết bạn với TA.	/c00E0FBl1qm3sq/p First impressions of you aren't bad, add ME as a friend quickly!
+T	Thăng lên thành cấp 6, điều kiện đầu tiên là  độ phồn vinh của thành đạt 4500 , các NPC trong thành đều có nhiệm vụ tăng độ phồn vinh. Lưu ý biểu tượng nhiệm vụ trên đầu họ	To upgrade to City Lv 6, first raise City Prosperity to 4500; city NPCs offer Prosperity quests—look for the quest icon above their heads
+T	, hãy đối thoại với họ. Điều kiện thứ 2 là hoàn thành nhiệm vụ  Đồng minh của Thành Thái Dương ! Cố lên!	, talk to them. Second, complete the 'Sun City Ally' quest! Good luck!
+T	Thăng lên	Upgrade to
+T	Thăng lên thành	Upgrade to City
+T	Thăng lên thành cấp	Upgrade to City Lv
+T	Thăng lên thành cấp 6,	Upgrade to City Lv 6,
+T	Thăng lên thành cấp 6, điều	Upgrade to City Lv 6,
+T	Thăng lên thành cấp 6, điều kiện	Upgrade to City Lv 6, condition
+T	Thăng lên thành cấp 6, điều kiện đầu	Upgrade to City Lv 6, first condition
+T	Lưu ý	Note
+T	Lưu ý biểu	Note the icon
+T	Lưu ý biểu tượng	Note the icon
+T	Lưu ý biểu tượng nhiệm	Note the quest icon
+T	Lưu ý biểu tượng nhiệm vụ	Note the quest icon
+T	Lưu ý biểu tượng nhiệm vụ trên	Note the quest icon on
+T	Lưu ý biểu tượng nhiệm vụ trên đầu	Note the quest icon above
+T	Lưu ý biểu tượng nhiệm vụ trên đầu họ	Note the quest icon above their heads
+T	, hãy đối	, talk
+T	, hãy đối thoại	, talk
+T	, hãy đối thoại với	, talk to
+T	, hãy đối thoại với họ.	, talk to them.
+T	, hãy đối thoại với họ. Điều	, talk to them. Condition
+T	, hãy đối thoại với họ. Điều kiện	, talk to them. Condition
+T	Thành Thái	Sun City
+T	Thành Thái Dương !	Sun City!
+T	Thành Thái Dương ! Cố	Sun City! Good
+T	Thành Thái Dương ! Cố lên!	Sun City! Good luck!
+T	Đồng minh của	Ally of
+T	Đồng minh của Thành	Ally of City
+T	Đồng minh của Thành Thái	Ally of Sun City
+T	Đồng minh của Thành Thái Dương	Sun City Ally
+T	Đồng minh của Thành Thái Dương !	Sun City Ally!
+T	! Cố	! Good
+T	! Cố lên!	! Good luck!
+T	Hoàn	Complete
+T	Hoàn thành	Complete
+T	Hoàn thành các	Complete the
+T	Hoàn thành các nhiệm	Complete the quests
+T	Hoàn thành các nhiệm vụ	Complete the quests
+T	Hoàn thành các nhiệm vụ trong	Complete the quests in
+T	Hoàn thành các nhiệm vụ trong thành,	Complete city quests,
+T	Thành sẽ	City will
+T	Thành sẽ có	City will be
+T	Thành sẽ có thể	City will be able to
+T	Thành sẽ có thể thăng	City will be able to upgrade
+T	Thành sẽ có thể thăng cấp.	City can be upgraded.
+T	Thái	Sun
+T	Thái Dương	Sun
+T	Dương	Sun
+T	Dương !	Sun!
+T	Dương ! Cố	Sun! Good
+T	Cố lên!	Good luck!
+T	4500. Thành	4500. City
+T	4500. Thành sẽ	4500. City will
+T	4500. Thành sẽ có	4500. City will be
+T	4500. Thành sẽ có thể	4500. City can
+T	4500. Thành sẽ có thể thăng	4500. City can upgrade
+T	4500. Thành sẽ có thể thăng cấp.	4500. City can be upgraded.
+T	Abandon quest </cff0000Thăng lên thành cấp 6/p>?	Abandon quest </cff0000Upgrade to City Lv 6/p>?
+T	Mũ Bạch	Silver Helm
+T	Ngân	Silver
+T	Ngưng	Frost
+T	Sương	Frost
+T	Ủng Sát	Assassin Boots
+T	Đai Ám	Dark Belt
+T	Ám Thủy	Dark Water
+T	Thủy	Water
+T	Vai Thổ	Earth Spaulders
+T	Thổ Năng	Earth Power
+T	Năng	Power
+T	Vai Thổ Năng	Earth Power Spaulders
+T	Giáp	Armor
+T	Giáp Văn	Miasma Armor
+T	Văn Chướng	Miasma
+T	Chướng	Miasma
+T	Chướn	Miasma
+T	Chướ	Miasm
+T	Giáp Mãng	Python Armor
+T	Mãng	Python
+T	Mãng Xà	Python
+T	Mũ Bích	Jasper Helm
+T	Bích	Jasper
+T	Bích Ngọc	Jasper
+T	Ngọc	Jade
+T	Bạch	Silver
+T	Bạch Ngân	Silver
+T	Cấp 30	Lv.30
+T	30 (Khóa)	30 (Bound)
+T	Khí Nhẹ	Light Weapon
+T	Nhẹ Cấp	Light Lv.
+T	Khí Nhẹ Cấp	Light Weapon Lv.
+T	Cấp 30 (Khóa)	Lv.30 (Bound)
+T	Khí Nhẹ Cấp 30 (Khóa)	Lv.30 Light Weapon (Bound)
+T	Khí Nhẹ Cấp 30	Lv.30 Light Weapon
+T	Khí Nặng Cấp 30 (Khóa)	Lv.30 Heavy Weapon (Bound)
+T	Khí Nặng Cấp 30	Lv.30 Heavy Weapon
+T	/i00302/c4bf842Gỗ Vụn Cấp 4/p x 4  /i0202050\nUnlocked    Building Material\nRare building material crafted at the National Lumber Mill\n	/i00302/c4bf842Lv 4 Scrap Wood/p x 4  /i0202050\nUnlocked    Building Material\nRare building material crafted at the National Lumber Mill\n
+T	Gỗ Vụn Cấp 4 x 4	Lv 4 Scrap Wood x 4
+T	Chỉ có	Only
+T	Chỉ có thể	Can only
+T	Chỉ có thể mở	Can only open
+T	Chỉ có thể mở kho	Can only open storage
+T	Chỉ có thể mở kho cá	Can only open personal storage
+T	Chỉ có thể mở kho cá nhân	Can only open personal storage
+T	Chỉ có thể mở kho cá nhân ở	Can only open personal storage in
+T	Chỉ có thể mở kho cá nhân ở thành	Can only open personal storage in city
+T	Chỉ có thể mở kho VIP cá nhân ở thành cá nhân	Can only open Personal VIP Storage in your personal city
+T	Chỉ có thể mở kho VIP	Can only open VIP Storage
+T	Chỉ có thể mở kho VIP cá	Can only open Personal VIP
+T	Chỉ có thể mở kho VIP cá nhân	VIP Personal Storage can only be opened
+T	5CấpThành	Lv 5 City
+T	/i00274/cffa500{}Nhẫn Tà Pháp/p	/i00274/cffa500{}Dark Magic Ring/p
+T	Mũ Thái	Tai Chi Helm
+T	Thái Cực	Tai Chi
+T	Khoáng Vụn Cấp 5 x 2	Lv 5 Scrap Ore x 2
+T	/c42adf8Khoáng Vụn Cấp 5/p\nUnlocked    Building Material\nRare building material crafted at the National Ironworks\n	/c42adf8Lv 5 Scrap Ore/p\nUnlocked    Building Material\nRare building material crafted at the National Ironworks\n
+T	Attachment:  /i02332/c4bf842Lv 4 Scrap Ore/p\nAttachment:  /i10331/ce5e5e5Lv 1 Scrap Ore/p\nAttachment:  /i02333/c42adf8Khoáng Vụn Cấp 5/p\n/cFF0000No claim fee specified/p. Send anyway?	Attachment:  /i02332/c4bf842Lv 4 Scrap Ore/p\nAttachment:  /i10331/ce5e5e5Lv 1 Scrap Ore/p\nAttachment:  /i02333/c42adf8Lv 5 Scrap Ore/p\n/cFF0000No claim fee specified/p. Send anyway?
+T	Khoáng	Ore
+T	/c00E0FBnn04w3df/p ấn tượng đầu về bạn không tồi, mau kết bạn với TA.	/c00E0FBnn04w3df/p has a good first impression of you. Add them as a friend now.
+T	/i00333/c42adf8Khoáng Vụn Cấp 5/p x 2  /i0202050\nUnlocked    Building Material\nRare building material crafted at the National Ironworks\n	/i00333/c42adf8Lv 5 Scrap Ore/p x 2  /i0202050\nUnlocked    Building Material\nRare building material crafted at the National Ironworks\n
+T	/i00303/c42adf8Gỗ Vụn Cấp 5/p x 2  /i0202050\nUnlocked    Building Material\nRare building material crafted at the National Lumber Mill\n	/i00303/c42adf8Lv 5 Scrap Wood/p x 2  /i0202050\nUnlocked    Building Material\nRare building material crafted at the National Lumber Mill\n
+T	Dã Ngoại	Field
+T	Ngoại	Wilds
+T	Đối phương không online không thể dịch chuyển	Target is offline; cannot teleport
+T	<Nyamuk>thêm mi thành bạn	<Nyamuk> added you as a friend
+T	Nhận Ma Thạch cơ sở	Obtain Basic Magic Stone
+T	Đến Thành Máy Móc	Go to Clockwork City
+T	Máy Móc	Clockwork
+T	Nyamuk(Male) Lv 26\nWestern Warrior\nMap:  Thành của người khác\n	Nyamuk(Male) Lv 26\nWestern Warrior\nMap:  Other Player's City\n
+T	/cFFFF00[Đây là thư người chơi:]/pmaterials	/cFFFF00[This is player mail:]/pmaterials
+T	[Đây là thư người chơi:]	[This is player mail:]
+T	Phần thưởng nhiệm vụ (Tiểu Quỷ đố kị)	Quest Reward (Envious Imp)
+T	Phần thưởng nhiệm vụ (Hắc Quỷ Vương)	Quest Reward (Black Demon King)
+T	Phần thưởng nhiệm vụ (Quỷ Tướng)	Quest Reward (Demon General)
+T	Phần thưởng nhiệm vụ (Kỵ Binh Âm Ty)	Quest Reward (Underworld Cavalry)
+T	Phần thưởng nhiệm vụ (Thăm dò địa ngục)	Quest Reward (Hell Scouting)
+T	Phần thưởng nhiệm vụ (Quân đoàn Hắc Quỷ)	Quest Reward (Black Demon Legion)
+T	Phần thưởng nhiệm vụ (Hắc Quỷ)	Quest Reward (Black Demon)
+T	Chúng chết cả rồi! Cái gì? Ta không có đồ gì đáng giá! (/c00ff00Đám tiểu quỷ đáng ghét thật khiến người ta muốn đá cho một cái/p)\n/cffff00Reward:/pSilver1400  \n	They're all dead! What? I don't have anything valuable! (/c00ff00Those detestable little imps really make me want to kick them/p)\n/cffff00Reward:/pSilver1400  \n
+T	Đám tiểu quỷ đáng ghét thật khiến người ta muốn đá cho một cái	Those detestable little imps really make me want to kick them
+T	Bản đồ của đổi phương không cho phép dịch chuyển	Target's map does not allow teleportation
+T	Bản đồ	Map
+T	Tổ đội thất bại: Khác bản đồ không thể tổ đội.	Party failed: Cannot party across different maps.
+T	L*na(Female) Lv 38\nWestern Mage\nMap:  Bãi Dung Nham Tầng 3\n	L*na(Female) Lv 38\nWestern Mage\nMap:  Lava Grounds Floor 3\n
+T	Pháp Bào Anh Linh	Heroic Spirit Robe
+T	Thao tác thất bại	Operation failed
+T	Găng Phong	Wind Gloves
+T	Kiếm Tinh	Star Sword
+T	Ủng Toái	Shattered Boots
+T	Toái	Shattered
+T	Toái Địa	Shattered Earth
+T	Đai Phong	Wind Belt
+T	Tinh Hồn	Star Soul
+T	Đai Toái	Shattered Belt
+T	Quần Tễ	Clear Moon Pants
+T	Tễ Nguyệt	Clear Moon
+T	Nguyệt	Moon
+T	Găng Tinh	Star Gloves
+T	/i00351/ce5e5e5Lông Ưng Nhân/p x 19  /i02020100\nUnlocked    Quest Item\nLông Ưng Nhân\n	/i00351/ce5e5e5Hawkman Feather/p x 19  /i02020100\nUnlocked    Quest Item\nHawkman Feather\n
+T	Lông Ưng Nhân x 19	Hawkman Feather x 19
+T	Ca*rn(Female) Lv 39\nEastern Taoist\nMap:  Bãi Dung Nham Tầng 3\n	Ca*rn(Female) Lv 39\nEastern Taoist\nMap:  Lava Grounds Floor 3\n
+T	Quần Ám Mộ	Dark Tomb Pants
+T	Long Quyển Phong	Dragon Whirlwind
+T	Hộ Vai Luyện Uyên	Refined Abyss Spaulders
+T	Hộ Vai Sương Linh	Frost Spirit Spaulders
+T	Đao Chấp Chính	Archon Blade
+T	Mũ Chân Linh	True Spirit Helm
+T	Đai Dật	Fleet Belt
+T	Mũ Sương	Frost Helm
+T	Sương Linh	Frost Spirit
+T	VIP đăng nhập có quà	VIP Login Gift
+T	Alyxrad(Male) Lv 38\nWestern Warrior\nMap:  Thành của người khác\n	Alyxrad(Male) Lv 38\nWestern Warrior\nMap:  Other Player's City\n
+T	Hộ Vai Sương	Frost Spaulders
+T	Mũ Võ	Martial Helm
+T	Thánh	Saint
+T	Đao Chấp	Archon Blade
+T	Chính	Justice
+T	Mũ Chân	True Helm
+T	Gỗ Vụn	Scrap Wood
+T	Cấp 4	Lv 4
+T	Vụn Cấp 4	Lv 4 Scrap
+T	Tìm đường đúng	Find the Right Path
+T	Bá chủ ngông cuồng	Arrogant Overlord
+T	Thí luyện cuối cùng	Final Trial
+T	Bá chủ	Overlord
+T	Vật phẩm không tồn tại	Item does not exist
+T	Tìm đường	Auto-route
+T	Thí luyện	Trial
+T	Pháp Bào Bác Học	Scholar Robe
+T	/c00ff00Javy/p, chuẩn bị xong chưa? Các huynh đệ xung phong!	/c00ff00Javy/p, are you ready? Brothers, charge!
+T	/c00ff00Alyxrad/p, chuẩn bị xong chưa? Các huynh đệ xung phong!	/c00ff00Alyxrad/p, are you ready? Brothers, charge!
+T	Đây là bản đồ thành trung lập NPC cấp 15 (Máy tính điều khiển). Dân Tân Nguyệt Trấn thờ thần phật và cũng rất sợ quỷ ma	This is a Lv 15 Neutral NPC City map (AI-controlled). The people of Crescent Town worship deities and deeply fear ghosts and demons.
+T	Thành trung lập	Neutral City
+T	Tân Nguyệt Cổ Trấn-Phồn Hoa Đô (Thành trung lập)	Ancient Crescent Town - Prosperous Capital (Neutral City)
+T	Thành phố phồn hoa sánh ngang Tử Cấm Thành	A prosperous city rivaling the Forbidden City.
+T	Cổ Mộ Tầng 1 (Cấp 18)	Ancient Tomb F1 (Lv 18)
+T	/c00FF00Cấp quái của bản đồ này là LV18/p. Tộc Đào Mộ mở Mộ Hán Vương, Cổ Thi trùng sinh…	/c00FF00Monster level of this map is Lv 18/p. Tomb Robbers opened Han King's Tomb, and Ancient Corpses have revived...
+T	Cổ Mộ Tầng 2 (Cấp 22)	Ancient Tomb F2 (Lv 22)
+T	/c00FF00Cấp quái của bản đồ này là LV22/p. Trong cổ mộ có các loại bẫy, Độc Thi trùng sinh, nhiều Đào Mộ mất mạng ở đây	/c00FF00Monster level of this map is Lv 22/p. Traps fill the ancient tomb and Poison Corpses have revived; many Tomb Robbers lost their lives here.
+T	Cổ Mộ Tầng 3 (Cấp 22)	Ancient Tomb F3 (Lv 22)
+T	/c00FF00Cấp quái của bản đồ này là LV22/p. Trong mộ có huyết chú và các loại phong ấn tiên ma.	/c00FF00Monster level of this map is Lv 22/p. The tomb holds blood curses and various immortal and demon seals.
+T	Chủ Mộ Thất (Cấp 28)	Main Burial Chamber (Lv 28)
+T	/c00FF00Cấp quái của bản đồ này là LV28/p. Hán Vương Cổ Thi trùng sinh, nhân gian gặp nguy!	/c00FF00Monster level of this map is Lv 28/p. The Han King Ancient Corpse has revived—the mortal world is in peril!
+T	/c00E0FBRaclette/p ấn tượng đầu về bạn không tồi, mau kết bạn với TA.	/c00E0FBRaclette/p has a good first impression of you. Add them as a friend now.
+T	Giáp Hắc Thiết	Black Iron Armor
+T	/c00ff00Ca*rn/p, cuối cùng tìm được mọi người rồi!	/c00ff00Ca*rn/p, I finally found everyone!
+T	/c00ff00Alyxrad/p, cuối cùng tìm được mọi người rồi!	/c00ff00Alyxrad/p, I finally found everyone!
+T	/c00ff00Javy/p, cuối cùng tìm được mọi người rồi!	/c00ff00Javy/p, I finally found everyone!
+T	Hộ Vai Hắc Thiết	Black Iron Spaulders
+T	/cff0000Đao Lục Bì/p là ác ma biết thuật ẩn thân, hành tung của chúng ta đều bị chúng phát hiện. /c00ff00Alyxrad/p, cầm vũ khí tiêu diệt /cff0000Đao Lục Bì/p!	/cff0000Greenhide Blade/p are demons skilled in stealth; they've spotted all our movements. /c00ff00Alyxrad/p, grab your weapon and defeat /cff0000Greenhide Blade/p!
+T	/cff0000Đao Lục Bì/p là ác ma biết thuật ẩn thân, hành tung của chúng ta đều bị chúng phát hiện. /c00ff00Javy/p, cầm vũ khí tiêu diệt /cff0000Đao Lục Bì/p!	/cff0000Greenhide Blade/p are demons skilled in stealth; they've spotted all our movements. /c00ff00Javy/p, grab your weapon and defeat /cff0000Greenhide Blade/p!
+T	Không ngờ hôm nay ta có thể đối thoại với mi. /c00ff00Alyxrad/p, ngăn cản  y, không để /cff0000Lợi Nhẫn/p phá hoại trung tâm rừng.	I never expected to speak with you today. /c00ff00Alyxrad/p, stop him—don't let /cff0000Sharp Blade/p destroy the heart of the forest.
+T	Không ngờ hôm nay ta có thể đối thoại với mi. /c00ff00Javy/p, ngăn cản  y, không để /cff0000Lợi Nhẫn/p phá hoại trung tâm rừng.	I never expected to speak with you today. /c00ff00Javy/p, stop him—don't let /cff0000Sharp Blade/p destroy the heart of the forest.
+T	Lad, không lâu nữa trung tâm sẽ thuộc về ta.	Lad, soon the heart will belong to me.
+T	/i00254/cffa500{}Ma Pháp Linh/p	/i00254/cffa500{}Magic Spirit/p
+T	Triệu lôi	Thunder Summon
+T	/i00134/cffa500{}Đai Tùy Táng Thuật Sĩ/p/i00244/cffa500{}Ma Kiếm Ác Mộng/p/i00274/cffa500{}Ma Hoàn Tùy Táng/p/i00224/cffa500{}Kiếm Griffin/p/i00225/cc63be9{}Thanh Loan/p	/i00134/cffa500{}Funerary Warlock Belt/p/i00244/cffa500{}Nightmare Demon Sword/p/i00274/cffa500{}Funerary Demon Ring/p/i00224/cffa500{}Griffin Sword/p/i00225/cc63be9{}Azure Phoenix/p
+T	/i00291/ce5e5e5{}Máy võ trang/p/i00225/cc63be9{}Thú Tân Xuân/p	/i00291/ce5e5e5{}Armed Mech/p/i00225/cc63be9{}Spring Beast/p
+T	Máy võ trang	Armed Mech
+T	Thú Tân Xuân	Spring Beast
+T	Xuân	Spring
+T	Pháp Bào	Robe
+T	Bác Học	Scholar
+T	/cFE5F5Fbaybybubu1/p ấn tượng đầu về bạn không tồi, mau kết bạn với TA.	/cFE5F5Fbaybybubu1/p has a good first impression of you. Add them as a friend now.
+T	Bào Bác Học	Scholar Robe
+T	Gần đây xuất hiện /cFFDE00quái vật giống Mỹ Lạp/p. Nghe nói /cFFDE00Mỹ Lạp/p thích thịt người và thịt chim. Có lẽ thịt chim thu hút /cFFDE00Mỹ Lạp/p hơn. Khi nó ăn no sẽ giảm năng lực. Lúc này có cơ hội đánh bại nó!	Recently a /cFFDE00monster resembling Myra/p appeared. Rumor has it /cFFDE00Myra/p craves human and bird meat. Perhaps bird meat attracts /cFFDE00Myra/p more. When full, its power weakens. That is your chance to defeat it!
+T	Kền Kền	Vulture
+T	Kền Kền sống ở sa mạc, ăn xác chết.	Vultures live in the desert and feed on carrion.
+T	Mị Lam Đao (Nhọn)	Azure Charm Blade (Sharp)
+T	Mị Lam	Azure Charm
+T	Mị Lam Đao	Azure Charm Blade
+T	Đao (Nhọn)	Blade (Sharp)
+T	(Nhọn)	(Sharp)
+T	Đá +3 Sức Mạnh	+3 STR Gem
+T	Đá +3	+3 Gem
+T	Mạnh	Strength
+T	Đai Hắc Thiết	Black Iron Belt
+T	Găng Hắc Hôi	Dark Gray Gloves
+T	Phập, phập	Swoosh, swoosh
+T	Rất nhiều Kền Kền lao xuống chỗ mi. Mi đã hiểu tại sao có nhiều xác xung quanh mi	Flocks of Vultures swoop down toward you. Now you understand why so many corpses litter the ground around you.
+T	/i00295/cc63be9{}Tuyết Huyển/p/i00291/ce5e5e5{}Thú vương xé/p	/i00295/cc63be9{}Snow Mirage/p/i00291/ce5e5e5{}Beast King Rend/p
+T	Thú vương xé	Beast King Rend
+T	Tân Nguyệt	Crescent
+T	Thương Hắc Hổ	Black Tiger Spear
+T	Cung Quế Nhĩ	Guier Bow
+T	/c00FF00Ca*rn/p, tầng trong trong mộ địa có nhiều bẫy chí mạng và nhiều kẻ địch ta chưa biết. Chúng ta không thể lỗ mãng xông vào	/c00FF00Ca*rn/p, the inner tomb holds deadly traps and unknown enemies. We cannot charge in recklessly.
+T	/c00FF00L*na/p, tầng trong trong mộ địa có nhiều bẫy chí mạng và nhiều kẻ địch ta chưa biết. Chúng ta không thể lỗ mãng xông vào	/c00FF00L*na/p, the inner tomb holds deadly traps and unknown enemies. We cannot charge in recklessly.
+T	/c00FF00Javy/p, tầng trong trong mộ địa có nhiều bẫy chí mạng và nhiều kẻ địch ta chưa biết. Chúng ta không thể lỗ mãng xông vào	/c00FF00Javy/p, the inner tomb holds deadly traps and unknown enemies. We cannot charge in recklessly.
+T	/c00FF00Javy/p, ta đã tìm được đường tới /cFFFFFFCổ Mộ Tầng 2/p, đi theo ta.	/c00FF00Javy/p, I found the path to /cFFFFFFAncient Tomb F2/p, follow me.
+T	/c00FF00Ca*rn/p, ta đã tìm được đường tới /cFFFFFFCổ Mộ Tầng 2/p, đi theo ta.	/c00FF00Ca*rn/p, I found the path to /cFFFFFFAncient Tomb F2/p, follow me.
+T	/c00FF00Raclette/p, đừng nói ta không nhắc mi, nơi này có dấu hiệu Cổ Thi hung biến, cẩn thận	/c00FF00Raclette/p, don't say I didn't warn you—there are signs of Ancient Corpses turning ferocious here, be careful.
+T	/c00FF00Alyxrad/p, ta đã tìm được đường tới /cFFFFFFCổ Mộ Tầng 2/p, đi theo ta.	/c00FF00Alyxrad/p, I found the path to /cFFFFFFAncient Tomb F2/p, follow me.
+T	/c00FF00L*na/p, ta đã tìm được đường tới /cFFFFFFCổ Mộ Tầng 2/p, đi theo ta.	/c00FF00L*na/p, I found the path to /cFFFFFFAncient Tomb F2/p, follow me.
+T	Mi không có vật phẩm này	You do not have this item
+T	Dữ liệu túi không đúng, hãy làm mới dữ liệu	Bag data mismatch, please refresh data
+T	/c00FF00Javy/p, chúng ta mau chạy thôi...	/c00FF00Javy/p, let's run quickly...
+T	/c00FF00Alyxrad/p, chúng ta mau chạy thôi...	/c00FF00Alyxrad/p, let's run quickly...
+T	/c00FF00Alyxrad/p, nếu trúng thi độc, hãy giúp ta kết liễu.	/c00FF00Alyxrad/p, if I'm struck by corpse poison, please end me.
+T	/c00FF00Raclette/p, mi có thấy cảnh này rất quen không...	/c00FF00Raclette/p, doesn't this scene look very familiar to you...
+T	/c00FF00Javy/p, nếu trúng thi độc, hãy giúp ta kết liễu.	/c00FF00Javy/p, if I'm struck by corpse poison, please end me.
+T	Tới Cổ Mộ Tầng 3	Go to Ancient Tomb F3
+T	Hoàn thành nhiệm vụ Mộ Hán Vương trung cấp	Complete Intermediate Han King's Tomb Quest
+T	Trước mặt chúng ta xuất hiện /cFF0000Lính Hộ Lăng/p, nghênh chiến thôi, /c00FF00Javy/p!	/cFF0000Tomb Guards/p have appeared ahead of us—prepare for battle, /c00FF00Javy/p!
+T	Tộc đào mộ	Tomb Raider Clan
+T	Trước mặt chúng ta xuất hiện /cFF0000Lính Hộ Lăng/p, nghênh chiến thôi, /c00FF00Alyxrad/p!	/cFF0000Tomb Guards/p have appeared ahead of us—prepare for battle, /c00FF00Alyxrad/p!
+T	/cffde00{}Huyết Ma Vực Sâu Biến Dị Biến Dị/p	/cffde00{}Mutant Mutant Abyssal Blood Demon/p
+T	Huyết Ma Vực Sâu Biến Dị Biến Dị	Mutant Mutant Abyssal Blood Demon
+T	Biến Dị	Mutant
+T	Số lượng dị thường	Abnormal quantity
+T	Hài Long Thánh	Dragon Saint Boots
+T	Hài Long	Dragon Boots
+T	(Tiến cấp)	(Advanced)
+T	Mảnh Cân Đẩu Vân ①	Somersault Cloud Shard ①
+T	Mảnh	Shard
+T	Đẩu Vân	Somersault Cloud
+T	Đẩu Vân ①	Somersault Cloud ①
+T	/c00FF00Alyxrad/p yên tâm, cái gì đáng giá sẽ thuộc về mi. Ta chỉ lấy bí tịch	/c00FF00Alyxrad/p, rest assured—anything valuable is yours. I only want the secret manual.
+T	/c00FF00Javy/p yên tâm, cái gì đáng giá sẽ thuộc về mi. Ta chỉ lấy bí tịch	/c00FF00Javy/p, rest assured—anything valuable is yours. I only want the secret manual.
+T	/c00FF00Raclette/p, mặc dù ta không được bí tịch trường thọ, nhưng bảo vật trong mộ thuộc về mi.	/c00FF00Raclette/p, although I didn't get the longevity manual, the treasures in the tomb are yours.
+T	Cung Linh (Tiến hóa)	Spirit Bow (Evolved)
+T	/c00FF00Cấp quái của bản đồ này là LV28/p. Hán Vương Cổ Thi trùng sinh, nhân gian gặp nguy!\n/cFFFF00(Teleport Stone required)/p	/c00FF00Monster level of this map is Lv 28/p. The Han King Ancient Corpse has revived—the mortal world is in peril!\n/cFFFF00(Teleport Stone required)/p
+T	Cấp quái của bản đồ này là LV28	Monster level of this map is Lv 28
+T	Hán Vương Cổ Thi trùng sinh, nhân gian gặp nguy!	The Han King Ancient Corpse has revived—the mortal world is in peril!
+T	Demolish/cffff00Lính Ưng Nhân/p/cff00004/16/p	Defeat /cffff00Hawkman Soldier/p /cff00004/16/p
+T	Phước lành kỳ diệu(Lv 2)	Miraculous Blessing (Lv 2)
+T	Ma Năng Trảm	Mana Slash
+T	Remaining Pet Potential Stones: 1 \n/cffff00Ma Năng Trảm/p (Lv 5)\n/cffff00Comprehend: Evasion/p (Lv 3)\n\n(Continue using Pet Potential Stone to change old skills.)	Remaining Pet Potential Stones: 1 \n/cffff00Mana Slash/p (Lv 5)\n/cffff00Comprehend: Evasion/p (Lv 3)\n\n(Continue using Pet Potential Stone to change old skills.)
+T	Huyền	Mystery
+T	Ma Năng Trảm(Lv 5)	Mana Slash (Lv 5)
+T	/cffff00Kiếm Xuyên Tâm/p (Lv 6)    Auto\n2 Enemies (Front-Back)    Ranged Pierce\n/c00ff00Target DMG Immunity-180\n/p/c00ff00Block-180,Weaken\n/p/c00ff00Magic Hit-35/p    Lasts 2 rounds\nAttacks: +1       \nSkill consumed:  400 MP\n　\n	/cffff00Heart-Piercing Sword/p (Lv 6)    Auto\n2 Enemies (Front-Back)    Ranged Pierce\n/c00ff00Target DMG Immunity-180\n/p/c00ff00Block-180,Weaken\n/p/c00ff00Magic Hit-35/p    Lasts 2 rounds\nAttacks: +1       \nSkill consumed:  400 MP\n　\n
+T	/cffff00Ma Năng Trảm/p (Lv 5)    Auto\n2 Enemies (Front-Back)    Melee Slash\n/c00ff00Target Counter-160\n/p/c00ff00DMG Reduction-70,Bleed\n/p/c00ff00Magic Hit-70/p    Lasts 2 rounds\nAttacks: +2       \nSkill consumed:  240 MP\n　\n	/cffff00Mana Slash/p (Lv 5)    Auto\n2 Enemies (Front-Back)    Melee Slash\n/c00ff00Target Counter-160\n/p/c00ff00DMG Reduction-70,Bleed\n/p/c00ff00Magic Hit-70/p    Lasts 2 rounds\nAttacks: +2       \nSkill consumed:  240 MP\n　\n
+T	Thập Tự Trảm	Cross Slash
+T	Lĩnh Hội-Cách Đỡ Đòn	Comprehend: Block
+T	Remaining Pet Potential Stones: 0 \n\nMa Năng Trảm(Lv 5) --> /cffff00Thập Tự Trảm(Lv 1)/p\nComprehend: Evasion(Lv 3) --> /cffff00Lĩnh Hội-Cách Đỡ Đòn(Lv 3)/p\n\n/cff0000Agree to change skill?/p\n(Continue using Pet Potential Stone to replace old skill.)	Remaining Pet Potential Stones: 0 \n\nMana Slash (Lv 5) --> /cffff00Cross Slash (Lv 1)/p\nComprehend: Evasion (Lv 3) --> /cffff00Comprehend: Block (Lv 3)/p\n\n/cff0000Agree to change skill?/p\n(Continue using Pet Potential Stone to replace old skill.)
+T	Ma Năng Trảm(Lv 5) -->	Mana Slash (Lv 5) -->
+T	Lĩnh Hội-Cách Đỡ Đòn(Lv 3)	Comprehend: Block (Lv 3)
+T	Remaining Pet Potential Stones: 0 \n/cffff00Thập Tự Trảm/p (Lv 1)\n/cffff00Lĩnh Hội-Cách Đỡ Đòn/p (Lv 3)\n\n(Continue using Pet Potential Stone to change old skills.)	Remaining Pet Potential Stones: 0 \n/cffff00Cross Slash/p (Lv 1)\n/cffff00Comprehend: Block/p (Lv 3)\n\n(Continue using Pet Potential Stone to change old skills.)
+T	Set /cffff00Thập Tự Trảm/p as auto-combat skill. It will be used automatically during auto-combat.	Set /cffff00Cross Slash/p as auto-combat skill. It will be used automatically during auto-combat.
+T	/cffff00Thập Tự Trảm/p (Lv 1)    Active\nEnemy Cross    Melee Pierce\n/c00ff00Ignore 550target Physical Def\n/p/c00ff00Skill BonusPhysicalHit+20\n/p/c00ff00Target DMG Immunity-55\n/pAttacks: +1       \nSkill consumed:  250 MP\nChance to learn new skill and upgrade old skill upon leveling up.\n	/cffff00Cross Slash/p (Lv 1)    Active\nEnemy Cross    Melee Pierce\n/c00ff00Ignore 550target Physical Def\n/p/c00ff00Skill BonusPhysicalHit+20\n/p/c00ff00Target DMG Immunity-55\n/pAttacks: +1       \nSkill consumed:  250 MP\nChance to learn new skill and upgrade old skill upon leveling up.\n
+T	Người	Human
+T	Đao Quỷ Nha	Demon Fang Blade
+T	Kiếm Xuyên	Piercing Sword
+T	Giáp Dật Ảnh	Fleet Shadow Armor
+T	Kiếm Huyết Huyền	Blood Mystery Sword
+T	Demolish/cffff00Lính Du Kỵ/p/cff00005/10/p\nDemolish/cffff00Nữ Du Kỵ/p/cff00005/10/p	Defeat /cffff00Desert Ranger/p /cff00005/10/p\nDefeat /cffff00Female Ranger/p /cff00005/10/p
+T	Lính Du Kỵ chĩa vũ khí vào mi, chỉ còn cách chiến đấu, đẩy lui chúng	Desert Rangers point their weapons at you; your only choice is to fight and drive them back.
+T	!/c00FF00L*na/p, giúp chúng ta đẩy lui /cFF0000Ác Quỷ địa ngục/p!	!/c00FF00L*na/p, help us drive back the /cFF0000Hell Fiends/p!
+T	!/c00FF00Raclette/p, giúp chúng ta đẩy lui /cFF0000Ác Quỷ địa ngục/p!	!/c00FF00Raclette/p, help us drive back the /cFF0000Hell Fiends/p!
+T	Lửa Địa	Hellfire
+T	Kẻ Thu Hồn	Soul Harvester
+T	/cFF0000Javy/p, nhiều đồng đội của ta chết ở đây, ta phải tiếp tục ở đây chiến đấu với yêu quái…	/cFF0000Javy/p, many of my comrades died here; I must stay and keep fighting the monsters...
+T	/cFF0000Alyxrad/p, nhiều đồng đội của ta chết ở đây, ta phải tiếp tục ở đây chiến đấu với yêu quái…	/cFF0000Alyxrad/p, many of my comrades died here; I must stay and keep fighting the monsters...
+T	Mũ Hắc Hôi	Dark Gray Helm
+T	/c00FF00Ca*rn/p, ta tìm người tới giúp, giờ Tộc Nguyệt Lang và Tộc Vạn Thú là đồng minh của chúng ta. Đi, ta dẫn mi tới gặp /c00FF00Nguyệt Lang Tôn Chủ/p, người đang ở phía trước.	/c00FF00Ca*rn/p, I found allies to help us—the Moon Wolf Clan and Beast Tribe are now on our side. Come, I'll take you to meet /c00FF00Moon Wolf Lord/p ahead.
+T	/c00FF00Alyxrad/p, ta tìm người tới giúp, giờ Tộc Nguyệt Lang và Tộc Vạn Thú là đồng minh của chúng ta. Đi, ta dẫn mi tới gặp /c00FF00Nguyệt Lang Tôn Chủ/p, người đang ở phía trước.	/c00FF00Alyxrad/p, I found allies to help us—the Moon Wolf Clan and Beast Tribe are now on our side. Come, I'll take you to meet /c00FF00Moon Wolf Lord/p ahead.
+T	/c00FF00Javy/p, ta tìm người tới giúp, giờ Tộc Nguyệt Lang và Tộc Vạn Thú là đồng minh của chúng ta. Đi, ta dẫn mi tới gặp /c00FF00Nguyệt Lang Tôn Chủ/p, người đang ở phía trước.	/c00FF00Javy/p, I found allies to help us—the Moon Wolf Clan and Beast Tribe are now on our side. Come, I'll take you to meet /c00FF00Moon Wolf Lord/p ahead.
+T	Quần Công Chính	Justice Pants
+T	Ta nghĩ Nguyệt Lang Tôn Chủ không từ chối /c00FF00Alyxrad/p trở thành đồng minh của chúng ta chứ?	Surely Moon Wolf Lord won't refuse /c00FF00Alyxrad/p becoming our ally?
+T	Mi là /c00FF00Alyxrad/p? (/cFF0000Nguyệt Lang Tôn Chủ nhìn mi./p) Ở đây, mọi việc do ta chỉ huy, không được tự ý hành sự. (/cFF0000Nguyệt Lang Tôn Chủ nhìn Huyền Kiếm Khách./p)	You're /c00FF00Alyxrad/p? (/cFF0000Moon Wolf Lord looks at you./p) Here, I command everything—do not act on your own. (/cFF0000Moon Wolf Lord looks at Mysterious Swordsman./p)
+T	Ta nghĩ Nguyệt Lang Tôn Chủ không từ chối /c00FF00Javy/p trở thành đồng minh của chúng ta chứ?	Surely Moon Wolf Lord won't refuse /c00FF00Javy/p becoming our ally?
+T	Mi là /c00FF00Javy/p? (/cFF0000Nguyệt Lang Tôn Chủ nhìn mi./p) Ở đây, mọi việc do ta chỉ huy, không được tự ý hành sự. (/cFF0000Nguyệt Lang Tôn Chủ nhìn Huyền Kiếm Khách./p)	You're /c00FF00Javy/p? (/cFF0000Moon Wolf Lord looks at you./p) Here, I command everything—do not act on your own. (/cFF0000Moon Wolf Lord looks at Mysterious Swordsman./p)
+T	Ta nghĩ Nguyệt Lang Tôn Chủ không từ chối /c00FF00Ca*rn/p trở thành đồng minh của chúng ta chứ?	Surely Moon Wolf Lord won't refuse /c00FF00Ca*rn/p becoming our ally?
+T	Mi là /c00FF00Ca*rn/p? (/cFF0000Nguyệt Lang Tôn Chủ nhìn mi./p) Ở đây, mọi việc do ta chỉ huy, không được tự ý hành sự. (/cFF0000Nguyệt Lang Tôn Chủ nhìn Huyền Kiếm Khách./p)	You're /c00FF00Ca*rn/p? (/cFF0000Moon Wolf Lord looks at you./p) Here, I command everything—do not act on your own. (/cFF0000Moon Wolf Lord looks at Mysterious Swordsman./p)
+T	Tộc Vạn Thú chúng ta không có cách đối phó với /cFF0000Ưng Nhân/p trên trời!/c00ff00Alyxrad/p, mi có thể giúp chúng ta không?	Our Beast Tribe has no way to deal with the /cFF0000Hawkmen/p in the sky! /c00ff00Alyxrad/p, can you help us?
+T	Tộc Vạn Thú chúng ta không có cách đối phó với /cFF0000Ưng Nhân/p trên trời!/c00ff00Javy/p, mi có thể giúp chúng ta không?	Our Beast Tribe has no way to deal with the /cFF0000Hawkmen/p in the sky! /c00ff00Javy/p, can you help us?
+T	/c00FF00Alyxrad/p mau giúp chúng ta! Đây đều là người tộc ta… Nhưng họ đều đã biến thành Người Sói, mất đi tâm trí.	/c00FF00Alyxrad/p, hurry and help us! These are all our clansmen... Yet they've all turned into Werewolves and lost their minds.
+T	/c00FF00Javy/p mau giúp chúng ta! Đây đều là người tộc ta… Nhưng họ đều đã biến thành Người Sói, mất đi tâm trí.	/c00FF00Javy/p, hurry and help us! These are all our clansmen... Yet they've all turned into Werewolves and lost their minds.
+T	Quần Quyết Vũ	Jueyu Pants
+T	/c00ff00Javy/p, đừng cậy hơn người, hợp lực đánh bại Yêu Tôn Giả mới là thượng sách	/c00ff00Javy/p, don't overestimate yourself—joining forces to defeat the Demon Venerable is the wisest course.
+T	/c00ff00Alyxrad/p, đừng cậy hơn người, hợp lực đánh bại Yêu Tôn Giả mới là thượng sách	/c00ff00Alyxrad/p, don't overestimate yourself—joining forces to defeat the Demon Venerable is the wisest course.
+T	Đã từng nghe Linh Xà không sợ đao kiếm, giờ mới được thấy. /c00ff00Javy/p, chúng ta tiếp tục đi lên, nhất định phải tìm được thứ chế ngự được Linh Xà.	I'd heard Spirit Snakes fear neither blade nor sword—now I see it firsthand. /c00ff00Javy/p, let's keep pushing upward; we must find something to subdue them.
+T	Đã từng nghe Linh Xà không sợ đao kiếm, giờ mới được thấy. /c00ff00Ca*rn/p, chúng ta tiếp tục đi lên, nhất định phải tìm được thứ chế ngự được Linh Xà.	I'd heard Spirit Snakes fear neither blade nor sword—now I see it firsthand. /c00ff00Ca*rn/p, let's keep pushing upward; we must find something to subdue them.
+T	Đã từng nghe Linh Xà không sợ đao kiếm, giờ mới được thấy. /c00ff00Alyxrad/p, chúng ta tiếp tục đi lên, nhất định phải tìm được thứ chế ngự được Linh Xà.	I'd heard Spirit Snakes fear neither blade nor sword—now I see it firsthand. /c00ff00Alyxrad/p, let's keep pushing upward; we must find something to subdue them.
+T	/cffde00{}Vệ Binh Máy/p	/cffde00{}Mech Guard/p
+T	/i00105/cc63be9{}Quần Lê Minh /p	/i00105/cc63be9{}Dawn Pants /p
+T	Lâu rồi không gặp, /c00ff00Javy/p, Tộc Nguyệt Lang và Tộc Vạn Thú sẽ giúp mi đánh bại Yêu Vương!	Long time no see, /c00ff00Javy/p! The Moon Wolf Clan and Beast Tribe will help you defeat the Demon King!
+T	Lâu rồi không gặp, /c00ff00Alyxrad/p, Tộc Nguyệt Lang và Tộc Vạn Thú sẽ giúp mi đánh bại Yêu Vương!	Long time no see, /c00ff00Alyxrad/p! The Moon Wolf Clan and Beast Tribe will help you defeat the Demon King!
+T	Mũ Tễ Nguyệt	Clear Moon Helm
+T	Lời mời của Tử Thần	Death God's Invitation
+T	Găng Toái	Shattered Gloves
+T	Tăng Oanh	Booming
+T	/cffde00{}Cẩn thận/p	/cffde00{}Caution/p
+T	Cẩn thận	Caution
+T	/c00FF00Cấp quái của bản đồ này là LV34/p. Quái vật ở sa mạc ngày một nhiều, Lính Du Kỵ liên tục phải chiến đấu đã rất mệt mỏi. Họ đang cầu cứu các thế lực khác	/c00FF00Monster level of this map is Lv 34/p. Monsters in the desert are growing in number; the Desert Rangers are exhausted from constant fighting and are calling on other factions for aid.
+T	Mi không phải đội trưởng không thể thao tác nhảy bản đồ	You are not the party leader and cannot change maps.
+T	/i00294/cffa500{}Vé Đổi Pet/p	/i00294/cffa500{}Pet Exchange Ticket/p
+T	Vé Đổi Pet	Pet Exchange Ticket
+T	Raclette(Male) Lv 45\nEastern Swordsman\nMap:  Bãi Dung Nham Tầng 1\n	Raclette(Male) Lv 45\nEastern Swordsman\nMap:  Lava Grounds Floor 1\n
+T	Map:  Bãi Dung Nham Tầng 1	Map:  Lava Grounds Floor 1
+T	Thưởng Núi Nguyệt Nha II	Crescent Mountain Reward II
+T	Demolish/cffff00Hắc Quỷ/p/cff000012/12/p\nDemolish/cffff00Chỉ Huy Hắc Quỷ/p/cff00001/1/p	Defeat /cffff00Black Demon/p /cff000012/12/p\nDefeat /cffff00Black Demon Commander/p /cff00001/1/p
+T	Đi tiếp là Bãi Dung Nham Tầng 2, Quỷ Tướng trấn thủ cửa vào. Mi hãy giúp ta đi thăm dò môi trường bên trong đó.\n\n/cffff00Reward:/pExp 100  \n	Ahead lies Lava Grounds Floor 2, with Demon General guarding the entrance. Go scout the area inside for me.\n\n/cffff00Reward:/pExp 100  \n
+T	Completed quest </cffff00Thăm dò địa ngục/p>\nUse auto-pathfinding?	Completed quest </cffff00Hell Scouting/p>\nUse auto-pathfinding?
+T	Quỷ Tướng trấn thủ cửa vào. Mi hãy giúp ta đi thăm dò môi trường bên trong đó.	Demon General guards the entrance. Go scout the area inside for me.
+T	Summary: Tìm Quỷ Tướng	Summary: Find Demon General
+T	Tìm Quỷ Tướng\nUse auto-pathfinding?	Find Demon General\nUse auto-pathfinding?
+T	Summary: Hạ 9 Kỵ Binh Âm Ty	Summary: Defeat 9 Underworld Cavalry
+T	Demolish/cffff00Quỷ Tướng/p/cff00000/1/p	Defeat /cffff00Demon General/p /cff00000/1/p
+T	Mi dám đánh quân tinh nhuệ	How dare you attack elite troops
+T	Mi dám đánh quân tinh nhuệ của	How dare you attack my elite
+T	Mi dám đánh quân tinh nhuệ của ta!	How dare you attack my elite troops!
+T	Summary: Đánh bại Quỷ Tướng	Summary: Defeat Demon General
+T	Mũ Sát Thủ	Assassin Helm
+T	Ta biết mi là ai, /c00FF00Raclette/p. Trên đời này không có bằng hữu hay kẻ địch vĩnh viễn. Đặc biệt là ở địa ngục	I know who you are, /c00FF00Raclette/p. In this world, there are no eternal friends or enemies—especially in the underworld.
+T	Ta sẽ cho mi biết thế nào là địa ngục thật sự!	I'll show you what true hell is like!
+T	Received/cffff00Tử Tâm/p/cff00000/8/p	Received /cffff00Dark Heart/p /cff00000/8/p
+T	Summary: Hạ Tiểu Quỷ lấy 8 Tử Tâm	Summary: Defeat Imps to collect 8 Dark Hearts
+T	Summary: Hạ Nghiệp Hỏa lấy 8 Nghiệp Hỏa	Summary: Defeat Karma Flames to collect 8 Karma Flames
+T	Summary: Hạ Nghiệp	Summary: Defeat Karma
+T	Summary: Hạ Nghiệp Hỏa	Summary: Defeat Karma Flames
+T	Summary: Hạ Nghiệp Hỏa lấy	Summary: Defeat Karma Flames to collect
+T	Summary: Hạ Nghiệp Hỏa lấy 8	Summary: Defeat Karma Flames to collect 8
+T	Summary: Hạ Nghiệp Hỏa lấy 8 Nghiệp	Summary: Defeat Karma Flames to collect 8 Karma
+T	Summary: Tới chỗ Nham Sư lấy 8 Thịt Thối	Summary: Go to Magma Lions to collect 8 Rotten Meat
+T	Summary: Tới chỗ	Summary: Go to
+T	Summary: Tới chỗ Nham	Summary: Go to Magma
+T	Summary: Tới chỗ Nham Sư	Summary: Go to Magma Lions
+T	Summary: Tới chỗ Nham Sư lấy	Summary: Go to Magma Lions to collect
+T	Summary: Tới chỗ Nham Sư lấy 8	Summary: Go to Magma Lions to collect 8
+T	Summary: Tới chỗ Nham Sư lấy 8 Thịt	Summary: Go to Magma Lions to collect 8 Rotten
+T	Demolish/cffff00Nghiệp Hỏa/p/cff00000/12/p\nDemolish/cffff00Nham Sư/p/cff00000/12/p	Defeat /cffff00Karma Flame/p /cff00000/12/p\nDefeat /cffff00Magma Lion/p /cff00000/12/p
+T	Summary: Hạ 12 Nghiệp Hỏa và 12 Nham Sư	Summary: Defeat 12 Karma Flames and 12 Magma Lions
+T	Summary: Hạ 12	Summary: Defeat 12
+T	Summary: Hạ 12 Nghiệp	Summary: Defeat 12 Karma
+T	Summary: Hạ 12 Nghiệp Hỏa	Summary: Defeat 12 Karma Flames
+T	Summary: Hạ 12 Nghiệp Hỏa và	Summary: Defeat 12 Karma Flames and
+T	Summary: Hạ 12 Nghiệp Hỏa và 12	Summary: Defeat 12 Karma Flames and 12
+T	Summary: Hạ 12 Nghiệp Hỏa và 12 Nham	Summary: Defeat 12 Karma Flames and 12 Magma
+T	Nỏ Tận	Doom Crossbow
+T	Kẻ Thu	Reaper
+T	Cung Liệt	Blazing Bow
+T	Mũ Hắc	Black Helm
+T	Received/cffff00Nghiệp Hỏa/p/cff00008/8/p	Received /cffff00Karma Flame/p /cff00008/8/p
+T	Hạ Nghiệp	Defeat Karma
+T	Hạ Nghiệp Hỏa	Defeat Karma Flames
+T	Hạ Nghiệp Hỏa lấy	Defeat Karma Flames to collect
+T	Hạ Nghiệp Hỏa lấy 8	Defeat Karma Flames to collect 8
+T	Hạ Nghiệp Hỏa lấy 8 Nghiệp	Defeat Karma Flames to collect 8 Karma
+T	Received/cffff00Thịt Thối/p/cff00008/8/p	Received /cffff00Rotten Meat/p /cff00008/8/p
+T	Tới chỗ	Go to
+T	Tới chỗ Nham	Go to Magma
+T	Tới chỗ Nham Sư	Go to Magma Lions
+T	Tới chỗ Nham Sư lấy	Go to Magma Lions to collect
+T	Tới chỗ Nham Sư lấy 8	Go to Magma Lions to collect 8
+T	Tới chỗ Nham Sư lấy 8 Thịt	Go to Magma Lions to collect 8 Rotten
+T	Kiếm Tu My	Graceful Sword
+T	Received/cffff00Lông Ưng Nhân/p/cff00000/8/p	Received /cffff00Hawkman Feather/p /cff00000/8/p
+T	Tìm thủ	Find the
+T	Tìm thủ lĩnh	Find the leader
+T	Tìm thủ lĩnh của	Find the leader of
+T	Tìm thủ lĩnh của Ưng	Find the leader of the Hawk-
+T	Tìm thủ lĩnh của Ưng Nhân,	Find the Hawkman leader,
+T	Tìm thủ lĩnh của Ưng Nhân, giao	Find the Hawkman leader and give
+T	Tìm thủ lĩnh của Ưng Nhân, giao Lông	Find the Hawkman leader and give the
+T	Lông	Feather
+T	Lông Ưng	Hawkman
+T	Lông Ưng Nhân cho	Hawkman Feathers to
+T	Lông Ưng Nhân cho y.	Hawkman Feathers to him.
+T	Lông Ưng Nhân cho y. Để	Hawkman Feathers to him. Let
+T	Lông Ưng Nhân cho y. Để y	Hawkman Feathers to him. Let him
+T	Lông Ưng Nhân cho y. Để y biết	Hawkman Feathers to him. Let him know
+T	Lông Ưng Nhân cho y. Để y biết thủ	Hawkman Feathers to him. Let him know
+T	Lông Ưng Nhân cho y. Để y biết thủ đoạn	Hawkman Feathers to him. Let him know my
+T	Vương!	King!
+T	Lông Ưng Nhân cho y. Để y biết thủ đoạn của ta cũng hề kém Hắc Quỷ Vương!	Hawkman Feathers to him, so he knows my methods are no weaker than the Black Demon King's!
+T	Hạ Ưng	Defeat Hawk-
+T	Hạ Ưng Nhân	Defeat Hawkmen
+T	Hạ Ưng Nhân nhận	Defeat Hawkmen to collect
+T	Hạ Ưng Nhân nhận 8	Defeat Hawkmen to collect 8
+T	Hạ Ưng Nhân nhận 8 lông	Defeat Hawkmen to collect 8
+T	Hạ Ưng Nhân nhận 8 lông vũ	Defeat Hawkmen to collect 8 feathers
+T	Hạ Ưng Nhân nhận 8 lông vũ giao	Defeat Hawkmen to collect 8 feathers and give
+T	Hạ Ưng Nhân nhận 8 lông vũ giao cho	Defeat Hawkmen to collect 8 feathers and give to
+T	, từ	, from
+T	Đồ Ma Tinh Nguyệt	Astral Moon Demon-Slayer
+T	Đồ Ma	Demon-Slayer
+T	Đồ Ma Tinh	Astral Demon-Slayer
+T	Tùy Táng Thần Ảnh Giáp	Divine Shadow Burial Armor
+T	Táng	Burial
+T	<զմỷ↭ժɾąցօղ>Vừa khảm viên bảo thạch thứ 10!	<զմỷ↭ժɾąցօղ> just socketed their 10th gem!
+T	<զմỷ↭ժɾąցօղ>Vừa	<զմỷ↭ժɾąցօղ> just
+T	<զմỷ↭ժɾąցօղ>Vừa khảm	<զմỷ↭ժɾąցօղ> just socketed
+T	Demolish/cffff00Nghiệp Hỏa/p/cff00004/12/p\nDemolish/cffff00Nham Sư/p/cff00000/12/p	Defeat /cffff00Karma Flame/p /cff00004/12/p\nDefeat /cffff00Magma Lion/p /cff00000/12/p
+T	<զմỷ↭ժɾąցօղ>Vừa khảm viên bảo thạch thứ 11!	<զմỷ↭ժɾąցօղ> just socketed their 11th gem!
+T	/cffde00{}Chưa Xong/p	/cffde00{}Unfinished/p
+T	/cffde00{}Chip Điện Tử/p	/cffde00{}Electronic Chip/p
+T	Gan Dạ	Fearless
+T	Demolish/cffff00Nghiệp Hỏa/p/cff000012/12/p\nDemolish/cffff00Nham Sư/p/cff00000/12/p	Defeat /cffff00Karma Flame/p /cff000012/12/p\nDefeat /cffff00Magma Lion/p /cff00000/12/p
+T	Chưa Xong	Unfinished
+T	Chip Điện Tử	Electronic Chip
+T	Completed quest </cffff00Tiểu Quỷ đố kị/p>\nUse auto-pathfinding?	Completed quest </cffff00Jealous Imp/p>\nUse auto-pathfinding?
+T	Completed quest </cffff00Hủ Sư/p>\nUse auto-pathfinding?	Completed quest </cffff00Rotting Lion/p>\nUse auto-pathfinding?
+T	Demolish/cffff00Âm Hủ Sư/p/cff00001/1/p\nDemolish/cffff00Dực Sư Âm Ty/p/cff00003/3/p	Defeat /cffff00Nether Rotting Lion/p /cff00001/1/p\nDefeat /cffff00Underworld Winged Lion/p /cff00003/3/p
+T	Thấy	See
+T	Thấy chưa?	See that?
+T	Thấy chưa? Sức	See that? The
+T	Thấy chưa? Sức mạnh	See that? The power
+T	Thấy chưa? Sức mạnh của	See that? The power of
+T	Thấy chưa? Sức mạnh của địa	See that? The power of the
+T	Thấy chưa? Sức mạnh của địa ngục	See that? The power of the underworld
+T	Tới Bãi Dung Nham Tầng 3\nUse auto-pathfinding?	Go to Lava Grounds Floor 3\nUse auto-pathfinding?
+T	Đai Sát Thủ	Assassin Belt
+T	Láo quá.	How insolent.
+T	Received/cffff00Lông Ưng Nhân/p/cff00003/8/p	Received /cffff00Hawkman Feather/p /cff00003/8/p
+T	Abandon quest </cff0000Cảnh cáo Ưng Nhân/p>?	Abandon quest </cff0000Warn the Hawkmen/p>?
+T	Cảnh	Warn
+T	Cảnh cáo Ưng	Warn the
+T	Nhân	Hawkmen
+T	Ha!/cffffffSam°Béo/pMay quá, từ /cffa500LB Hùng Vương（Cao Cấp）/p mở được /cC63BE9Thiểm Quang Ngân Nguyệt Hộ Phù/p cấp truyền thuyết, mọi người mau tới kiếm lì xì đi!	Ha! /cffffffSam°Béo/p was so lucky—from /cffa500Hung King Pack (High)/p opened Legendary /cC63BE9Shining Silver Moon Talisman/p! Hurry and grab a red packet!
+T	Summary: Hạ Ưng Nhân nhận 8 lông vũ giao cho Tướng Ưng Nhân	Summary: Defeat Hawkmen to collect 8 feathers and give them to the Hawkman General
+T	Summary: Hạ Ưng	Summary: Defeat Hawk-
+T	Summary: Hạ Ưng Nhân	Summary: Defeat Hawkmen
+T	Summary: Hạ Ưng Nhân nhận	Summary: Defeat Hawkmen to collect
+T	Summary: Hạ Ưng Nhân nhận 8	Summary: Defeat Hawkmen to collect 8
+T	Summary: Hạ Ưng Nhân nhận 8 lông	Summary: Defeat Hawkmen to collect 8
+T	Summary: Hạ Ưng Nhân nhận 8 lông vũ	Summary: Defeat Hawkmen to collect 8 feathers
+T	Summary: Hạ Ưng Nhân nhận 8 lông vũ giao	Summary: Defeat Hawkmen to collect 8 feathers and give
+T	Tùy Táng Thần	Divine Shadow
+T	Tùy Táng Thần Ảnh	Divine Shadow Burial
+T	Ảnh Giáp	Shadow Armor
+T	Mi là viên	Which
+T	Mi là viên quân	Which side's
+T	Mi là viên quân của	Which side's soldier
+T	Mi là viên quân của bên	Which side's soldier are
+T	Mi là viên quân của bên nào,	Which side are you on,
+T	Mi là viên quân của bên nào, Tiểu	Which side are you on, Little
+T	Mi là viên quân của bên nào, Tiểu Diêm	Which side are you on, Little Yama
+T	Diêm Vương hay	Yama or
+T	Diêm Vương hay Hắc	Yama or Black
+T	Diêm Vương hay Hắc Quỷ	Yama or Black Demon
+T	Diêm Vương hay Hắc Quỷ Vương?	Yama or the Black Demon King?
+T	Kẻ phản bội ta sẽ không có kết cục tốt đẹp! /c00ff00Raclette/p, mi lập được đại công! Ta sẽ trọng thưởng!	Traitors to me will never meet a good end! /c00ff00Raclette/p, you've done a great service! I will reward you handsomely!
+T	Demolish/cffff00Nghiệp Hỏa/p/cff00004/20/p\nDemolish/cffff00Nham Sư/p/cff000020/20/p	Defeat /cffff00Karma Flame/p /cff00004/20/p\nDefeat /cffff00Magma Lion/p /cff000020/20/p
+T	/cffde00{}Yêu Thần Giáng Lâm/p	/cffde00{}Demon God Descent/p
+T	/cffde00{}Đến Thành Máy Móc/p	/cffde00{}Arrive at Clockwork City/p
+T	Yêu Thần Giáng Lâm	Demon God Descent
+T	Kẻ phản bội ta sẽ không có kết cục tốt đẹp! /c00ff00Ca*rn/p, mi lập được đại công! Ta sẽ trọng thưởng!	Traitors to me will never meet a good end! /c00ff00Ca*rn/p, you've done a great service! I will reward you handsomely!
+T	Yêu Thần	Demon God
+T	Yêu Thần Giáng	Demon God Des-
+T	Giáng	De-
+T	Giáng Lâm	Descent
+T	/cffde00{}Hợp Tác/p	/cffde00{}Cooperation/p
+T	Hợp Tác	Cooperation
+T	/c00FF00L*na/p, chúng ta có tập kích quân đội Tà Linh giáo đoàn không?Mở nhiệm vụ này cần chi  tiền cọc. Hoàn thành xong nhiệm vụ sẽ trả lại tiền cọc tiền cọc. Thất bại sẽ không trả lại. Nhiệm vụ này không thể thực hiện 1 mình. Không bị người chơi khác phá hoại. /c00FF00Quái trong nhiệm vụ Vô Song tuy yếu nhưng số lượng nhiều, cần đảm bảo bản thân đủ năng lực hồi phục và thuốc. Hạ quái đều rớt trang bị, bao gồm trang bị hiếm có, sử thi và trang bị nhiệm vụ. Hãy đảm bảo trước khi tham gia nhiệm vụ, túi còn đủ chỗ trống./p	/c00FF00L*na/p, shall we raid the Evil Spirit Cult army? Starting this quest requires a deposit, refunded upon completion and forfeited on failure. This quest cannot be done solo and cannot be disrupted by other players. /c00FF00Monsters in Musou quests are weak but numerous—bring enough recovery and potions. Monsters drop equipment including Rare, Epic, and quest gear. Ensure your bag has enough free slots before entering./p
+T	/c00FF00L*na/p! Có 1 đội dung binh cướp bóc thành chúng ta, chúng ta phải tiêu diệt chúng. Mở nhiệm vụ này cần chi 30 Kim Diệp tiền cọc. Hoàn thành xong nhiệm vụ sẽ trả lại tiền cọc tiền cọc. Thất bại sẽ không trả lại. /c00FF00Nhiệm vụ này nên tổ đội thực hiện, sẽ bị người chơi khác phá hoại, hãy cẩn thận/p. Trong nhiệm vụ Vô Song, hạ quái vật sẽ rớt trang bị bao gồm trang bị hiếm có, sử thi và trang bị nhiệm vụ. Hãy đảm bảo trước khi tham gia nhiệm vụ, túi còn đủ chỗ trống./c00FF00Nhiệm vụ này 1 ngày có thể hoàn thành 1 lần./p	/c00FF00L*na/p! A mercenary squad is looting our city—we must wipe them out! Starting this quest costs a 30 Gold Leaf deposit, refunded upon completion and forfeited on failure. /c00FF00A party is recommended; other players can disrupt this quest, so be careful./p In Musou quests, monsters drop Rare, Epic, and quest gear. Ensure your bag has free slots before entering. /c00FF00This quest can be completed once per day./p
+T	/c00FF00L*na, mộ huyệt gần thành xuất hiện nhiều vong linh. Trong nội bộ của chúng có kẻ lãnh đạo. Cẩn thận. /pMở nhiệm vụ này cần bỏ ra 30 Vàng tiền cọc, hoàn thành xong sẽ trả lại. Nếu thất bại sẽ không trả. /c00FF00Nhiệm vụ này tổ đội thực hiện.Sẽ bị người chơi khác phá hoại. /p. Trong nhiệm vụ Vô Song, tiêu diệt quái vật có cơ hội rớt trang bị hiếm có, sử thi, và trang bị của nhiệm vụ. Hãy đảm bảo trước khi tham gia nhiệm vụ, túi còn đủ vị trí trống. /c00FF00Nhiệm vụ này mỗi ngày chỉ có thể làm 1 lần/p	/c00FF00L*na, undead spirits have appeared in the tombs near the city, led by a commander—be careful. /pStarting this quest costs a 30 Gold deposit, refunded upon completion and forfeited on failure. /c00FF00Recommended for a party; other players can disrupt this quest. /pIn Musou quests, monsters may drop Rare, Epic, and quest gear. Ensure your bag has enough free slots. /c00FF00Can only be completed once per day./p
+T	Mi đã liên tiếp đăng nhập 2 ngày, nhận thưởng:	You have logged in for 2 consecutive days, reward:
+T	Tử Thần	Reaper
+T	Tử Thần Ngôn	Reaper's Word
+T	Tử Thần Ngôn (Khóa)	Reaper's Word (Bound)
+T	Giáp Bách Linh	Hundred-Spirit Armor
+T	Giáp Bách	Hundred-Spirit
+T	Ác Ma trong cổ mộ bắt được ta. Xin mi hãy giúp ta diệt /cff0000Viêm Ma/p, /cff0000Pháp Sư Xương/p và /cff0000Yêu Tóc Rắn/p, chỉ cần chúng biến mất, Ma Pháp Trận sẽ không có.	The demons in the ancient tomb captured me. Please help me defeat /cff0000Flame Demon/p, /cff0000Skeleton Mage/p, and /cff0000Snake-Haired Demon/p—once they're gone, the Magic Array will vanish.
+T	(+47% bonus).(Nhiệm	(+47% bonus). (This
+T	(+47% bonus).(Nhiệm vụ	(+47% bonus). (This quest
+T	(+47% bonus).(Nhiệm vụ này	(+47% bonus). (This quest
+T	(+47% bonus).(Nhiệm vụ này mỗi	(+47% bonus). (This quest can
+T	(+47% bonus).(Nhiệm vụ này mỗi ngày	(+47% bonus). (This quest can be
+T	Gold Leaf (+47% bonus).(Nhiệm	Gold Leaf (+47% bonus). (This
+T	Gold Leaf (+47% bonus).(Nhiệm vụ	Gold Leaf (+47% bonus). (This quest
+T	Đa tạ/c00FF00Nyamuk/p! Như mi đã thấy khắp nơi đều là quái vật, ta cũng hết cách rồi!	Thank you, /c00FF00Nyamuk/p! As you can see, monsters are everywhere—I'm out of options!
+T	/c00FF00Nyamuk/p, tầng trong trong mộ địa có nhiều bẫy chí mạng và nhiều kẻ địch ta chưa biết. Chúng ta không thể lỗ mãng xông vào	/c00FF00Nyamuk/p, the inner tomb floor has many deadly traps and unknown enemies. We can't rush in recklessly.
+T	/c00FF00Nyamuk/p, tầng trong trong mộ địa có nhiều bẫy chí mạng và nhiều kẻ địch ta chưa biết. Chúng ta không thể lỗ mãng xông vào\n\n/cffff00Reward:/pExp 100  \n/i00071/ce5e5e5Han King's Tomb Reward I/p	/c00FF00Nyamuk/p, the inner tomb floor has many deadly traps and unknown enemies. We can't rush in recklessly.\n\n/cffff00Reward:/pExp 100  \n/i00071/ce5e5e5Han King's Tomb Reward I/p
+T	, tầng trong trong mộ địa có nhiều bẫy chí mạng và nhiều kẻ địch ta chưa biết. Chúng ta không thể lỗ mãng xông vào	, the inner tomb floor has many deadly traps and unknown enemies. We can't rush in recklessly.
+T	, tầng	, the
+T	, tầng trong	, the inner
+T	, tầng trong trong	, the inner tomb
+T	, tầng trong trong mộ	, the inner tomb floor
+T	, tầng trong trong mộ địa	, the inner tomb floor has
+T	, tầng trong trong mộ địa có	, the inner tomb floor has many
+T	Chúng ta	We
+T	Chúng ta không	We can't
+T	Chúng ta không thể	We can't
+T	Chúng ta không thể lỗ	We can't rush
+T	Chúng ta không thể lỗ mãng	We can't rush in
+T	/c00FF00Nyamuk/p, ta đã tìm được đường tới /cFFFFFFCổ Mộ Tầng 2/p, đi theo ta.	/c00FF00Nyamuk/p, I found the path to /cFFFFFFAncient Tomb F2/p, follow me.
+T	/c00FF00Nyamuk/p, đừng nói ta không nhắc mi, nơi này có dấu hiệu Cổ Thi hung biến, cẩn thận	/c00FF00Nyamuk/p, don't say I didn't warn you—there are signs of Ancient Corpses mutating here. Be careful.
+T	/c00FF00Nyamuk/p, chúng ta mau chạy thôi...	/c00FF00Nyamuk/p, let's get out of here...
+T	/c00FF00Nyamuk/p, chúng ta mau chạy thôi...\n\n/cffff00Reward:/pExp 100  \n	/c00FF00Nyamuk/p, let's get out of here...\n\n/cffff00Reward:/pExp 100  \n
+T	, chúng ta mau chạy thôi...	, let's get out of here...
+T	/c00FF00Nyamuk/p, mi có thấy cảnh này rất quen không...	/c00FF00Nyamuk/p, doesn't this scene look familiar...
+T	/c00FF00Nyamuk/p, nếu trúng thi độc, hãy giúp ta kết liễu.	/c00FF00Nyamuk/p, if I'm infected with corpse poison, please end me.
+T	Trước mặt chúng ta xuất hiện /cFF0000Lính Hộ Lăng/p, nghênh chiến thôi, /c00FF00Nyamuk/p!	/cFF0000Tomb Guard Soldiers/p have appeared ahead—prepare for battle, /c00FF00Nyamuk/p!
+T	Trước mặt chúng ta xuất hiện	Appeared ahead:
+T	, nghênh chiến thôi,	, prepare for battle,
+T	/c00E0FBrfsbrn3/p ấn tượng đầu về bạn không tồi, mau kết bạn với TA.	/c00E0FBrfsbrn3/p has a good first impression of you—hurry and add them as a friend!
+T	/c00FF00Nyamuk/p yên tâm, cái gì đáng giá sẽ thuộc về mi. Ta chỉ lấy bí tịch	/c00FF00Nyamuk/p, don't worry—anything valuable is yours. I only want the secret manual.
+T	Raclette(Male) Lv 45\nEastern Swordsman\nMap:  Thành của người khác\n	Raclette(Male) Lv 45\nEastern Swordsman\nMap:  Another Player's City\n
+T	/i00343/c42adf8Ice Elemental/p x 10  /i0202050\nUnlocked    Building Material\nNguyên tố tự nhiên của Bạc Tuyệt Vọng dùng để hợp thành\n	/i00343/c42adf8Ice Elemental/p x 10  /i0202050\nUnlocked    Building Material\nNatural element of Despair Silver used for synthesis\n
+T	Nguyên tố tự	Natural
+T	Nguyên tố tự nhiên	Natural element
+T	Nguyên tố tự nhiên của	Natural element of
+T	Nguyên tố tự nhiên của Bạc	Natural element of Despair
+T	Nguyên tố tự nhiên của Bạc Tuyệt	Natural element of Despair
+T	Nguyên tố tự nhiên của Bạc Tuyệt Vọng	Natural element of Despair Silver
+T	Vọng	Silver
+T	Vọng dùng	Silver used
+T	Vọng dùng để	Silver used for
+T	Vọng dùng để hợp	Silver used for syn-
+T	Vọng dùng để hợp thành	Silver used for synthesis
+T	Hộ Vai Sương Linh x 1	Frost Spirit Spaulders x 1
+T	Hộ Vai Phụng Tiên	Phoenix Immortal Spaulders
+T	Quần Cửu Dương	Nine Yang Pants
+T	Ủng Dạ Mộ	Night Tomb Boots
+T	Quần Long Đế	Dragon Emperor Pants
+T	Găng Phụng Vũ	Phoenix Feather Gloves
+T	Quần Cửu Dương x 1	Nine Yang Pants x 1
+T	Găng Phụng Vũ x 1	Phoenix Feather Gloves x 1
+T	Ủng Dạ Mộ x 1	Night Tomb Boots x 1
+T	Hộ Vai Phụng Tiên x 1	Phoenix Immortal Spaulders x 1
+T	Quần Long Đế x 1	Dragon Emperor Pants x 1
+T	Sold successfully: \n/i00212/c4bf842Refined Abyss Helm/pX1\n/i00321/ce5e5e5Broken Bone/pX2\n/i00321/ce5e5e5Poison Tongue/pX2\n/i00321/ce5e5e5Rotting Corpse/pX1\n/i00371/ce5e5e5Spirit Herb/pX1\n/i00341/ce5e5e5Nghiệp Hỏa/pX1\n/i00351/ce5e5e5Lông Ưng Nhân/pX1\n/i00321/ce5e5e5Thịt Thối/pX2\nReceived: 5000 Copper	Sold successfully: \n/i00212/c4bf842Refined Abyss Helm/pX1\n/i00321/ce5e5e5Broken Bone/pX2\n/i00321/ce5e5e5Poison Tongue/pX2\n/i00321/ce5e5e5Rotting Corpse/pX1\n/i00371/ce5e5e5Spirit Herb/pX1\n/i00341/ce5e5e5Karma Flame/pX1\n/i00351/ce5e5e5Hawkman Feather/pX1\n/i00321/ce5e5e5Rotten Meat/pX2\nReceived: 5000 Copper
+T	/cffff00Phước lành kỳ diệu/p (Lv 2)    Passive\n/c00ff00Strength+9%/p    /c00ff00Agility+9%/p\n/c00ff00When master is attacked, take 15% DMG for master\n/pWhen your pet levels up, it has a chance to reach this level.\n	/cffff00Miraculous Blessing/p (Lv 2)    Passive\n/c00ff00Strength+9%/p    /c00ff00Agility+9%/p\n/c00ff00When master is attacked, take 15% DMG for master\n/pWhen your pet levels up, it has a chance to reach this level.\n
+T	/cffff00vũ khí cổ xưa/p (Lv 4)    Passive\n/c00ff00Slash Power+40%\n/p/c00ff00Pierce Power+40%\n/p/c00ff00Ignore Block+250\n/pWhen your pet levels up, it has a chance to reach this level.\n	/cffff00Ancient Weapon/p (Lv 4)    Passive\n/c00ff00Slash Power+40%\n/p/c00ff00Pierce Power+40%\n/p/c00ff00Ignore Block+250\n/pWhen your pet levels up, it has a chance to reach this level.\n
+T	Đây là Sở Huấn Luyện cấp 12	This is a Lv 12 Training Hall
+T	Tôi muốn học kĩ năng bị động( cấp 21)	Learn Passive Skills (Lv 21)
+T	Tôi muốn học kĩ năng tự động( cấp 21)	Learn Auto Skills (Lv 21)
+T	Tôi muốn học kĩ năng chủ động( cấp 21)	Learn Active Skills (Lv 21)
+T	/c00E0FBbyyjsx/p ấn tượng đầu về bạn không tồi, mau kết bạn với TA.	/c00E0FBbyyjsx/p has a good first impression of you—hurry and add them as a friend!
+T	Phần thưởng nhiệm vụ (Lửa Địa Ngục)	Quest Reward (Hellfire)
+T	Phần thưởng nhiệm vụ (Hộ Săn Bắn nhờ giúp)	Quest Reward (Hunter's Request)
+T	Phần thưởng nhiệm vụ (Sứ Giả Địa Ngục)	Quest Reward (Hell Envoy)
+T	Phần thưởng nhiệm vụ (Nguồn điên cuồng)	Quest Reward (Source of Madness)
+T	Phần thưởng nhiệm vụ (Nguyên tố điên cuồng)	Quest Reward (Frenzied Elementals)
+T	Phần thưởng nhiệm vụ (Ngăn cản chúng)	Quest Reward (Stop Them)
+T	Phần thưởng nhiệm vụ (Thê tử báo thù)	Quest Reward (Wife's Vengeance)
+T	Phần thưởng nhiệm vụ (Nguồn gốc điên cuồng)	Quest Reward (Origin of Madness)
+T	Phần thưởng nhiệm vụ (Doanh trại du dân)	Quest Reward (Nomad Camp)
+T	Phần thưởng nhiệm vụ (Tử Báo Vương tập kích)	Quest Reward (Purple Leopard King Raid)
+T	Phần thưởng nhiệm vụ (Dã thú tập kích)	Quest Reward (Beast Raid)
+T	Phần thưởng nhiệm vụ (Tới doanh trại)	Quest Reward (To the Camp)
+T	Phần thưởng nhiệm vụ (Cư dân sa mạc)	Quest Reward (Desert Dwellers)
+T	Phần thưởng nhiệm vụ (Trại Sa Mạc)	Quest Reward (Desert Camp)
+T	Phần thưởng nhiệm vụ (Yêu cầu của du dân)	Quest Reward (Nomads' Request)
+T	Phần thưởng nhiệm vụ (Việc chưa xong)	Quest Reward (Unfinished Business)
+T	Phần thưởng nhiệm vụ (Du dân điên cuồng)	Quest Reward (Frenzied Nomads)
+T	Phần thưởng nhiệm vụ (Lính Du Kỵ)	Quest Reward (Desert Ranger)
+T	Phần thưởng nhiệm vụ (Lính Du Kỵ tập kích)	Quest Reward (Desert Ranger Raid)
+T	Phần thưởng nhiệm vụ (Xác trên xa mạc)	Quest Reward (Corpses in the Desert)
+T	Phần thưởng nhiệm vụ (Sa Mạc Xích Viêm dị biến)	Quest Reward (Crimson Flame Desert Anomaly)
+T	Phần thưởng nhiệm vụ (Hỏa Nguyên Tố xâm nhập)	Quest Reward (Fire Elemental Invasion)
+T	Phần thưởng nhiệm vụ (Ưng Nhân uy hiếp)	Quest Reward (Hawkman Threat)
+T	Phần thưởng nhiệm vụ (Diệt Kền Kền đáng sợ)	Quest Reward (Slay Dread Vultures)
+T	Phần thưởng nhiệm vụ (Đuổi bầy Kền Kền)	Quest Reward (Drive Off Vultures)
+T	Phần thưởng nhiệm vụ (Tai họa của Sa Mạc Thất Hồn)	Quest Reward (Lost Soul Desert Calamity)
+T	VIP đăng nhập có quà! Hàng ngày đăng nhập đều được thưởng đạo cụ!	VIP login gifts! Log in daily to claim item rewards!
+T	Túi Quà VIP	VIP Gift Pack
+T	Mi đã tích lũy 3 ngày đăng nhập, đây là phần thưởng đăng nhập của bạn, nhớ nhận nhé!	You have logged in for 3 cumulative days. Here is your login reward—don't forget to claim it!
+T	Mi đã tích lũy 4 ngày đăng nhập, đây là phần thưởng đăng nhập của bạn, nhớ nhận nhé!	You have logged in for 4 cumulative days. Here is your login reward—don't forget to claim it!
+T	Đa tạ/c00FF00{1}/p! Như mi đã thấy khắp nơi đều là quái vật, ta cũng hết cách rồi!	Thank you, /c00FF00{1}/p! As you can see, monsters are everywhere—I'm out of options!
+T	Găng Sát Thủ	Assassin Gloves
+T	Trượng Thiên Xà	Sky Serpent Staff
+T	Găng Sát	Assassin
+T	Vũ Khí	Weapon
+T	Cung Vũ Dực x 1	Winged Bow x 1
+T	Quyển Sửa Dã Ngoại x 6	Field Repair Scroll x 6
+T	Thăng lên thành cấp 7	Upgrade City to Lv 7
+T	Hoàn thành các nhiệm vụ trong thành, tăng độ phồn vinh lên 5500. Thành sẽ có thể thăng cấp.	Complete city quests to raise Prosperity to 5500, allowing the city to upgrade.
+T	Thăng lên thành cấp 7, điều kiện đầu tiên là  độ phồn vinh của thành đạt 5500 , các NPC trong thành đều có nhiệm vụ tăng độ phồn vinh. Lưu ý biểu tượng nhiệm vụ trên đầu họ /cFFDE00(!)/p, hãy đối thoại với họ. Điều kiện thứ 2 là hoàn thành nhiệm vụ  Đồng minh của Thành Thái Dương ! Cố lên!	To upgrade the city to Lv 7, first reach 5500 City Prosperity—NPCs in the city have quests that increase Prosperity. Watch for the /cFFDE00(!)/p icon above their heads and talk to them. Second, complete the Sun City Ally quest! Keep it up!
+T	Thăng cấp thành cấp 6 cần 5500 phồn vinh, các NPC trong thành đều có nhiệm vụ tăng độ phồn vinh. Lưu ý biểu tượng nhiệm vụ trên đầu họ /cFFDE00(!)/pHãy nói chuyện với họ. Cố lên!	Upgrading the city to Lv 6 requires 5500 Prosperity; NPCs in the city have quests that increase Prosperity. Watch for the /cFFDE00(!)/p icon above their heads and talk to them. Keep it up!
+T	Thăng lên thành cấp 8	Upgrade City to Lv 8
+T	Hoàn thành các nhiệm vụ trong thành, tăng độ phồn vinh lên 6500. Thành sẽ có thể thăng cấp.	Complete city quests to raise Prosperity to 6500, allowing the city to upgrade.
+T	Thăng lên thành cấp 8, điều kiện đầu tiên là  độ phồn vinh của thành đạt 6500 , các NPC trong thành đều có nhiệm vụ tăng độ phồn vinh. Lưu ý biểu tượng nhiệm vụ trên đầu họ /cFFDE00(!)/p, hãy đối thoại với họ. Điều kiện thứ 2 là hoàn thành nhiệm vụ  Đồng minh của Thành Thái Dương ! Cố lên!	To upgrade the city to Lv 8, first reach 6500 City Prosperity—NPCs in the city have quests that increase Prosperity. Watch for the /cFFDE00(!)/p icon above their heads and talk to them. Second, complete the Sun City Ally quest! Keep it up!
+T	Thăng cấp thành cấp 7 cần 6500 phồn vinh, các NPC trong thành đều có nhiệm vụ tăng độ phồn vinh. Lưu ý biểu tượng nhiệm vụ trên đầu họ /cFFDE00(!)/pHãy nói chuyện với họ. Cố lên!	Upgrading the city to Lv 7 requires 6500 Prosperity; NPCs in the city have quests that increase Prosperity. Watch for the /cFFDE00(!)/p icon above their heads and talk to them. Keep it up!
+T	Thăng lên thành cấp 9	Upgrade City to Lv 9
+T	Hoàn thành các nhiệm vụ trong thành, tăng độ phồn vinh lên 7500. Thành sẽ có thể thăng cấp.	Complete city quests to raise Prosperity to 7500, allowing the city to upgrade.
+T	Thăng lên thành cấp 9, điều kiện đầu tiên là  độ phồn vinh của thành đạt 7500 , các NPC trong thành đều có nhiệm vụ tăng độ phồn vinh. Lưu ý biểu tượng nhiệm vụ trên đầu họ /cFFDE00(!)/p, hãy đối thoại với họ. Điều kiện thứ 2 là hoàn thành nhiệm vụ  Đồng minh của Thành Thái Dương ! Cố lên!	To upgrade the city to Lv 9, first reach 7500 City Prosperity—NPCs in the city have quests that increase Prosperity. Watch for the /cFFDE00(!)/p icon above their heads and talk to them. Second, complete the Sun City Ally quest! Keep it up!
+T	Thăng cấp thành cấp 9 cần 7500 phồn vinh, các NPC trong thành đều có nhiệm vụ tăng độ phồn vinh. Lưu ý biểu tượng nhiệm vụ trên đầu họ /cFFDE00(!)/pHãy nói chuyện với họ. Cố lên!	Upgrading the city to Lv 9 requires 7500 Prosperity; NPCs in the city have quests that increase Prosperity. Watch for the /cFFDE00(!)/p icon above their heads and talk to them. Keep it up!
+T	Thăng lên thành cấp 10	Upgrade City to Lv 10
+T	Hoàn thành các nhiệm vụ trong thành, tăng độ phồn vinh lên 8500. Thành sẽ có thể thăng cấp.	Complete city quests to raise Prosperity to 8500, allowing the city to upgrade.
+T	Thăng lên thành cấp 10, điều kiện đầu tiên là  độ phồn vinh của thành đạt 8500 , các NPC trong thành đều có nhiệm vụ tăng độ phồn vinh. Lưu ý biểu tượng nhiệm vụ trên đầu họ /cFFDE00(!)/p, hãy đối thoại với họ. Điều kiện thứ 2 là hoàn thành nhiệm vụ  Đồng minh của Thành Thái Dương ! Cố lên!	To upgrade the city to Lv 10, first reach 8500 City Prosperity—NPCs in the city have quests that increase Prosperity. Watch for the /cFFDE00(!)/p icon above their heads and talk to them. Second, complete the Sun City Ally quest! Keep it up!
+T	Thăng cấp thành cấp 9 cần 8500 phồn vinh, các NPC trong thành đều có nhiệm vụ tăng độ phồn vinh. Lưu ý biểu tượng nhiệm vụ trên đầu họ /cFFDE00(!)/pHãy nói chuyện với họ. Cố lên!	Upgrading the city to Lv 9 requires 8500 Prosperity; NPCs in the city have quests that increase Prosperity. Watch for the /cFFDE00(!)/p icon above their heads and talk to them. Keep it up!
+T	Summary: Hoàn thành các nhiệm vụ trong thành, tăng độ phồn vinh lên 4500. Thành sẽ có thể thăng cấp.	Summary: Complete city quests to raise Prosperity to 4500, allowing the city to upgrade.
+T	Summary: Hoàn	Summary: Complete
+T	Summary: Hoàn thành	Summary: Complete city
+T	Summary: Hoàn thành các	Summary: Complete city quests
+T	Summary: Hoàn thành các nhiệm	Summary: Complete city quests
+T	Summary: Hoàn thành các nhiệm vụ	Summary: Complete city quests
+T	Summary: Hoàn thành các nhiệm vụ trong	Summary: Complete city quests
+T	Summary: Hoàn thành các nhiệm vụ trong thành,	Summary: Complete city quests,
+T	Sold successfully: \n/i00141/ce5e5e5Trượng Thiên Xà/pX1\n/i00321/ce5e5e5Broken Bone/pX2\n/i00321/ce5e5e5Poison Tongue/pX2\n/i00321/ce5e5e5Rotting Corpse/pX2\nReceived: 1850 Copper	Sold successfully: \n/i00141/ce5e5e5Sky Serpent Staff/pX1\n/i00321/ce5e5e5Broken Bone/pX2\n/i00321/ce5e5e5Poison Tongue/pX2\n/i00321/ce5e5e5Rotting Corpse/pX2\nReceived: 1850 Copper
+T	/i00254/cffa500Da Báo/p x 1  /i02020100\nUnlocked    Quest Item\nDa Báo\n	/i00254/cffa500Leopard Pelt/p x 1  /i02020100\nUnlocked    Quest Item\nLeopard Pelt\n
+T	Da Báo x 1	Leopard Pelt x 1
+T	Are you sure you want to sell /i00254/cffa500Da Báo/p?	Are you sure you want to sell /i00254/cffa500Leopard Pelt/p?
+T	Sold successfully/i00254/cffa500Da Báo/p x 1\nReceived 100 Copper	Sold successfully /i00254/cffa500Leopard Pelt/p x 1\nReceived 100 Copper
+T	/i00342/c4bf842{}Đá +2 Thể Lực/p/i00342/c4bf842{}Đá +2 Cảm Trí/p/i00134/cffa500{}Đai Hồng Nguyệt/p	/i00342/c4bf842{}Gem +2 Constitution/p/i00342/c4bf842{}Gem +2 Wisdom/p/i00134/cffa500{}Red Moon Belt/p
+T	Đai Hồng Nguyệt	Red Moon Belt
+T	/i00295/cc63be9Quyển Sửa Dã Ngoại/p x 6  /i02020100\nAuto-lock    Normal Item\nRestores the durability of currently equipped items.\n	/i00295/cc63be9Field Repair Scroll/p x 6  /i02020100\nAuto-lock    Normal Item\nRestores the durability of currently equipped items.\n
+T	Bạch Hổ	White Tiger
+T	Thú Cưỡi	Mount
+T	Thưởng khiêu chiến	Challenge Reward
+T	Sách Chiến Sĩ-Loạn Xạ Kích	Warrior Book: Barrage Shot
+T	Sách Hiền Giả-Thư Tri Thức	Sage Book: Tome of Knowledge
+T	Sách Pháp Sư-Luật Lệnh-Ý Trầm Tư	Mage Book: Decree - Meditation
+T	Kỹ xảo chiến đấu	Combat Technique
+T	Sách Pháp Sư-Pháp Thuật Thức	Mage Book: Arcane Formula
+T	Sách Chiến Sĩ-Xả Thân Kích	Warrior Book: Reckless Strike
+T	Sách Chiến Sĩ-Liệt Viêm Tiễn	Warrior Book: Blazing Arrow
+T	Đá Ma Lực Cấp 4	Lv 4 Magic Stone
+T	Đá +4 Nhanh nhẹn	Gem +4 Agility
+T	Đá +4 Thể Lực	Gem +4 Constitution
+T	Sách Chiến Sĩ-Giỏi Phản Kích	Warrior Book: Counter Mastery
+T	Sách Chiến Sĩ-Né Tránh	Warrior Book: Evasion
+T	Sách Chiến Sĩ-Phá Giáp Kích	Warrior Book: Armor Break
+T	Sách Tu Chân-Thiên Sư Trận	Taoist Book: Celestial Master Array
+T	Trứng Hỏa Tinh Linh	Fire Spirit Egg
+T	Sách Chiến Sĩ-Phòng Thủ Phản Kích	Warrior Book: Guard Counter
+T	Sách Pháp Sư-Phá Long Trảm	Mage Book: Dragon Slayer Slash
+T	Sách Pháp Sư-Giải Ma Pháp	Mage Book: Dispel Magic
+T	Sách Tu Chân-Thổ Trận Thuật	Taoist Book: Earth Array Art
+T	Sách Hiền Giả-Bí Pháp-Cải Từ Hoàn Sinh	Sage Book: Arcane - Resurrection
+T	Sách Hiền Giả-Thánh Phách	Sage Book: Holy Soul
+T	Sách Pháp Sư-Pháp Sư Hộ Giáp	Mage Book: Mage Armor
+T	Bạch Dạ	White Night
+T	Sách Chiến Sĩ-Giỏi Vũ Khí Nặng	Warrior Book: Heavy Weapon Mastery
+T	Sách Tu Chân-Phá Vân Kiếm	Taoist Book: Cloud Piercer Sword
+T	Sách Pháp Sư-Liên Hoàn Điện	Mage Book: Chain Lightning
+T	Sách Tu Chân-Linh Phụ Thể	Taoist Book: Spirit Possession
+T	Sách Hiệp Khách-Đao Pháp Cơ Bản	Swordsman Book: Basic Blade Art
+T	Hộp Phục Sức Cấp 40	Lv 40 Accessory Chest
+T	Có thể nhận được phòng cụ Pháp Sư, Tu Chân thích hợp cấp 35-45. Có cơ hội nhận được trang bị sử thi.	Grants Mage or Taoist armor suitable for Lv 35-45. Chance to obtain Epic gear.
+T	Sách Hiền Giả-Ma Lực Bộc	Sage Book: Mana Burst
+T	Hộp Vũ Khí Nhẹ Cấp 40	Lv 40 Light Weapon Chest
+T	Kỳ Lân	Qilin
+T	Quà năm mới	New Year Gift
+T	Luyện Khí Thuật+7Cấp	Qi Refining+Lv 7
+T	Đá +4 Sức Mạnh	Gem +4 Strength
+T	Sách Tu Chân-Hỏa Luyện	Taoist Book: Fire Tempering
+T	Vảy Rồng	Dragon Scale
+T	Giáp Long Ngâm	Dragon Roar Armor
+T	Quần Long Ngâm	Dragon Roar Pants
+T	Sách Pháp Sư-Tiến Cấp Pháp Thuật	Mage Book: Advanced Magic
+T	Tàn Mảnh Phong	Wind Fragment
+T	Đến chỗ Chichen Ttza Hawker ghép thành Tử La Lan Cung	Combine at Chichen Itza Hawker to craft Violet Bow
+T	Cách suy nghĩ	Mindset
+T	Sách Hiệp Khách-Tiên Thiên Khí	Swordsman Book: Innate Qi
+T	Chiến thuật phản kích	Counter Tactics
+T	Sách Tu Chân-Du Long Pháp	Taoist Book: Wandering Dragon Art
+T	Sách Tu Chân-Thần Quy Nguyên	Taoist Book: Spirit Return
+T	Cung Phụng Hoàng	Phoenix Bow
+T	Sách Hiệp Khách-Thiên Địa Thế	Swordsman Book: Heaven & Earth Stance
+T	Sách Pháp Sư-Độc Vân Thuật	Mage Book: Poison Cloud
+T	Khủng Thú	Dire Beast
+T	Sách Pháp Sư-Hồi Ma Pháp	Mage Book: Mana Recovery
+T	Sách Hiệp Khách-Giáng Long	Swordsman Book: Dragon Subduing
+T	Sách Hiệp Khách-Độc Long Kiếm	Swordsman Book: Venom Dragon Sword
+T	Sách Hiệp Khách-Linh Tê Chỉ	Swordsman Book: Spirit Finger
+T	Sách Hiệp Khách-Thôi Tâm Chưởng	Swordsman Book: Heart-Shattering Palm
+T	Sách Hiệp Khách-Long Tượng Công	Swordsman Book: Dragon-Elephant Art
+T	Sách Pháp Sư-Lưu Tinh Bão	Mage Book: Meteor Storm
+T	Sách Hiền Giả-Bùa Ma Lực	Sage Book: Magic Talisman
+T	Sách Tu Chân-Ma Phụ Thể	Taoist Book: Demon Possession
+T	Sách Hiệp Khách-Phục Ma Đao	Swordsman Book: Demon-Subduing Blade
+T	Sách Pháp Sư-Nhiên Thiêu Thủ	Mage Book: Burning Hand
+T	Sách Pháp Sư-Ma Phi Đạn	Mage Book: Magic Missile
+T	Sách Chiến Sĩ-Điều Kiện Phản Xạ	Warrior Book: Reflex
+T	Sách Tu Chân-Thuật Trường Sinh	Taoist Book: Longevity Art
+T	Sách Pháp Sư-Thiểm Quang Thuật	Mage Book: Flash
+T	Sách Hiệp Khách-Nhất Dương Chỉ	Swordsman Book: One Yang Finger
+T	Sách Hiệp Khách-Cửu Dương Kiếm	Swordsman Book: Nine Yang Sword
+T	Sách Tu Chân-Điều Tức	Taoist Book: Breath Regulation
+T	Sách Tu Chân-Thần Tụ Khí	Taoist Book: Spirit Qi Gathering
+T	Sách Pháp Sư-Ma Pháp Hồi Lộ	Mage Book: Arcane Return
+T	Sách Chiến Sĩ-Giỏi Trùng Kích	Warrior Book: Charge Mastery
+T	Sách Tu Chân-Phong Linh Chú	Taoist Book: Wind Spirit Curse
+T	Sách Hiệp Khách-Vô Hình Kiếm	Swordsman Book: Formless Sword
+T	Thẻ Biến Hình Đăng Linh	Lamp Spirit Transform Card
+T	Nhận skill：Ước-Phòng Băng Hoại；Nhận thuộc tính：Pháp Giáp 5、Trí lực 30；Duy trì 45 phút	Gain skill: Pact - Decay Ward; Gain stats: Magic Def +5, Intelligence +30; Lasts 45 min
+T	Sách Pháp Sư-Thiểm Điện Thuật	Mage Book: Lightning Bolt
+T	Sách Tu Chân-Thiên Lôi Phá	Taoist Book: Heavenly Thunder Break
+T	Sách Hiệp Khách-Minh Thần Công	Swordsman Book: Bright Spirit Art
+T	Sách Hiệp Khách-Tiên Vô Công	Swordsman Book: Peerless Immortal Art
+T	Sách Pháp Sư-Ảo Ảnh Thuật	Mage Book: Illusion
+T	Sách Hiền Giả-Thần Trừng Giới	Sage Book: Divine Punishment
+T	Sách Tu Chân-Phong Trận Thuật	Taoist Book: Wind Array Art
+T	Sách Pháp Sư-Cấm Ngôn Thuật	Mage Book: Silence
+T	Sách Hiệp Khách-Kim Cang Thể	Swordsman Book: Vajra Body
+T	Sách Pháp Sư-Hoãn Mạn Thuật	Mage Book: Slow
+T	Sách Pháp Sư-Lệnh Chấn Nhiếp	Mage Book: Command of Awe
+T	Sách Chiến Sĩ-Kiện Tráng Thân	Warrior Book: Robust Body
+T	Sách Pháp Sư-Hộ Thuẫn Thuật	Mage Book: Magic Shield
+T	Sách Chiến Sĩ-Liên Kích	Warrior Book: Combo Strike
+T	Sách Chiến Sĩ-Tĩnh Chế Động	Warrior Book: Stillness Over Motion
+T	Sách Hiệp Khách-Thập Tự Kiếm	Swordsman Book: Cross Sword
+T	Sách Hiệp Khách-"Không Thiền"	Swordsman Book: "Void Zen"
+T	Sách Hiệp Khách-Hóa Công Pháp	Swordsman Book: Power-Dissolving Art
+T	Sách Tu Chân-Băng Tâm Quyết	Taoist Book: Ice Heart Mantra
+T	Sách Hiền Giả-Lực Trị Liệu	Sage Book: Healing Power
+T	Sách Hiền Giả-Thánh Lực	Sage Book: Holy Power
+T	Phù Ma Nhanh Nhẹn lv 1	Agility Enchant lv 1
+T	Cần Điểm Phù Ma 100 ，Phạm vi Phù ma Đầu，Ngực，Quần，Phù Ma thành công mất Đạo cụ	Requires 100 Enchant Pts. Slots: Head, Chest, Pants. Item consumed on success.
+T	Sách Hồng Nguyệt	Red Moon Book
+T	Lôi Tư cất giữ	Reese's Keepsake
+T	Hồng Nguyệt Vực+4Cấp	Red Moon Domain+Lv 4
+T	Nỏ Hoàng Hắc-Lăng Dực	Dusk Wing Crossbow
+T	Sách Tu Chân-Phá Ma Chú	Taoist Book: Demon-Breaking Curse
+T	Tiên Phong Thuật+3Cấp	Immortal Wind Art+Lv 3
+T	Găng Vong Ái	Lost Love Gloves
+T	Tiên Phong Thuật+4Cấp	Immortal Wind Art+Lv 4
+T	Sách Hiền Giả-Lôi Xung Kích	Sage Book: Thunder Impact
+T	Đai Vảy Rồng	Dragon Scale Belt
+T	Phù Ma Trí Lực lv 2	Intelligence Enchant lv 2
+T	Cần Điểm Phù Ma 200 ，Phạm vi Phù ma Đầu，Ngực，Quần，Phù Ma thành công mất Đạo cụ	Requires 200 Enchant Pts. Slots: Head, Chest, Pants. Item consumed on success.
+T	Đá +3 Trí Lực	Gem +3 Intelligence
+T	Sách Hiệp Khách-Thiên Ma Đao	Swordsman Book: Heavenly Demon Blade
+T	Phản Phong Bạo+4Cấp	Storm Reflection+Lv 4
+T	Hùng Miêu Thần Chưởng	Panda Divine Palm
+T	Xà Yêu	Snake Demon
+T	Tằng Vân Kích	Cloud-Cleaving Strike
+T	Sức sống long tộc	Dragonkin Vitality
+T	Bánh Trôi-Nhanh (Quá hạn hãy vứt bỏ)	Sweet Dumpling - Speed (Discard if expired)
+T	Ăn xong nhận được 24h hiệu ứng tăng thuộc tính. Chỉ tồn tại 1 loại hiệu ứng. Thời hạn tới 29-2.	Grants a 24h stat buff upon eating. Only 1 buff active at a time. Valid until 29-2.
+T	Phân giải trang bị dung luyện sẽ nhận được, dùng để hợp thành	Obtained by dismantling smelted gear; used for synthesis.
+T	Trứng Thiếu Nữ Ma Pháp	Magical Girl Egg
+T	Ma Lực	Magic Power
+T	Xích Thố	Red Hare
+T	Phiêu Miêu Linh	Phantom Cat Spirit
+T	Cào Điên Cuồng	Frenzied Claw
+T	Mèo đen đánh lén	Black Cat Ambush
+T	Đánh trên không	Aerial Strike
+T	Pháp Bào Lạc Nhật Hoàng Tuyền	Netherworld Sunset Robe
+T	Đánh Nhanh	Quick Strike
+T	Thẻ Biến Hình Bí Ngô Biến Dị	Mutant Pumpkin Transform Card
+T	Nhận thuộc tính：bỏ qua kháng trạng thái 100、bỏ qua động sát100，duy trì 45 phút	Gain stats: Ignore Status Res +100, Ignore Insight +100; Lasts 45 min
+T	Robert (Tiến hóa)	Robert (Evolved)
+T	Kinh Hồng	Startled Swan
+T	Đá +4 Trí Lực	Gem +4 Intelligence
+T	Hộ chủ (đâm)	Guard Master (Pierce)
+T	Sách Cường Hoá Bùa Nguyệt Hư	Moon Void Talisman Enhance Book
+T	Đạo Cụ Tiềm Lực Cường Hoá Bùa Nguyệt Hư	Item for enhancing Moon Void Talisman potential
+T	Găng◇Nước Mắt Nữ Thần	Gloves◇Goddess Tear
+T	Thích hợp trang bị /c00FF00Vật Lý/p	Suitable for /c00FF00Physical/p builds
+T	Đình Nộ+8Cấp	Calm Fury+Lv 8
+T	Giáp Long Lân Hùng	Dragon-Scale Bear Armor
+T	Luyện Thể Năng+10Cấp	Physique Training+Lv 10
+T	Hộ chủ (ma)	Guard Master (Magic)
+T	Phun lửa long tộc	Dragonkin Flame Breath
+T	Vòng Thiên Vương	Heavenly King Ring
+T	Thời Trang Nhân Mã (Tụ Linh Giai)	Sagittarius Fashion (Soul-Gathering)
+T	Hãy gọi ta là Hậu Nghệ	Call me Hou Yi
+T	Kích Chính Xác+13Cấp	Precise Strike+Lv 13
+T	Quần Lưu Tinh Tuế Nguyệt (Mạnh)	Meteor Years Pants (Strong)
+T	Trang bị của Thành Máy Móc, sức mạnh to lớn	Gear from Clockwork City, wielding immense power
+T	Chí Kết+6Cấp	Will Binding+Lv 6
+T	Tồn tại trong truyền thuyết	Exists in legend
+T	Chu Tước Phạn Thiên+21Cấp	Vermilion Bird Inferno+Lv 21
+T	Loạn Kiếm Phi Vũ+11Cấp	Flying Sword Flurry+Lv 11
+T	Chu Tước Phạn Thiên+22Cấp	Vermilion Bird Inferno+Lv 22
+T	Phi Tuyết	Flying Snow
+T	Băng Sương Giáp	Frost Armor
+T	Gầm Như Sấm	Thunderous Roar
+T	Hắc Miêu Kích	Black Cat Strike
+T	Tướng Xương	Skeleton General
+T	Giáp Vong Linh	Undead Armor
+T	Kim Cang Bất Hoại	Indestructible Vajra
+T	Thiên Sinh Mị Lực	Innate Charm
+T	Hộ Chủ (Chém)	Guard Master (Slash)
+T	Hộ Chủ (Đâm)	Guard Master (Pierce)
+T	Hộ Chủ (Ma Pháp)	Guard Master (Magic)
+T	Hộ Chủ  (Bùa)	Guard Master (Talisman)
+T	Quỷ Thần Bất Tử	Immortal Demon God
+T	拥有这个状态的角色，死亡后会复活并剩下1点生命。一场战斗只能生效一次。	A character with this status revives with 1 HP upon death. Triggers only once per battle.
+T	Quỷ Thần Hồi Sinh	Demon God Revival
+T	状态角色死亡后，在回合结束时满生命复活。一场战斗只能生效一次。决斗中死亡依然会战斗失败。	When a character with this status dies, they revive with full HP at turn end. Triggers once per battle. Dying in a duel still counts as defeat.
+T	Da Chống Lạnh	Frostproof Hide
+T	Quỷ Thần Hoàn Hồn	Demon God Resurrection
+T	Hộ Chủ (Chém)(Lv 1)	Guard Master (Slash)(Lv 1)
+T	Hộ Chủ (Ma Pháp)(Lv 1)	Guard Master (Magic)(Lv 1)
+T	Hộ Chủ  (Bùa)(Lv 1)	Guard Master (Talisman)(Lv 1)
+T	Da Chống Lạnh(Lv 1)	Frostproof Hide(Lv 1)
+T	Quỷ Thần Hoàn Hồn(Lv 1)	Demon God Resurrection(Lv 1)
+T	Quỷ Thần Bất Tử(Lv 1)	Immortal Demon God(Lv 1)
+T	Quỷ Thần Hồi Sinh(Lv 1)	Demon God Revival(Lv 1)
+T	Hàn Lãnh Đột Kích	Chilling Ambush
+T	Tử Vong Ngưng Thị	Death Gaze
+T	Băng Sương Giáp(Lv 1)	Frost Armor(Lv 1)
+T	Hàn Lãnh Đột Kích(Lv 1)	Chilling Ambush(Lv 1)
+T	Tử Vong Ngưng Thị(Lv 1)	Death Gaze(Lv 1)
+T	Hùng Miêu Thần Chưởng(Lv 1)	Panda Divine Palm(Lv 1)
+T	/cffff00Lĩnh Hội-Cách Tư Duy/p (Lv 1)    Passive\n/c00ff00Max MP+2%/p     /c00ff00Magic Hit+10/p\n/c00ff00Hit+10/p               \nChance to learn new skill and upgrade old skill upon leveling up.\n	/cffff00Comprehension - Mindset/p (Lv 1)    Passive\n/c00ff00Max MP+2%/p     /c00ff00Magic Hit+10/p\n/c00ff00Hit+10/p               \nChance to learn new skill and upgrade old skill upon leveling up.\n
+T	Bạch Ấu Long	Baby White Dragon
+T	Ấu Long	Baby Dragon
+T	Xe Tuần Lộc	Reindeer Sleigh
+T	Xe Tuần Lộc Mỹ Lệ	Splendid Reindeer Sleigh
+T	Hợp thành từ Xe Tuần Lộc	Fused from Reindeer Sleigh
+T	Bạch Hổ Thú	White Tiger Beast
+T	Kinh Ngao Vương	Dread Mastiff King
+T	Hắc Hổ	Black Tiger
+T	Rồng Cực Địa	Polar Dragon
+T	Vua Bách Thú	King of Beasts
+T	Bạch Long Vương	White Dragon King
+T	Sư Thứu	Griffin
+T	Bích Huyết Kiếm	Jade Blood Sword
+T	Bích Huyết Kiếm-Phá Thiên	Jade Blood Sword - Skybreaker
+T	Long Kỵ	Dragon Rider
+T	Thiết Ma Tượng	Iron Golem
+T	Đồ Vương Giả	King's Gear
