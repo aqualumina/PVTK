@@ -3857,7 +3857,7 @@ T	Thời gian Quốc Chiến đã hết	Nation War time expired
 T	Thời gian bày hàng không bán được vật phẩm!	No items sold during vending time!
 T	Thời gian di động đã hết, game sẽ tự động giúp mi di chuyển!	Move time expired, auto-moving now!
 T	Thời gian hoạt động, lv đạt 15, 25, 35,45 có thể nhận thưởng	During event, reach Lv 15, 25, 35, 45 to claim rewards.
-T	Thời gian hoạt động, lv đạt 15, 25, 35,45 có thể nhận thưởng\n1203、1204、1205、1206	During event, reach Lv 15, 25, 35, 45 to claim rewards\n1203, 1204, 1205, 1206
+T	Thời gian hoạt động, lv đạt 15, 25, 35,45 có thể nhận thưởng\n1203、1204、1205、1206	During event, reach Lv 15, 25, 35, 45 to claim rewards:\n1203, 1204, 1205, 1206
 T	Thời gian hoạt động, lv đạt 15, 25, 35,45 có thể nhận thưởng\n1203、1204、1205、1206\n	During event, reach Lv 15, 25, 35, 45 to claim rewards\n1203, 1204, 1205, 1206\n
 T	Thời gian hoạt động, lv đạt 15, 25, 35,45 có thể nhận thưởng 	During event, reach Lv 15, 25, 35, 45 to claim rewards 
 T	Thời gian mở đấu trường hôm nay đã kết thúc; mọi người chơi có thể tham gia vào ngày mai.\nTích điểm đấu trường nhận được có thể tới tiệm đổi phần thưởng.\nĐấu trường lần này nhận được /cFFFF00%U điểm!/p	Today's Arena event has ended; all players may participate tomorrow.\nArena points can be exchanged in the shop for rewards.\nEarned /cFFFF00%U pts!/p this Arena
@@ -5660,7 +5660,6 @@ T	Thuốc Nhanh Nhẹn (3 Giờ)	Agility Potion (3 Hours)
 T	Thuốc Thể Lực (3 Giờ)	Stamina Potion (3 Hours)
 T	Thuốc Trí Lực (3 Giờ)	Intellect Potion (3 Hours)
 T	Thuốc Trị Liệu Siêu Cấp	Super Healing Potion
-T	Thời gian hoạt động, lv đạt 15, 25, 35,45 có thể nhận thưởng\n1203、1204、1205、1206	During event, reach Lv 15, 25, 35, 45 to claim rewards:\n1203, 1204, 1205, 1206
 T	Tinh hoa ma lực có được sau khi phân giải trang bị.	Magic essence obtained after disassembling equipment.
 T	Trong hộp chứa 50 cuộn giám định cao cấp khóa, sử dụng có thể giám định được trang bị cao cấp.	Contains 50 Locked Advanced Appraise Scrolls used to appraise high-tier equipment.
 T	Trong hộp có 50 Khóa Vạn Năng Chưa Cố Định	Contains 50 Unbound Skeleton Keys.
@@ -15972,3 +15971,253 @@ T	Ủng Mãng Xà	Python Boots
 T	Ủng Phong Bạo	Storm Boots
 T	Ủng Thiên Lam x 1	Azure Boots x 1
 T	Ủng Xi Vương	Chi King Boots
+T	拥有这个状态时，死亡后会复活并剩下1点生命。一场战斗只能生效一次。	While in this state, you revive upon death with 1 HP remaining. Triggers only once per battle.
+T	/cffff00Immortal Soul/p (Lv 1)    Auto\nSelf    Blessing\n/c00ff00HP Regen per turn+200\n/p/c00ff00MP Drain per turn+200\n/p/c00ff00HP+200,Undying Spirit\n/pLasts 2 rounds\nSkill consumed:  300 MP\n拥有这个状态时，死亡后会复活并剩下1点生命。一场战斗只能生效一次。\n	/cffff00Immortal Soul/p (Lv 1)    Auto\nSelf    Blessing\n/c00ff00HP Regen per turn+200\n/p/c00ff00MP Drain per turn+200\n/p/c00ff00HP+200,Undying Spirit\n/pLasts 2 rounds\nSkill consumed:  300 MP\nWhile in this state, you revive upon death with 1 HP remaining. Triggers only once per battle.\n
+T	宠物进化	Pet Evolution
+T	vũ khí cổ xưa	Ancient Weaponry
+T	Bùa Ma Tộc(1 ngày)	Demon Clan Charm (1 Day)
+T	Dược Quả	Medicinal Fruit
+T	Chứng Nhận Anh Hùng	Hero Certificate
+T	Bằng chứng hạ Đánh bại Kị Sĩ Chết.	Proof of defeating the Death Knight.
+T	Linh Hồn Kết Tinh	Soul Crystal
+T	Linh Hồn Kết Tinh của Pháp Sư Xương, khóa nhiều linh hồn.	Soul Crystal of the Skeleton Mage, sealing many souls.
+T	Chí Kết	Will Binding
+T	Áo Choàng Băng Tuyết	Ice and Snow Cloak
+T	Hộ Vai Lưu Ảnh	Shadow Flow Spaulders
+T	Đai Hoàng Kim	Golden Belt
+T	Phong Tấn Tiệp+10Cấp	Wind Agility +10 Lv
+T	Quần Anh Hùng Cổ	Ancient Hero Greaves
+T	Huyền Vũ Giáp（Cấp 1）	Black Tortoise Armor (Lv 1)
+T	Huyền Vũ Giáp（Cấp 1） 	Black Tortoise Armor (Lv 1) 
+T	Sứ Giả Ánh Sáng·Tử La Lan	Light Envoy - Violet
+T	Xích Luyện Chưởng+8Cấp	Crimson Refinement Palm +8 Lv
+T	Ánh mắt đoạt mệnh	Deadly Gaze
+T	Thủy Linh Chú+9Cấp	Water Spirit Curse +9 Lv
+T	Hỏa Luyện+6Cấp	Fire Mastery +6 Lv
+T	Phù Ma Trí Lực lv 3	Intelligence Enchant lv 3
+T	Cần Điểm Phù Ma 300 ，Phạm vi Phù Ma Hài，Tay，Vai，Đai，Phù Ma thành công mất Đạo cụ	Requires 300 Enchant Points. Applicable to: Shoes, Gloves, Spaulders, Belt. Item is consumed upon successful enchant.
+T	Giỏi Quân Phòng+17Cấp	Military Defense Mastery +17 Lv
+T	Hạ sát lần cuối sẽ nhận được	Obtained from the final killing blow
+T	Đá Ma Lực Hợp Thành	Mana Stone Synthesis
+T	Đá Ma Lực Hợp Thành có thể thất bại	Mana Stone Synthesis may fail
+T	Lễ bao ngày Nhà Giáo	Teachers' Day Gift Pack
+T	Vé Tiến Cấp Cường Hóa (khóa) 	Enhance Star Upgrade Ticket (Bound)
+T	Ngựa Hắc Ma (1 ngày)	Black Demon Horse (1 Day)
+T	Ngựa Hắc Ma (1 ngày) x 1	Black Demon Horse (1 Day) x 1
+T	Bí Đỏ Nổ Đáng Sợ 	Terrifying Bomb Pumpkin 
+T	Găng Ma Kính	Magic Mirror Gloves
+T	Găng Ma Kính x 1	Magic Mirror Gloves x 1
+T	/i00014/cffa500Găng Ma Kính/p x 1\n	/i00014/cffa500Magic Mirror Gloves/p x 1\n
+T	/i00014/cffa500Găng Ma Kính/p x 1  /i020205000\n/cb0a67a☆  (Star Up Locked)\n/pUnlocked Appraisable    Gloves    /cffa500Epic/p\n/c00ff00Max HP+235/p           /c00ff00\nHP Regen per turn+20\n/p/cb0a67aUnidentified Stat /p  /cb0a67aUnidentified Stat /p\nArmor:   Slash 325  Pierce 239  MP 57\nRequirement: /cff0000Lv 25/p  25 Strength  8 Constitution\nDurability: 190/190\nEquipment suitable for /c00FF00Warriors/p\n	/i00014/cffa500Magic Mirror Gloves/p x 1  /i020205000\n/cb0a67a☆  (Star Up Locked)\n/pUnlocked Appraisable    Gloves    /cffa500Epic/p\n/c00ff00Max HP+235/p           /c00ff00\nHP Regen per turn+20\n/p/cb0a67aUnidentified Stat /p  /cb0a67aUnidentified Stat /p\nArmor:   Slash 325  Pierce 239  MP 57\nRequirement: /cff0000Lv 25/p  25 Strength  8 Constitution\nDurability: 190/190\nEquipment suitable for /c00FF00Warriors/p\n
+T	/i00014/cffa500Găng Ma Kính/p x 1  /i020205000\n/cb0a67a☆  (Star Up Locked)\n/pUnlocked Appraisable    Gloves    /cffa500Epic/p\n/c00ff00Max HP+235/p           /c00ff00\nHP Regen per turn+20\n/p/cb0a67aUnidentified Stat /p  /cb0a67aUnidentified Stat /p\nArmor:   Slash 325  Pierce 239  MP 57\nRequirement: /cff0000Lv 25/p  25 Strength  8 Constitution\nDurability: 190/190\nEquipment suitable for /c00FF00Warriors/p\n/cffff00Set effect: /p\n/cb0a67a6 pcs: Status Resist+40/p/cb0a67a/p\n/cb0a67a7 pcs: DMG Reduction+30/p/cb0a67a/p	/i00014/cffa500Magic Mirror Gloves/p x 1  /i020205000\n/cb0a67a☆  (Star Up Locked)\n/pUnlocked Appraisable    Gloves    /cffa500Epic/p\n/c00ff00Max HP+235/p           /c00ff00\nHP Regen per turn+20\n/p/cb0a67aUnidentified Stat /p  /cb0a67aUnidentified Stat /p\nArmor:   Slash 325  Pierce 239  MP 57\nRequirement: /cff0000Lv 25/p  25 Strength  8 Constitution\nDurability: 190/190\nEquipment suitable for /c00FF00Warriors/p\n/cffff00Set effect: /p\n/cb0a67a6 pcs: Status Resist+40/p/cb0a67a/p\n/cb0a67a7 pcs: DMG Reduction+30/p/cb0a67a/p
+T	Đồ Thánh Giả (2 ngày)	Holy Saint Gear (2 Days)
+T	Đồ Thánh Giả (2 ngày) x 1	Holy Saint Gear (2 Days) x 1
+T	/i00111/ce5e5e5Đồ Thánh Giả (2 ngày)/p x 1\n	/i00111/ce5e5e5Holy Saint Gear (2 Days)/p x 1\n
+T	/i00111/ce5e5e5Đồ Thánh Giả (2 ngày)/p x 1  /i020205000\nAuto-lock    Fashion    /ce5e5e5Common/p\n/c00ff00Combat EXP 1.3x(Lock)\n/p/c00ff00Auto-restore HP and MP after battle10%(Lock)\n/pRequirement: Lv 1 \nDurability: 130/130\n/c00ff00Duration: 2 days/p    \n	/i00111/ce5e5e5Holy Saint Gear (2 Days)/p x 1  /i020205000\nAuto-lock    Fashion    /ce5e5e5Common/p\n/c00ff00Combat EXP 1.3x(Lock)\n/p/c00ff00Auto-restore HP and MP after battle10%(Lock)\n/pRequirement: Lv 1 \nDurability: 130/130\n/c00ff00Duration: 2 days/p    \n
+T	Thánh Vực	Holy Domain
+T	Sự kiện Vấn Đáp	Quiz Event
+T	Chúc Phúc của Băng Ca	Brother Bing's Blessing
+T	Băng Ca	Brother Bing
+T	Anh Đông	Brother Dong
+T	Đối thoại với Anh Đông	Talk to Brother Dong
+T	Sổ của Tam Thạch hả! Không có ở chỗ tôi, bạn đi hỏi Zhenhong xem sao	Tam Thach's Handbook? I don't have it, go ask Zhenhong.
+T	Mỉm cười trong mộng	Smile in a Dream
+T	Quái Rương	Mimic Chest
+T	Lò Luyện	Furnace
+T	Chú Thích Lò Luyện	Furnace Notes
+T	LV 65 Trở Lên Mới Có Thể Vào Lò Luyện	Lv 65 or above required to enter the Furnace
+T	Quest </cffff00Chú Thích Lò Luyện/p> requirements not met.\nLV 65 Trở Lên Mới Có Thể Vào Lò Luyện	Quest </cffff00Furnace Notes/p> requirements not met.\nLv 65 or above required to enter the Furnace
+T	Hướng Dẫn Luyện Chế	Refining Guide
+T	Cấp 65 trở lên mới có thể luyện chế	Lv 65 or above required for refining
+T	Quest </cffff00Hướng Dẫn Luyện Chế/p> requirements not met.\nCấp 65 trở lên mới có thể luyện chế	Quest </cffff00Refining Guide/p> requirements not met.\nLv 65 or above required for refining
+T	luyện chế	Refining
+T	Chào	Hello
+T	Xin Chào, Bạn Có Thể Chế Tạo Item Tại Đây, Còn Có Cơ Hội Mở Ra Đại Sư, Các Đại Sư Này Đều Có Những Tác Dụng Khác Nhau. Sau Khi Mở Đại Sư Thì Duy Trì Trong 24 Tiếng, những Item Chế Tạo Ra Sẽ Có Biến Đổi, Nếu Item Tạo Ra Không Hợp Với Yêu Cầu Của Bạn Thì Có Thể Phân Giải Chúng Để Lấy Ma Tinh, Ma Tinh Dùng Để Hợp Thành Trang Bị	Hello! You can craft items here and may unlock Masters with different effects. Unlocked Masters last 24 hours, and crafted items may mutate. If a crafted item doesn't meet your needs, you can salvage it for Demon Crystals to synthesize equipment.
+T	Chào! Lò luyện có thể luyện chế vật phẩm, trong  đây có khả năng mở ngẫu nhiên đại sư, mỗi đại sư có tác dụng khác nhau, cũng có thể chủ động mở. Sau khi mở đại sư, sẽ bảo lưu 24 giờ. Luyện chế có thể phát sinh biến hóa, nếu chế được vật phẩm không đạt yêu cầu có thể phân giải để nhận Ma Tinh, dùng để hợp thành trang bị	Hello! The Furnace can refine items and may randomly unlock a Master, each with different effects, or you can unlock one manually. Once unlocked, a Master lasts 24 hours. Refining may cause mutations; if the crafted item does not meet your needs, salvage it for Demon Crystals to synthesize equipment.
+T	Ở chỗ ta có thể mua phòng cụ và vũ khí	You can buy armor and weapons from me.
+T	Đây là Sở G.Dịch! Muốn  mua bán vật phẩm hãy tới xem!	This is the Exchange! Come take a look if you want to buy or sell items!
+T	Mi đã liên tiếp đăng nhập 3 ngày, nhận thưởng:	You have logged in for 3 consecutive days, reward:
+T	tết nhận thưởng;	Holiday reward;
+T	Câu chúc của nhiều người: /c00ff00Chúc mừng phát tài/p! Nhưng sao mới phát tài?? Không ai có thể giải thích. Ta cho mi /c00ff00không làm có ăn/p. Cách không dùng cách, chính là cách tốt nhất!/f14	Many people wish: /c00ff00Wishing you wealth and prosperity/p! But how do you actually get rich?? No one can explain. I'll give you /c00ff00gain without toil/p. The way of no way is the best way!/f14
+T	Câu chúc của nhiều người: /c00ff00Chúc mừng phát tài/p! Nhưng sao mới phát tài?? Không ai có thể giải thích. Ta cho mi /c00ff00không làm có ăn/p. Cách không dùng cách, chính là cách tốt nhất!/f14 	Many people wish: /c00ff00Wishing you wealth and prosperity/p! But how do you actually get rich?? No one can explain. I'll give you /c00ff00gain without toil/p. The way of no way is the best way!/f14 
+T	Cấp 40 trở lên mới có thể tham gia nhiệm vụ này	Lv 40 or above required to take this quest
+T	Bảo rương trước mắt rất đẹp, mi mở nó ra, ngay lập tức máu toàn thân mi như đông lại	The treasure chest before you looks gorgeous. As you open it, your blood instantly runs cold.
+T	/f05 tôn quý, chào mừng tới yến hội. Mi không biết tên yến hội? Không sao đâu. /f03 Tên của ta? Được rồi. Không  nói cũng không sao. Hãy tận hưởng thời khắc này đi. Nào, nhìn thấy bảo rương trên cầu không? Trong đó có nhiều đồ lắm... Tới mở ra.!	/f05 Esteemed guest, welcome to the banquet. You don't know the name of the banquet? That's fine. /f03 My name? Alright, no need to say. Just enjoy this moment. Now, see that treasure chest on the bridge? There's plenty of loot inside... Go open it!
+T	/f05 tôn quý, chào mừng tới yến hội. Mi không biết tên yến hội? Không sao đâu. /f03 Tên của ta? Được rồi. Không  nói cũng không sao. Hãy tận hưởng thời khắc này đi. Nào, nhìn thấy bảo rương trên cầu không? Trong đó có nhiều đồ lắm... Tới mở ra.!\n\n	/f05 Esteemed guest, welcome to the banquet. You don't know the name of the banquet? That's fine. /f03 My name? Alright, no need to say. Just enjoy this moment. Now, see that treasure chest on the bridge? There's plenty of loot inside... Go open it!\n\n
+T	/c00FF00Cấp quái của bản đồ này là LV18/p. Tộc Đào Mộ mở Mộ Hán Vương, Cổ Thi trùng sinh…\n/cFFFF00(Teleport Stone required)/p	/c00FF00Monster level on this map is Lv 18/p. The Tomb Raider Clan opened Han King's Tomb, and Ancient Corpses have risen...\n/cFFFF00(Teleport Stone required)/p
+T	Cấp quái của bản đồ này là LV18	Monster level on this map is Lv 18
+T	Tới sơn động núi Phong Nha, tìm Tầm Bảo Tạp Lợi nói chuyện	Go to Phong Nha Mountain Cave and talk to Treasure Hunter Ka Li
+T	Gần núi Phong Nha có 1 sơn động, trong có bảo vậy, nếu mi đồng ý, ta sẽ đưa mi tới, khi nhận nhiệm vụ sẽ trực tiếp dịch chuyển	Near Phong Nha Mountain there is a cave with treasure inside. If you agree, I will take you there - accepting the quest teleports you directly.
+T	Gần núi Phong Nha có 1 sơn động, trong có bảo vậy, nếu mi đồng ý, ta sẽ đưa mi tới, khi nhận nhiệm vụ sẽ trực tiếp dịch chuyển\n\n	Near Phong Nha Mountain there is a cave with treasure inside. If you agree, I will take you there - accepting the quest teleports you directly.\n\n
+T	Điện Đón Khách	Reception Hall
+T	Quảng Trường Thần Kiếm	Divine Sword Plaza
+T	Nghiêm Nhân Anh	Yan Renying
+T	Lí Văn Diễn	Li Wenyan
+T	Hàn Tùng	Han Song
+T	Mộng Long	Meng Long
+T	Nghiêm Phong	Yan Feng
+T	Lệ Sa	Li Sa
+T	Ma Thương Binh	Demonic Spearman
+T	Ma Thương Binh 	Demonic Spearman 
+T	Ma Đao Binh	Demonic Blade Soldier
+T	Ma Đao Binh 	Demonic Blade Soldier 
+T	Ma Tu Chân Giả	Demonic Cultivator
+T	Ma Tu Chân Giả 	Demonic Cultivator 
+T	Xạ Binh Ma Giáo	Demonic Archer
+T	Cung Tiễn Thủ Tập Kích	Raider Archer
+T	Ma Giáo Giáo Chúng	Besieging Demon Cultist
+T	Tà Linh Giáo Đồ	Evil Spirit Cultist
+T	Ma Đồ Phu	Demonic Butcher
+T	Ma Đồ Phu 	Demonic Butcher 
+T	Ma Tam Hùng	Three Demonic Heroes
+T	Ma Tam Hùng 	Three Demonic Heroes 
+T	Thiên Lôi Trận	Heavenly Thunder Array
+T	Báo Đốm ma hóa	Corrupted Leopard
+T	Bạch Nhật Tử	Bai Rizi
+T	Bạch Nhật Tử 	Bai Rizi 
+T	Hạ Bạch Nhật Tử	Defeat Bai Rizi
+T	Thần Long	Divine Dragon
+T	phía bắc	north
+T	Phía tây nam	Southwest
+T	Ma Kiếm Khách	Demonic Swordsman
+T	Ma Kiếm Khách 	Demonic Swordsman 
+T	Ngô Dụng	Wu Yong
+T	Ngô Dụng 	Wu Yong 
+T	Ngô Tinh	Wu Xing
+T	Ngô Tinh 	Wu Xing 
+T	Tới Tháp Trấn Yêu	Go to Demon Subduing Pagoda
+T	Đi tiếp	Continue
+T	Tiếp tục nói chuyện	Continue Talking
+T	nơi khởi  nguồn	Origin
+T	Đánh bại sát nhân vương	Defeat Murder King
+T	người thần chọn	the Chosen One
+T	Phần thưởng nhiệm vụ (Rừng Tinh Linh Sơ Cấp)	Quest Reward (Novice Elf Forest)
+T	Phần thưởng nhiệm vụ (Núi Nguyệt Nha sơ cấp)	Quest Reward (Novice Crescent Mountain)
+T	Sau khi kích hoạt quốc gia mới có thể chiêu mộ và xuất hiện trong danh sách quốc gia.\nKích hoạt yêu cầu: 200 Vàng	Once the nation is activated, you can recruit members and appear in the nation list.\nActivation requirement: 200 Gold
+T	Sau khi kích hoạt quốc gia mới có thể chiêu mộ và xuất hiện trong danh sách quốc gia.	Once the nation is activated, you can recruit members and appear in the nation list.
+T	Kích hoạt yêu cầu: 200 Vàng	Activation requirement: 200 Gold
+T	Mi còn /cffff009 điểm thuộc tính/p chưa phân phối! Đi 9em không?	You still have /cffff009 attribute points/p unallocated! Go check now?
+T	Đây chẳng phải /c00FF00Raclette/p sao?	Isn't this /c00FF00Raclette/p?
+T	Tử Yên đang dẫn mi tới đại hội võ lâm, bỗng 2 mũi tên bay về phía mi và Tử Yên! /f10Tiêu diệt đám/cff0000Cung Tiễn Thủ Tập Kích/p tấn công mi, tìm hiểu chúng muốn gì!	Zi Yan is leading you to the martial arts tournament when 2 arrows fly toward you and Zi Yan! /f10Defeat the /cff0000Raider Archers/p attacking you and find out what they want!
+T	Tử Yên đang dẫn mi tới đại hội võ lâm, bỗng 2 mũi tên bay về phía mi và Tử Yên! /f10Tiêu diệt đám/cff0000Cung Tiễn Thủ Tập Kích/p tấn công mi, tìm hiểu chúng muốn gì!\n\n/cffff00Objective: /pDemolish/cffff00Raider Archer/p/cff00000/4/p\n/cffff00Reward:/pExp 300  Silver400  \n/cffff00Selectable Items:/p\n/i00231/ce5e5e5Ping Zong Armor/p    	Zi Yan is leading you to the martial arts tournament when 2 arrows fly toward you and Zi Yan! /f10Defeat the /cff0000Raider Archers/p attacking you and find out what they want!\n\n/cffff00Objective: /pDefeat /cffff00Raider Archer/p /cff00000/4/p\n/cffff00Reward:/pExp 300  Silver400  \n/cffff00Selectable Items:/p\n/i00231/ce5e5e5Ping Zong Armor/p    
+T	Đây chính là đám người Ma Giáo! Chúng dám tới đây sao?	These are people from the Demon Cult! How dare they come here?
+T	Bảo vệ /c00FF00Tử Yên/p tiểu thư, giải quyết đám /cff0000Cung Tiễn Thủ Tập Kích/p!\n/cffff00Objective: /pDemolish/cffff00Raider Archer/p/cff00000/4/p\nUse auto-pathfinding?	Protect Lady /c00FF00Zi Yan/p and defeat the /cff0000Raider Archers/p!\n/cffff00Objective: /pDefeat /cffff00Raider Archer/p /cff00000/4/p\nUse auto-pathfinding?
+T	Bảo vệ /c00FF00Tử Yên/p tiểu thư, giải quyết đám /cff0000Cung Tiễn Thủ Tập Kích/p!	Protect Lady /c00FF00Zi Yan/p and defeat the /cff0000Raider Archers/p!
+T	/c00ff00Hàn Tùng/p là đệ tử mới nhập Thục Sơn, hiện đang bị /cFF0000Ma Giáo Giáo Chúng/p bao vây, mau đi giúp y.	/c00ff00Han Song/p is a newly joined Mount Shu disciple currently surrounded by /cFF0000Besieging Demon Cultists/p. Hurry and help him.
+T	/c00ff00Hàn Tùng/p là đệ tử mới nhập Thục Sơn, hiện đang bị /cFF0000Ma Giáo Giáo Chúng/p bao vây, mau đi giúp y.\n\n/cffff00Objective: /pDemolish/cffff00Besieging Demon Cultist/p/cff00000/8/p\n/cffff00Reward:/pExp 1000  Silver1000  \n/cffff00Selectable Items:/p\n/i00211/ce5e5e5Ping Zong Helm/p    	/c00ff00Han Song/p is a newly joined Mount Shu disciple currently surrounded by /cFF0000Besieging Demon Cultists/p. Hurry and help him.\n\n/cffff00Objective: /pDefeat /cffff00Besieging Demon Cultist/p /cff00000/8/p\n/cffff00Reward:/pExp 1000  Silver1000  \n/cffff00Selectable Items:/p\n/i00211/ce5e5e5Ping Zong Helm/p    
+T	Giúp /c00ff00Hàn Tùng/p tiêu diệt /cFF0000Ma Giáo Giáo Chúng/p.\n/cffff00Objective: /pDemolish/cffff00Besieging Demon Cultist/p/cff00000/8/p\nUse auto-pathfinding?	Help /c00ff00Han Song/p defeat the /cFF0000Besieging Demon Cultists/p.\n/cffff00Objective: /pDefeat /cffff00Besieging Demon Cultist/p /cff00000/8/p\nUse auto-pathfinding?
+T	Giúp /c00ff00Hàn Tùng/p tiêu diệt /cFF0000Ma Giáo Giáo Chúng/p.	Help /c00ff00Han Song/p defeat the /cFF0000Besieging Demon Cultists/p.
+T	Giúp /c00ff00Nghiêm Nhân Anh/p hạ /cff0000Ma Thương Binh/p xung quanh y.	Help /c00ff00Yan Renying/p defeat the /cff0000Demonic Spearmen/p around him.
+T	Giúp /c00ff00Lí Văn Diễn/p hạ /cff0000Ma Đao Binh/p xung quanh y.	Help /c00ff00Li Wenyan/p defeat the /cff0000Demonic Blade Soldiers/p around him.
+T	/c00ff00Lí Văn Diễn/p bị /cff0000Ma Đao Binh/p tấn công, hãy giúp y.	/c00ff00Li Wenyan/p is under attack by /cff0000Demonic Blade Soldiers/p. Help him.
+T	Tử Yên: Vị này là đại sư huynh của chúng ta, /c00ff00Mộng Long/p.	Zi Yan: This is our eldest senior brother, /c00ff00Meng Long/p.
+T	Hạ /cff0000Xạ Binh Ma Giáo/p và /cff0000Ma Tu Chân Giả/p ở phía đông trên cầu đá.	Defeat the /cff0000Demonic Archers/p and /cff0000Demonic Cultivators/p on the stone bridge to the east.
+T	Đám người đó đã chặn phía đông cầu đá rồi, chúng ta hãy mở đường, để các hiệp sĩ lên.	They have blocked the east side of the stone bridge. Let's clear the way so the warriors can advance.
+T	Đám người đó đã chặn phía đông cầu đá rồi, chúng ta hãy mở đường, để các hiệp sĩ lên.\n\n/cffff00Objective: /pDemolish/cffff00Demonic Archer/p/cff00000/10/p\nDemolish/cffff00Ma Tu Chân Giả/p/cff00000/10/p\n/cffff00Reward:/pExp 1000  Silver1000  \n/cffff00Selectable Items:/p\n/i00022/c4bf842Snow-Calm Spaulders/p    	They have blocked the east side of the stone bridge. Let's clear the way so the warriors can advance.\n\n/cffff00Objective: /pDefeat /cffff00Demonic Archer/p /cff00000/10/p\nDefeat /cffff00Demonic Cultivator/p /cff00000/10/p\n/cffff00Reward:/pExp 1000  Silver1000  \n/cffff00Selectable Items:/p\n/i00022/c4bf842Snow-Calm Spaulders/p    
+T	Demolish/cffff00Demonic Archer/p/cff00000/10/p\nDemolish/cffff00Ma Tu Chân Giả/p/cff00000/10/p	Defeat /cffff00Demonic Archer/p /cff00000/10/p\nDefeat /cffff00Demonic Cultivator/p /cff00000/10/p
+T	Demolish/cffff00Demonic Archer/p/cff000010/10/p\nDemolish/cffff00Ma Tu Chân Giả/p/cff000010/10/p	Defeat /cffff00Demonic Archer/p /cff000010/10/p\nDefeat /cffff00Demonic Cultivator/p /cff000010/10/p
+T	/f13Hử? Mi là ai, dám cản đại sự của /cff0000Ma Giáo/p ta?	/f13Huh? Who are you to dare obstruct the grand plan of our /cff0000Demon Cult/p?
+T	/f13Hử? Mi là ai, dám cản đại sự của /cff0000Ma Giáo/p ta?\n/cffff00Done: /pDemolish/cffff00Demonic Archer/p/cff000010/10/p\nDemolish/cffff00Ma Tu Chân Giả/p/cff000010/10/p\n/cffff00Reward:/pExp 1000  Silver1000  \n	/f13Huh? Who are you to dare obstruct the grand plan of our /cff0000Demon Cult/p?\n/cffff00Done: /pDefeat /cffff00Demonic Archer/p /cff000010/10/p\nDefeat /cffff00Demonic Cultivator/p /cff000010/10/p\n/cffff00Reward:/pExp 1000  Silver1000  \n
+T	Diệt /cff0000Ma Đao Binh/p quanh thiên lôi thần kiếm.	Defeat the /cff0000Demonic Blade Soldiers/p around the Heavenly Thunder Divine Sword.
+T	Trung tâm kích hoạt Thiên Lôi Thần Kiếm Trận bị /cff0000Ma Giáo/p chiếm lĩnh, sao chúng biết trung tâm nằm ở đó, chắc có gian tế. Nếu biết được ta sẽ không tha cho y! Hiện việc quan trọng là tiêu diệt những kẻ địch quanh thần kiếm để khởi động /c00ff00Thiên Lôi Trận/p!	The activation core of the Heavenly Thunder Divine Sword Array has been seized by the /cff0000Demon Cult/p. How did they know where it was? There must be a spy! If I find them, I won't spare them! For now, defeat the enemies around the divine sword to activate the /c00ff00Heavenly Thunder Array/p!
+T	Trung tâm kích hoạt Thiên Lôi Thần Kiếm Trận bị /cff0000Ma Giáo/p chiếm lĩnh, sao chúng biết trung tâm nằm ở đó, chắc có gian tế. Nếu biết được ta sẽ không tha cho y! Hiện việc quan trọng là tiêu diệt những kẻ địch quanh thần kiếm để khởi động /c00ff00Thiên Lôi Trận/p!\n\n/cffff00Objective: /pDemolish/cffff00Demonic Bladesman/p/cff00000/15/p\n/cffff00Reward:/pExp 2000  Silver2000  \n/i00141/ce5e5e5Pearwood Staff/p    	The activation core of the Heavenly Thunder Divine Sword Array has been seized by the /cff0000Demon Cult/p. How did they know where it was? There must be a spy! If I find them, I won't spare them! For now, defeat the enemies around the divine sword to activate the /c00ff00Heavenly Thunder Array/p!\n\n/cffff00Objective: /pDefeat /cffff00Demonic Bladesman/p /cff00000/15/p\n/cffff00Reward:/pExp 2000  Silver2000  \n/i00141/ce5e5e5Pearwood Staff/p    
+T	Muốn khởi động trung tâm thiên lôi, còn lâu!	Want to activate the Heavenly Thunder core? Not a chance!
+T	Muốn khởi động trung tâm thiên lôi, còn lâu!\n/cffff00Done: /pDemolish/cffff00Demonic Bladesman/p/cff000015/15/p\n/cffff00Reward:/pExp 2000  Silver2000  \n/i00141/ce5e5e5Pearwood Staff/p    	Want to activate the Heavenly Thunder core? Not a chance!\n/cffff00Done: /pDefeat /cffff00Demonic Bladesman/p /cff000015/15/p\n/cffff00Reward:/pExp 2000  Silver2000  \n/i00141/ce5e5e5Pearwood Staff/p    
+T	Hạ mọi Ma Đao Khách trước Tiền Điện	Defeat all Demonic Bladesmen in front of the Front Hall
+T	Mục tiêu của Ma Giáo là xâm nhập Tháp Trấn Yêu! Chưởng môn Thục Sơn và các Trưởng Lão đã tới ngăn chặn! Chúng ta hãy tiêu diệt đám Ma Đao Khách ở quảng trường!	The Demon Cult's goal is to infiltrate the Demon Subduing Pagoda! The Mount Shu Sect Leader and Elders have gone to stop them! Let's wipe out the Demonic Bladesmen in the plaza!
+T	Mục tiêu của Ma Giáo là xâm nhập Tháp Trấn Yêu! Chưởng môn Thục Sơn và các Trưởng Lão đã tới ngăn chặn! Chúng ta hãy tiêu diệt đám Ma Đao Khách ở quảng trường!\n\n/cffff00Objective: /pDemolish/cffff00Red Blade Swordsman/p/cff00000/10/p\nDemolish/cffff00White Bladesman/p/cff00000/10/p\nDemolish/cffff00Zhi Tianxiao/p/cff00000/1/p\n/cffff00Reward:/pExp 2000  Silver2000  \n/i00142/c4bf842Youth Staff/p    /i20373/c42adf8Vitality Herb/p\n/cffff00Selectable Items:/p\n/i00021/ce5e5e5Graceful Spaulders/p    	The Demon Cult's goal is to infiltrate the Demon Subduing Pagoda! The Mount Shu Sect Leader and Elders have gone to stop them! Let's wipe out the Demonic Bladesmen in the plaza!\n\n/cffff00Objective: /pDefeat /cffff00Red Blade Swordsman/p /cff00000/10/p\nDefeat /cffff00White Bladesman/p /cff00000/10/p\nDefeat /cffff00Zhi Tianxiao/p /cff00000/1/p\n/cffff00Reward:/pExp 2000  Silver2000  \n/i00142/c4bf842Youth Staff/p    /i20373/c42adf8Vitality Herb/p\n/cffff00Selectable Items:/p\n/i00021/ce5e5e5Graceful Spaulders/p    
+T	Giúp Thục Sơn đệ tử Nghiêm Phong hạ người Ma Giáo đang bao vây y	Help Mount Shu disciple Yan Feng defeat the Demon Cultists surrounding him
+T	Giúp Thục Sơn đệ tử Nghiêm Phong hạ người Ma Giáo đang bao vây y\n\n/cffff00Objective: /pDemolish/cffff00Demonic Evil Monk/p/cff00000/10/p\nDemolish/cffff00Demonic Assassin/p/cff00000/10/p\n/cffff00Reward:/pExp 2000  Silver2500  \n/cffff00Selectable Items:/p\n/i00091/ce5e5e5Graceful Boots/p    	Help Mount Shu disciple Yan Feng defeat the Demon Cultists surrounding him\n\n/cffff00Objective: /pDefeat /cffff00Demonic Evil Monk/p /cff00000/10/p\nDefeat /cffff00Demonic Assassin/p /cff00000/10/p\n/cffff00Reward:/pExp 2000  Silver2500  \n/cffff00Selectable Items:/p\n/i00091/ce5e5e5Graceful Boots/p    
+T	Giúp Lệ Sa hạ người ma giáo đang bao vây y.	Help Li Sa defeat the Demon Cultists surrounding her.
+T	Hỡi /c00FF00shubert/p! Cám ơn mi đã tới Thục Sơn tham gia đại hội võ lâm lần này.	O /c00FF00shubert/p! Thank you for coming to Mount Shu to join this martial arts tournament.
+T	Chào mừng /c00ff00shubert/p tới hội ngộ, đi qua đài sen sẽ gặp /c00FF00Tử Yên/p, nàng ta sẽ dẫn đường cho mi tới chỗ đại hội võ lâm.	Welcome /c00ff00shubert/p! Cross the lotus terrace to meet /c00FF00Zi Yan/p; she will guide you to the martial arts tournament.
+T	Chào mừng /c00ff00shubert/p tới hội ngộ, đi qua đài sen sẽ gặp /c00FF00Tử Yên/p, nàng ta sẽ dẫn đường cho mi tới chỗ đại hội võ lâm.\n\n/cffff00Reward:/pExp 100  Silver100  \n	Welcome /c00ff00shubert/p! Cross the lotus terrace to meet /c00FF00Zi Yan/p; she will guide you to the martial arts tournament.\n\n/cffff00Reward:/pExp 100  Silver100  \n
+T	/cFFFFFFshubert/p, bên này!	/cFFFFFFshubert/p, over here!
+T	/cFFFFFFshubert/p, bên này!\n/cffff00Reward:/pExp 100  Silver100  \n	/cFFFFFFshubert/p, over here!\n/cffff00Reward:/pExp 100  Silver100  \n
+T	/c00FF00breakerheart/p! Trước khi hủ hóa hắc ám xuất hiện ở Cổng Làng, hãy giúp chúng ta!	/c00FF00breakerheart/p! Before dark corruption appears at the Village Gate, please help us!
+T	/cFFFFFFCổng Làng/p liên tục bị tấn công, chiến sĩ của ta tử thương vô số. Mọi người đang đợi người thần chọn, /c00FF00breakerheart/p là mi tới.	The /cFFFFFFVillage Gate/p has been under constant attack, and countless soldiers have fallen. Everyone is waiting for the Chosen One - /c00FF00breakerheart/p, you have arrived.
+T	/c00FF00breakerheart/p. Cổng Làng là tương lai của thế giới không thể để Tà Linh Giáo Đồ tới gần. /c00FF00Trân Ni/p đang tổ chức quân đội, hãy tới tìm nàng ấy!	/c00FF00breakerheart/p, the Village Gate is the future of the world - we cannot let the Evil Spirit Cultists get close. /c00FF00Jennie/p is rallying the troops; go find her!
+T	/c00FF00breakerheart/p. Cổng Làng là tương lai của thế giới không thể để Tà Linh Giáo Đồ tới gần. /c00FF00Trân Ni/p đang tổ chức quân đội, hãy tới tìm nàng ấy!\n\n/cffff00Reward:/pExp 100  Silver100  \n	/c00FF00breakerheart/p, the Village Gate is the future of the world - we cannot let the Evil Spirit Cultists get close. /c00FF00Jennie/p is rallying the troops; go find her!\n\n/cffff00Reward:/pExp 100  Silver100  \n
+T	(/cff0000trên đầu mi đột nhiên có nhiều tiếng vỗ cánh/p)!!! LàTiểu Ác Ma!!) Nào! /c00FF00breakerheart/p chúng ta hãy cùng nhau sát lục!	(/cff0000Suddenly, the sound of many wings flapping echoes overhead/p)!!! It's an Imp!!) Come on, /c00FF00breakerheart/p, let's cut them down together!
+T	(/cff0000trên đầu mi đột nhiên có nhiều tiếng vỗ cánh/p)!!! LàTiểu Ác Ma!!) Nào! /c00FF00breakerheart/p chúng ta hãy cùng nhau sát lục!\n\n/cffff00Objective: /pDemolish/cffff00Imp/p/cff00000/5/p\n/cffff00Reward:/pExp 400  Silver400  \n/cffff00Selectable Items:/p\n/i00211/ce5e5e5Garrison Helm/p    	(/cff0000Suddenly, the sound of many wings flapping echoes overhead/p)!!! It's an Imp!!) Come on, /c00FF00breakerheart/p, let's cut them down together!\n\n/cffff00Objective: /pDefeat /cffff00Imp/p /cff00000/5/p\n/cffff00Reward:/pExp 400  Silver400  \n/cffff00Selectable Items:/p\n/i00211/ce5e5e5Garrison Helm/p    
+T	Đa tạ /c00ff00shubert/p.	Thank you, /c00ff00shubert/p.
+T	Đa tạ /c00ff00shubert/p.\n/cffff00Done: /pDemolish/cffff00Besieging Demon Cultist/p/cff00008/8/p\n/cffff00Reward:/pExp 1000  Silver1000  \n	Thank you, /c00ff00shubert/p.\n/cffff00Done: /pDefeat /cffff00Besieging Demon Cultist/p /cff00008/8/p\n/cffff00Reward:/pExp 1000  Silver1000  \n
+T	Đó là /cFF0000Ma Giáo/p /cFF0000Hợi Khởi/p! /c00ff00shubert/p, hãy cẩn thận!	That's /cFF0000Demon Cult/p /cFF0000Hai Qi/p! /c00ff00shubert/p, be careful!
+T	/cFF0000Hợi Khởi/p là nhân vật tầm cỡ của Ma Giáo!Ma Giáo Giáo Chúng tấn công Điện Đón Khách do Hợi Khởi cầm đầu, y biết thuật phân thân, /c00ff00shubert/p, hãy cẩn thận!	/cFF0000Hai Qi/p is a major figure in the Demon Cult! The Demon Cultists attacking the Reception Hall are led by Hai Qi - he knows cloning techniques. /c00ff00shubert/p, be careful!
+T	/cFF0000Hợi Khởi/p là nhân vật tầm cỡ của Ma Giáo!Ma Giáo Giáo Chúng tấn công Điện Đón Khách do Hợi Khởi cầm đầu, y biết thuật phân thân, /c00ff00shubert/p, hãy cẩn thận!\n\n/cffff00Reward:/pExp 250  Silver250  \n	/cFF0000Hai Qi/p is a major figure in the Demon Cult! The Demon Cultists attacking the Reception Hall are led by Hai Qi - he knows cloning techniques. /c00ff00shubert/p, be careful!\n\n/cffff00Reward:/pExp 250  Silver250  \n
+T	/c00ff00Đánh bại sát nhân vương/p: Đã kinh động /c00ff00shubert/p các hạ, nghe nói các hạ /c00ff00shubert/p võ công cao cường! Ta đang muốn thỉnh giáo!	/c00ff00Defeat Murder King/p: Apologies for disturbing you, Sir /c00ff00shubert/p! I heard your martial arts are unmatched, /c00ff00shubert/p - I would like to test your skills!
+T	/c00ff00Đánh bại sát nhân vương/p: Đã kinh động /c00ff00shubert/p các hạ, nghe nói các hạ /c00ff00shubert/p võ công cao cường! Ta đang muốn thỉnh giáo!\n\n/cffff00Objective: /pDefeat /cffff00Hai Qi/p /cff00000/1/p\n/cffff00Reward:/pExp 1250  Silver1250  \n/i00242/c4bf842Purple Lightning Sword/p    /i00142/c4bf842Broad Staff/p\n/cffff00Selectable Items:/p\n/i00021/ce5e5e5Ping Zong Spaulders/p    /i00021/ce5e5e5Hộ Vai Vân Khanh/p\n	/c00ff00Defeat Murder King/p: Apologies for disturbing you, Sir /c00ff00shubert/p! I heard your martial arts are unmatched, /c00ff00shubert/p - I would like to test your skills!\n\n/cffff00Objective: /pDefeat /cffff00Hai Qi/p /cff00000/1/p\n/cffff00Reward:/pExp 1250  Silver1250  \n/i00242/c4bf842Purple Lightning Sword/p    /i00142/c4bf842Broad Staff/p\n/cffff00Selectable Items:/p\n/i00021/ce5e5e5Ping Zong Spaulders/p    /i00021/ce5e5e5Yunqing Spaulders/p\n
+T	Ta là ai chứ? Ta chính là /c00ff00shubert/p.	Who am I? I am /c00ff00shubert/p.
+T	Ta là ai chứ? Ta chính là /c00ff00shubert/p.\n/cffff00Reward:/pExp 250  Silver250  \n	Who am I? I am /c00ff00shubert/p.\n/cffff00Reward:/pExp 250  Silver250  \n
+T	/c00ff00shubert/p võ  công cao cường, bái phục!	/c00ff00shubert/p, your martial arts are extraordinary - I bow in respect!
+T	/c00ff00shubert/p võ  công cao cường, bái phục!\n\n	/c00ff00shubert/p, your martial arts are extraordinary - I bow in respect!\n\n
+T	/c00ff00shubert/p, hãy giúp những người cần giúp (Vẫn còn một số hiệp sĩ cần giúp đỡ)	/c00ff00shubert/p, please help those in need (There are still some warriors who need assistance)
+T	Không ngờ /c00ff00shubert/p võ công cao cường như vậy (Tử Yên mỉm cười!)\n	Unexpectedly, /c00ff00shubert/p has such formidable martial skills (Zi Yan smiles!)\n
+T	Không ngờ /c00ff00shubert/p võ công cao cường như vậy (Tử Yên mỉm cười!)	Unexpectedly, /c00ff00shubert/p has such formidable martial skills (Zi Yan smiles!)
+T	Không ngờ /c00ff00shubert/p võ công cao cường như vậy (Tử Yên mỉm cười!)\n/cffff00Done: /pDefeat /cffff00Hai Qi/p /cff00001/1/p\n/cffff00Reward:/pExp 1250  Silver1250  \n/i00242/c4bf842Purple Lightning Sword/p    /i00142/c4bf842Broad Staff/p\n	Unexpectedly, /c00ff00shubert/p has such formidable martial skills (Zi Yan smiles!)\n/cffff00Done: /pDefeat /cffff00Hai Qi/p /cff00001/1/p\n/cffff00Reward:/pExp 1250  Silver1250  \n/i00242/c4bf842Purple Lightning Sword/p    /i00142/c4bf842Broad Staff/p\n
+T	/c990000shubert/p, cây cầu ở phía đông  bị Ma Giáo chặn, hãy đi mở đường	/c990000shubert/p, the bridge to the east is blocked by the Demon Cult - go clear the path
+T	Mộng Long: Đây chả phải /c00ff00shubert/p sao? Ta là /c00ff00Mộng Long/p, đợi giải quyết xong Ma Giáo sẽ uống một trận với mi.	Meng Long: Isn't this /c00ff00shubert/p? I'm /c00ff00Meng Long/p - once we deal with the Demon Cult, let's share a drink.
+T	Mộng Long: Đây chả phải /c00ff00shubert/p sao? Ta là /c00ff00Mộng Long/p, đợi giải quyết xong Ma Giáo sẽ uống một trận với mi.\n/cffff00Reward:/pExp 300  Silver300  \n	Meng Long: Isn't this /c00ff00shubert/p? I'm /c00ff00Meng Long/p - once we deal with the Demon Cult, let's share a drink.\n/cffff00Reward:/pExp 300  Silver300  \n
+T	Cầu đã thông, /c00ff00shubert/p lợi hại đấy!\n\n	The bridge is clear - /c00ff00shubert/p, you're impressive!\n\n
+T	Cầu đã thông, /c00ff00shubert/p lợi hại đấy!	The bridge is clear - /c00ff00shubert/p, you're impressive!
+T	Chưởng môn lệnh cho ta khởi động /c00ff00Thiên Lôi Trận/p, /c00ff00shubert/p, chúng ta hãy tới giữa Quảng Trường Thần Kiếm, tìm trung tâm khởi động Thiên Lôi Trận, sau đó khởi động.	The Sect Leader ordered me to activate the /c00ff00Heavenly Thunder Array/p, /c00ff00shubert/p. Let's head to the center of Divine Sword Plaza, find the activation core, and start it up.
+T	Chưởng môn lệnh cho ta khởi động /c00ff00Thiên Lôi Trận/p, /c00ff00shubert/p, chúng ta hãy tới giữa Quảng Trường Thần Kiếm, tìm trung tâm khởi động Thiên Lôi Trận, sau đó khởi động.\n\n/cffff00Reward:/pExp 500  Silver500  \n	The Sect Leader ordered me to activate the /c00ff00Heavenly Thunder Array/p, /c00ff00shubert/p. Let's head to the center of Divine Sword Plaza, find the activation core, and start it up.\n\n/cffff00Reward:/pExp 500  Silver500  \n
+T	Chưởng môn lệnh cho ta khởi động /c00ff00Thiên Lôi Trận/p, /c00ff00shubert/p, chúng ta hãy tới giữa Quảng Trường Thần Kiếm, tìm trung tâm khởi động Thiên Lôi Trận, sau đó khởi động.\n/cffff00Reward:/pExp 500  Silver500  \n	The Sect Leader ordered me to activate the /c00ff00Heavenly Thunder Array/p, /c00ff00shubert/p. Let's head to the center of Divine Sword Plaza, find the activation core, and start it up.\n/cffff00Reward:/pExp 500  Silver500  \n
+T	Đại trận đã khởi động, Ma Giáo ngoài núi sẽ không thể lên núi! Phiền /c00ff00shubert/p tới đại điện gặp Chưởng môn Thục Sơn!	The grand array is activated - the Demon Cult outside won't be able to ascend the mountain! Please, /c00ff00shubert/p, go to the main hall to meet the Mount Shu Sect Leader!
+T	Đại trận đã khởi động, Ma Giáo ngoài núi sẽ không thể lên núi! Phiền /c00ff00shubert/p tới đại điện gặp Chưởng môn Thục Sơn!\n\n/cffff00Reward:/pExp 350  Silver350  \n	The grand array is activated - the Demon Cult outside won't be able to ascend the mountain! Please, /c00ff00shubert/p, go to the main hall to meet the Mount Shu Sect Leader!\n\n/cffff00Reward:/pExp 350  Silver350  \n
+T	1 Hủ Thuật Sư từng tới đây, những thứ hắn chạm vào đều hủ hóa. /c00FF00breakerheart/p, ta biết mi là /c00FF00người thần chọn/p. Hãy cứu khu rừng này.	A Rotten Sorcerer came here - everything he touched became corrupted. /c00FF00breakerheart/p, I know you are /c00FF00the Chosen One/p. Please save this forest.
+T	Phía tây nam có nhiều ma pháp dao động, chắc có nhiều yêu ma thi pháp cùng lúc! /c00ff00shubert/p, chúng ta tới /cffffffphía tây nam/p xem sao!	There are strong magic fluctuations in the southwest - many demons must be casting spells together! /c00ff00shubert/p, let's head /cffffffsouthwest/p to check!
+T	/cffffffPhía tây nam/p có nhiều ma pháp dao động, chắc có nhiều yêu ma thi pháp cùng lúc! /c00ff00shubert/p, chúng ta hãy tới phía tây nam xem sao!	There are strong magic fluctuations in the /cffffffsouthwest/p - many demons must be casting spells together! /c00ff00shubert/p, let's head southwest to check!
+T	/cffffffPhía tây nam/p có nhiều ma pháp dao động, chắc có nhiều yêu ma thi pháp cùng lúc! /c00ff00shubert/p, chúng ta hãy tới phía tây nam xem sao!\n\n/cffff00Reward:/pExp 500  Silver250  \n	There are strong magic fluctuations in the /cffffffsouthwest/p - many demons must be casting spells together! /c00ff00shubert/p, let's head southwest to check!\n\n/cffff00Reward:/pExp 500  Silver250  \n
+T	/c00ff00shubert/p thật sao? Ngưỡng mộ đã lâu!	Is it really /c00ff00shubert/p? I've admired you for a long time!
+T	/c00ff00shubert/p? Mở Tháp Trấn Yêu không giống như bọn mi tưởng tượng, có lẽ là ý trời.	/c00ff00shubert/p? Opening the Demon Subduing Pagoda isn't what you think - perhaps it is the will of heaven.
+T	/c00ff00shubert/p? Mở Tháp Trấn Yêu không giống như bọn mi tưởng tượng, có lẽ là ý trời.\n/cffff00Done: /pComplete quest </c00ff00Defeat Wu Xing/p>\nComplete quest </c00ff00Defeat Wu Yong/p>\n/cffff00Reward:/pExp 3000  Silver2500  \n	/c00ff00shubert/p? Opening the Demon Subduing Pagoda isn't what you think - perhaps it is the will of heaven.\n/cffff00Done: /pComplete quest </c00ff00Defeat Wu Xing/p>\nComplete quest </c00ff00Defeat Wu Yong/p>\n/cffff00Reward:/pExp 3000  Silver2500  \n
+T	Huyền Chân (/c00ff00Nhậm thí chủ, nếu không phải mi tấn công Tháp Trấn Yêu, lục đạo thiên lôi sẽ không đánh trúng mi. Dừng tay đi!/p) Chỉ còn lại Ma Giáo giáo chủ đang chống đỡ. /c00ff00shubert/p, hãy đi hạ y.	Huyen Chan: (/c00ff00Patron Ren, if you hadn't attacked the Demon Subduing Pagoda, the Six Paths Heavenly Thunder wouldn't have struck you. Stop now!/p) Only the Demon Cult Leader is left holding out. /c00ff00shubert/p, go defeat him.
+T	Huyền Chân (/c00ff00Nhậm thí chủ, nếu không phải mi tấn công Tháp Trấn Yêu, lục đạo thiên lôi sẽ không đánh trúng mi. Dừng tay đi!/p) Chỉ còn lại Ma Giáo giáo chủ đang chống đỡ. /c00ff00shubert/p, hãy đi hạ y.\n\n/cffff00Reward:/pExp 3000  Silver3000  \n	Huyen Chan: (/c00ff00Patron Ren, if you hadn't attacked the Demon Subduing Pagoda, the Six Paths Heavenly Thunder wouldn't have struck you. Stop now!/p) Only the Demon Cult Leader is left holding out. /c00ff00shubert/p, go defeat him.\n\n/cffff00Reward:/pExp 3000  Silver3000  \n
+T	/c00ff00shubert/p, làm tốt lắm! Mi đừng hỏi tại sao ta muốn hủy Tháp Trấn Yêu, đây là thiên cơ! Nếu muốn tìm đáp án, hãy bước vào trận dịch chuyển!	/c00ff00shubert/p, well done! Don't ask why I wanted to destroy the Demon Subduing Pagoda - it is a heavenly secret! If you seek the answer, step into the teleport array!
+T	/c00ff00shubert/p, không hổ là /cffffffngười thần chọn/p! Ma Giáo Nhậm Độc Hành lần này tấn công không đơn giản! Nhiều nơi bị hủ hóa! Hãy vào trận dịch chuyển, tới giúp người cần giúp!	/c00ff00shubert/p, truly worthy of /cffffffthe Chosen One/p! Ren Duxing's Demon Cult attack this time is no simple matter - many places have been corrupted! Enter the teleport array and help those in need!
+T	/c00ff00shubert/p, không hổ là /cffffffngười thần chọn/p! Ma Giáo Nhậm Độc Hành lần này tấn công không đơn giản! Nhiều nơi bị hủ hóa! Hãy vào trận dịch chuyển, tới giúp người cần giúp!\n\n	/c00ff00shubert/p, truly worthy of /cffffffthe Chosen One/p! Ren Duxing's Demon Cult attack this time is no simple matter - many places have been corrupted! Enter the teleport array and help those in need!\n\n
+T	/c00FF00shubert/p! Quả là người thần chọn./cFFFFFF(Mi không đồng tình)/p. Tuy tà ác tạm được đẩy lui, nhưng thế giới hủ hóa vẫn chưa biến mất. Chúng ta tập trung tại đây, kiến tạo thành phố mới	/c00FF00shubert/p! Truly the Chosen One./cFFFFFF(You disagree)/p. Though evil has been pushed back for now, the corrupted world has not vanished. We gather here to build a new city.
+T	Chúng ta hi vọng mi có thế dẫn dắt chúng ta! Người thần chọn /c00FF00shubert/p./cFFFFFFNếu đồng ý, hãy đối thoại với ta./p	We hope you can lead us, Chosen One /c00FF00shubert/p! /cFFFFFFIf you agree, speak with me./p
+T	Thành của shubert	shubert's City
+T	Thành của Z*lbert	Z*lbert's City
+T	shubert(Cấp 15 Hiệp Khách ) xin vào đội, đồng ý không?	shubert (Lv 15 Swordsman) requests to join your party. Accept?
+T	shubert(Cấp 16 Hiệp Khách ) xin vào đội, đồng ý không?	shubert (Lv 16 Swordsman) requests to join your party. Accept?
+T	Z*lbert(Cấp 22 Tu Chân ) mời mi vào đội, đồng ý không?	Z*lbert (Lv 22 Taoist) invites you to join their party. Accept?
+T	/c00ff00shubert/p, chuẩn bị xong chưa? Các huynh đệ xung phong!	/c00ff00shubert/p, are you ready? Charge, brothers!
+T	/c00ff00Z*lbert/p, chuẩn bị xong chưa? Các huynh đệ xung phong!	/c00ff00Z*lbert/p, are you ready? Charge, brothers!
+T	/c00ff00Z*lbert/p, chuẩn bị xong chưa? Các huynh đệ xung phong!\n\n/cffff00Reward:/pExp 1000  Silver1000  \n	/c00ff00Z*lbert/p, are you ready? Charge, brothers!\n\n/cffff00Reward:/pExp 1000  Silver1000  \n
+T	Trúng kế rồi, chúng đã chôn /cff0000thuốc nổ/p !/c00ff00Z*lbert/p, tránh ra!!	It's a trap - they planted /cff0000explosives/p! /c00ff00Z*lbert/p, get back!!
+T	/c00ff00Z*lbert/p, cuối cùng tìm được mọi người rồi!	/c00ff00Z*lbert/p, we finally found everyone!
+T	/c00ff00Z*lbert/p, cuối cùng tìm được mọi người rồi!\n	/c00ff00Z*lbert/p, we finally found everyone!\n
+T	/c00ff00shubert/p, cuối cùng tìm được mọi người rồi!	/c00ff00shubert/p, we finally found everyone!
+T	/c00E0FBshubert/p ấn tượng đầu về bạn không tồi, mau kết bạn với TA.	/c00E0FBshubert/p has a good first impression of you - hurry and add them as a friend!
+T	/cFE5F5Fʝαɳɠ☆ʝเɳ/p ấn tượng đầu về bạn không tồi, mau kết bạn với TA.	/cFE5F5Fjang*jin/p has a good first impression of you - hurry and add them as a friend!
+T	/c00E0FBZ*lbert/p ấn tượng đầu về bạn không tồi, mau kết bạn với TA.	/c00E0FBZ*lbert/p has a good first impression of you - hurry and add them as a friend!
+T	Đa tạ/c00FF00shubert/p! Như mi đã thấy khắp nơi đều là quái vật, ta cũng hết cách rồi!	Thank you, /c00FF00shubert/p! As you can see, monsters are everywhere - I'm out of options too!
+T	Đa tạ/c00FF00Z*lbert/p! Như mi đã thấy khắp nơi đều là quái vật, ta cũng hết cách rồi!	Thank you, /c00FF00Z*lbert/p! As you can see, monsters are everywhere - I'm out of options too!
+T	/cFF0000shubert/p, nhiều đồng đội của ta chết ở đây, ta phải tiếp tục ở đây chiến đấu với yêu quái…	/cFF0000shubert/p, many of my comrades died here. I must stay and keep fighting the monsters...
+T	/cFF0000Z*lbert/p, nhiều đồng đội của ta chết ở đây, ta phải tiếp tục ở đây chiến đấu với yêu quái…	/cFF0000Z*lbert/p, many of my comrades died here. I must stay and keep fighting the monsters...
+T	/cFF0000Z*lbert/p, nhiều đồng đội của ta chết ở đây, ta phải tiếp tục ở đây chiến đấu với yêu quái…\n/cffff00Reward:/pExp 100  \n	/cFF0000Z*lbert/p, many of my comrades died here. I must stay and keep fighting the monsters...\n/cffff00Reward:/pExp 100  \n
+T	(/c00FF00Sao vậy?/p)Hình như ta đã vào cấm địa của đám Xương, /c00FF00Z*lbert/p, xin thứ lỗi!	(/c00FF00What's wrong?/p) It seems I've entered the Skeletons' forbidden ground, /c00FF00Z*lbert/p. Forgive me!
+T	/c00FF00shubert/p, ta tìm người tới giúp, giờ Tộc Nguyệt Lang và Tộc Vạn Thú là đồng minh của chúng ta. Đi, ta dẫn mi tới gặp /c00FF00Nguyệt Lang Tôn Chủ/p, người đang ở phía trước.	/c00FF00shubert/p, I found help - now the Moon Wolf Tribe and Beast Tribe are our allies. Come, let me take you to meet the /c00FF00Moon Wolf Elder/p ahead.
+T	/c00FF00Z*lbert/p, ta tìm người tới giúp, giờ Tộc Nguyệt Lang và Tộc Vạn Thú là đồng minh của chúng ta. Đi, ta dẫn mi tới gặp /c00FF00Nguyệt Lang Tôn Chủ/p, người đang ở phía trước.	/c00FF00Z*lbert/p, I found help - now the Moon Wolf Tribe and Beast Tribe are our allies. Come, let me take you to meet the /c00FF00Moon Wolf Elder/p ahead.
+T	/c00FF00Z*lbert/p, ta tìm người tới giúp, giờ Tộc Nguyệt Lang và Tộc Vạn Thú là đồng minh của chúng ta. Đi, ta dẫn mi tới gặp /c00FF00Nguyệt Lang Tôn Chủ/p, người đang ở phía trước.\n\n/cffff00Reward:/pExp 100  \n	/c00FF00Z*lbert/p, I found help - now the Moon Wolf Tribe and Beast Tribe are our allies. Come, let me take you to meet the /c00FF00Moon Wolf Elder/p ahead.\n\n/cffff00Reward:/pExp 100  \n
+T	Ta nghĩ Nguyệt Lang Tôn Chủ không từ chối /c00FF00shubert/p trở thành đồng minh của chúng ta chứ?	I don't think the Moon Wolf Elder would refuse /c00FF00shubert/p becoming our ally, right?
+T	Ta nghĩ Nguyệt Lang Tôn Chủ không từ chối /c00FF00Z*lbert/p trở thành đồng minh của chúng ta chứ?	I don't think the Moon Wolf Elder would refuse /c00FF00Z*lbert/p becoming our ally, right?
+T	Ta nghĩ Nguyệt Lang Tôn Chủ không từ chối /c00FF00Z*lbert/p trở thành đồng minh của chúng ta chứ?\n\n/cffff00Reward:/pExp 100  \n	I don't think the Moon Wolf Elder would refuse /c00FF00Z*lbert/p becoming our ally, right?\n\n/cffff00Reward:/pExp 100  \n
+T	Mi là /c00FF00shubert/p? (/cFF0000Nguyệt Lang Tôn Chủ nhìn mi./p) Ở đây, mọi việc do ta chỉ huy, không được tự ý hành sự. (/cFF0000Nguyệt Lang Tôn Chủ nhìn Huyền Kiếm Khách./p)	You are /c00FF00shubert/p? (/cFF0000Moon Wolf Elder looks at you./p) Here, I command everything - do not act recklessly. (/cFF0000Moon Wolf Elder looks at Mysterious Swordsman./p)
+T	Mi là /c00FF00Z*lbert/p? (/cFF0000Nguyệt Lang Tôn Chủ nhìn mi./p) Ở đây, mọi việc do ta chỉ huy, không được tự ý hành sự. (/cFF0000Nguyệt Lang Tôn Chủ nhìn Huyền Kiếm Khách./p)	You are /c00FF00Z*lbert/p? (/cFF0000Moon Wolf Elder looks at you./p) Here, I command everything - do not act recklessly. (/cFF0000Moon Wolf Elder looks at Mysterious Swordsman./p)
+T	Mi là /c00FF00Z*lbert/p? (/cFF0000Nguyệt Lang Tôn Chủ nhìn mi./p) Ở đây, mọi việc do ta chỉ huy, không được tự ý hành sự. (/cFF0000Nguyệt Lang Tôn Chủ nhìn Huyền Kiếm Khách./p)\n/cffff00Reward:/pExp 100  \n	You are /c00FF00Z*lbert/p? (/cFF0000Moon Wolf Elder looks at you./p) Here, I command everything - do not act recklessly. (/cFF0000Moon Wolf Elder looks at Mysterious Swordsman./p)\n/cffff00Reward:/pExp 100  \n
+T	Tộc Vạn Thú chúng ta không có cách đối phó với /cFF0000Ưng Nhân/p trên trời!/c00ff00shubert/p, mi có thể giúp chúng ta không?	Our Beast Tribe has no way to deal with the /cFF0000Hawkmen/p in the sky! /c00ff00shubert/p, can you help us?
+T	Tộc Vạn Thú chúng ta không có cách đối phó với /cFF0000Ưng Nhân/p trên trời!/c00ff00Z*lbert/p, mi có thể giúp chúng ta không?	Our Beast Tribe has no way to deal with the /cFF0000Hawkmen/p in the sky! /c00ff00Z*lbert/p, can you help us?
+T	Tộc Vạn Thú chúng ta không có cách đối phó với /cFF0000Ưng Nhân/p trên trời!/c00ff00Z*lbert/p, mi có thể giúp chúng ta không?\n\n/cffff00Objective: /pDemolish/cffff00Hawkman/p/cff00000/15/p\n/cffff00Reward:/pExp 2500  Silver800  \n	Our Beast Tribe has no way to deal with the /cFF0000Hawkmen/p in the sky! /c00ff00Z*lbert/p, can you help us?\n\n/cffff00Objective: /pDefeat /cffff00Hawkman/p /cff00000/15/p\n/cffff00Reward:/pExp 2500  Silver800  \n
+T	/c00FF00shubert/p mau giúp chúng ta! Đây đều là người tộc ta… Nhưng họ đều đã biến thành Người Sói, mất đi tâm trí.	/c00FF00shubert/p, hurry and help us! These are all our tribesmen... Yet they have all turned into Werewolves and lost their minds.
+T	/c00FF00Z*lbert/p mau giúp chúng ta! Đây đều là người tộc ta… Nhưng họ đều đã biến thành Người Sói, mất đi tâm trí.	/c00FF00Z*lbert/p, hurry and help us! These are all our tribesmen... Yet they have all turned into Werewolves and lost their minds.
+T	/c00FF00Z*lbert/p mau giúp chúng ta! Đây đều là người tộc ta… Nhưng họ đều đã biến thành Người Sói, mất đi tâm trí.\n/cffff00Reward:/pExp 100  \n	/c00FF00Z*lbert/p, hurry and help us! These are all our tribesmen... Yet they have all turned into Werewolves and lost their minds.\n/cffff00Reward:/pExp 100  \n
+T	/c00ff00Z*lbert/p, đừng cậy hơn người, hợp lực đánh bại Yêu Tôn Giả mới là thượng sách	/c00ff00Z*lbert/p, don't overestimate yourself - joining forces to defeat the Demon Venerable is the wisest move.
+T	/c00ff00Z*lbert/p, đừng cậy hơn người, hợp lực đánh bại Yêu Tôn Giả mới là thượng sách\n/cffff00Reward:/pExp 100  \n	/c00ff00Z*lbert/p, don't overestimate yourself - joining forces to defeat the Demon Venerable is the wisest move.\n/cffff00Reward:/pExp 100  \n
+T	/c00ff00shubert/p, đừng cậy hơn người, hợp lực đánh bại Yêu Tôn Giả mới là thượng sách	/c00ff00shubert/p, don't overestimate yourself - joining forces to defeat the Demon Venerable is the wisest move.
+T	Ha!/cffffffphong4/pMay quá, từ /cffa500Lễ bao ngày Nhà Giáo/p mở được /cC63BE9Cánh Thế Giới Vĩnh Hằng/p cấp truyền thuyết, mọi người mau tới kiếm lì xì đi!	Ha! /cffffffphong4/p was so lucky - opening a /cffa500Teachers' Day Gift Pack/p yielded Legendary /cC63BE9Eternal World Wings/p! Hurry over for red envelopes!
+T	Ha!/cffffff❶ Đấm/pMay quá, từ /cffa500Thưởng Hạ Sát Cuối/p mở được /cC63BE9Đồ Minh Đấu Sĩ/p cấp truyền thuyết, mọi người mau tới kiếm lì xì đi!	Ha! /cffffff1 Dam/p was so lucky - opening a /cffa500Final Kill Reward/p yielded Legendary /cC63BE9Specter Fighter Gear/p! Hurry over for red envelopes!
+T	Ha!/cffffff❶ Đấm/pMay quá, từ /c42adf8Rương Phỉ Hồng Bí Mật/p mở được /cC63BE9Vòng Long Bảo Ngọc/p cấp truyền thuyết, mọi người mau tới kiếm lì xì đi!	Ha! /cffffff1 Dam/p was so lucky - opening a /c42adf8Secret Crimson Chest/p yielded Legendary /cC63BE9Dragon Jade Ring/p! Hurry over for red envelopes!
