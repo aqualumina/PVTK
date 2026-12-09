@@ -16311,3 +16311,27 @@ T	/cFE5F5F➻dU͟Ⓨêɲ№sⓉ▽/p ấn tượng đầu về bạn không tồ
 T	/cFE5F5FMannnnnnn/p ấn tượng đầu về bạn không tồi, mau kết bạn với TA.	/cFE5F5FMannnnnnn/p has a good first impression of you - hurry and add them as a friend!
 T	Ha!/cffffffchery1046/pMay quá, từ /c42adf8Rương Phỉ Hồng Bí Mật/p mở được /cC63BE9Kỵ Sĩ Nhẫn/p cấp truyền thuyết, mọi người mau tới kiếm lì xì đi!	Ha! /cffffffchery1046/p was so lucky - opening a /c42adf8Secret Crimson Chest/p yielded Legendary /cC63BE9Knight Ring/p! Hurry over for red envelopes!
 T	Nghe nói/cffffff[Hacker]Rắn/ptrong /c42adf8Robert truyền thuyết/p mở được một/cC63BE9Robert (Bạo Tẩu)/pcấp truyền thuyết, hắn đang tìm người để đấu thử, có ai muốn không nhỉ?	Word is /cffffff[Hacker]Ran/p opened a Legendary /cC63BE9Robert (Rampage)/p from /c42adf8Legendary Robert/p and is looking for someone to spar with. Any takers?
+T	Nhẫn Thích Khách	Assassin Ring
+T	Đổi Huy Hiệu Anh Hùng độ khó cao cũ sẽ kết thúc, bắt đầu nhận Huy Hiệu Anh Hùng mới, cố lên!	Exchange for old High-Difficulty Hero Badges is ending, and new Hero Badges are now available - keep it up!
+T	Đổi Huy Hiệu Khiêu Chiến Anh Hùng độ khó cao	Exchange High-Difficulty Hero Challenge Badge
+T	Tân lễ bao có cơ hội cao nhận được tọa kỵ, pet, trang bị và các vật phẩm hiếm có khác.	The Novice Gift Pack has a high chance to grant mounts, pets, equipment, and other rare items.
+T	/cFE5F5FPK！Tùm！Lum/p ấn tượng đầu về bạn không tồi, mau kết bạn với TA.	/cFE5F5FPK!Tum!Lum/p has a good first impression of you - hurry and add them as a friend!
+T	Đồ Noel	Christmas Gear
+T	Ma Vũ Khí+4Cấp	Demon Weapon +4 Lv
+T	Áo Sương Linh	Frost Spirit Armor
+T	Bá Vương Tâm Kinh	Overlord Heart Sutra
+T	Tuyệt Tình Tuyệt Đao	Heartless Severing Blade
+T	Thanh Long Ấn（Cấp 1）	Azure Dragon Seal (Lv 1)
+T	Mũ Tà Văn x 1	Evil Pattern Helm x 1
+T	Chiến Y Iron Man	Iron Man Battle Armor
+T	Đồ Iron Man, cần client 21.0	Iron Man Gear, requires client 21.0
+T	Bách Lực+6Cấp	Hundred Strength +6 Lv
+T	Hỏa Đặt+9Cấp	Fire Placement +9 Lv
+T	Lực Ca+9Cấp	Song of Strength +9 Lv
+T	Thuốc Thể Lực Cực Hiệu (1 Giờ)	Max Stamina Potion (1 Hour)
+T	Dũng Lượng	Valor
+T	Võ Hồn	Martial Soul
+T	Nhận 1 điểm Khiên Hấp Thụ khi cấp 21,22	Gain 1 Absorption Shield point at Lv 21, 22
+T	Thuộc tính kỹ năng mạnh mẽ như vũ khí khác	Powerful skill stats like other weapons
+T	Quyết Đạn	Decisive Bullet
+T	Tình Đạn	Affection Bullet
