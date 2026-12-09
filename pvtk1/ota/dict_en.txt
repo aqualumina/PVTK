@@ -16221,3 +16221,93 @@ T	/c00ff00shubert/p, đừng cậy hơn người, hợp lực đánh bại Yêu 
 T	Ha!/cffffffphong4/pMay quá, từ /cffa500Lễ bao ngày Nhà Giáo/p mở được /cC63BE9Cánh Thế Giới Vĩnh Hằng/p cấp truyền thuyết, mọi người mau tới kiếm lì xì đi!	Ha! /cffffffphong4/p was so lucky - opening a /cffa500Teachers' Day Gift Pack/p yielded Legendary /cC63BE9Eternal World Wings/p! Hurry over for red envelopes!
 T	Ha!/cffffff❶ Đấm/pMay quá, từ /cffa500Thưởng Hạ Sát Cuối/p mở được /cC63BE9Đồ Minh Đấu Sĩ/p cấp truyền thuyết, mọi người mau tới kiếm lì xì đi!	Ha! /cffffff1 Dam/p was so lucky - opening a /cffa500Final Kill Reward/p yielded Legendary /cC63BE9Specter Fighter Gear/p! Hurry over for red envelopes!
 T	Ha!/cffffff❶ Đấm/pMay quá, từ /c42adf8Rương Phỉ Hồng Bí Mật/p mở được /cC63BE9Vòng Long Bảo Ngọc/p cấp truyền thuyết, mọi người mau tới kiếm lì xì đi!	Ha! /cffffff1 Dam/p was so lucky - opening a /c42adf8Secret Crimson Chest/p yielded Legendary /cC63BE9Dragon Jade Ring/p! Hurry over for red envelopes!
+T	英雄证明	Hero Certificate
+T	灵魂结晶	Soul Crystal
+T	所增加的攻击力百分比不计算装备和宝石效果	Attack % bonus does not include equipment or gem effects.
+T	中毒状态法力恢复、吸收失效	While poisoned, MP recovery and absorption are disabled.
+T	建筑大师（小游戏）	Master Builder (Minigame)
+T	周年建筑大师1（需凭证挑战）	Anniversary Master Builder 1 (Voucher Required)
+T	周年建筑大师2（需胜利大师1）	Anniversary Master Builder 2 (Clear Builder 1)
+T	周年建筑大师3（需胜利大师2）	Anniversary Master Builder 3 (Clear Builder 2)
+T	购买凭证	Buy Voucher
+T	记忆大考验（小游戏）	Memory Challenge (Minigame)
+T	记忆大考验1（需挑战凭证）	Memory Challenge 1 (Voucher Required)
+T	记忆大考验2（需胜利考验1）	Memory Challenge 2 (Clear Challenge 1)
+T	记忆大考验3（需胜利考验2）	Memory Challenge 3 (Clear Challenge 2)
+T	祈福小子	Blessing Boy
+T	 各位新年好!元宵节可以猜灯谜哦!,你可以在这里完成“福队闹元宵”后买答案袋子碰碰运气哦. 购买袋子每个角色每天有数量限制哦. 商店的库存量会在每小时刷新一次。	 Happy New Year! Guess lantern riddles for the Lantern Festival! After completing the Lantern Squad quest here, you can buy Answer Pouches to try your luck. Daily purchase limits apply per character, and shop stock refreshes every hour.
+T	购买灯谜答案	Buy Lantern Riddle Answers
+T	合成灯谜奖励	Synthesize Lantern Riddle Reward
+T	Hộ Vai Ma Văn x 1	Demon Pattern Spaulders x 1
+T	/i00023/c42adf8Hộ Vai Ma Văn/p x 1  /i020206000\n/cb0a67a☆  (Star Up Locked)\n/pUnlocked    Vai    /c42adf8Rare/p\n/c00ff00Max MP+245/p           /c00ff00Magic Atk+1%/p\n/cb0a67aAtk Speed+10%(Requires Lock)\n/p/cb0a67aMagic Hit+3%(Requires Lock)\n/pArmor:   Slash 102  Pierce 102  MP 468\nRequirement: Lv 40  8 Constitution/cff0000  40 Intelligence/p/cff0000  20 Wisdom/p\nDurability: 170/170\nEquipment suitable for ./c00FF00Mages/p\n	/i00023/c42adf8Demon Pattern Spaulders/p x 1  /i020206000\n/cb0a67a☆  (Star Up Locked)\n/pUnlocked    Spaulders    /c42adf8Rare/p\n/c00ff00Max MP+245/p           /c00ff00Magic Atk+1%/p\n/cb0a67aAtk Speed+10%(Requires Lock)\n/p/cb0a67aMagic Hit+3%(Requires Lock)\n/pArmor:   Slash 102  Pierce 102  MP 468\nRequirement: Lv 40  8 Constitution/cff0000  40 Intelligence/p/cff0000  20 Wisdom/p\nDurability: 170/170\nEquipment suitable for ./c00FF00Mages/p\n
+T	Giáp Hãn Dương	Han Yang Armor
+T	Lĩnh Hội-Tuyệt Linh Độ	Comprehend - Spirit Severance
+T	Ngầm Tập Kích	Stealth Ambush
+T	Tập Kích Sau Lưng	Backstab
+T	Không Trung Bộ Lạp	Aerial Snare
+T	Thương Tâm Tiễn	Heartbreak Arrow
+T	Hư Ảnh	Phantom
+T	Thủ Hộ Linh	Guardian Spirit
+T	Hàn Sương Tiễn	Frost Arrow
+T	Liệt Hỏa Tiễn	Blazing Arrow
+T	Khinhânvậtbịthươngtửvong,sẽkhônglậptứctửvong.Khihếthiệpđấumớicưỡngchếtửvong.1trậnđấuchỉcótácdụng1lần.	When fatally injured, the character will not die immediately, but will be forced to die at the end of the round. Triggers once per battle.
+T	Thăng lên cấp 20	Reach Lv 20
+T	Thăng lên cấp 30	Reach Lv 30
+T	Thăng lên cấp 40	Reach Lv 40
+T	Thăng lên cấp 50	Reach Lv 50
+T	Thông qua exp nhiệm vụ, chiến đấu với quái vật, nhận thành tựu... giúp nhân vật thăng lên cấp 50	Earn EXP from quests, monster battles, achievements, etc. to reach Lv 50.
+T	Hạ 2000 quái	Defeat 2,000 Monsters
+T	Hạ 5000 quái	Defeat 5,000 Monsters
+T	Hạ 10000 quái	Defeat 10,000 Monsters
+T	Tổng điểm thuộc tính Sức Mạnh đạt 50	Reach 50 total Strength
+T	Tổng điểm thuộc tính Sức Mạnh đạt 100	Reach 100 total Strength
+T	Tổng điểm thuộc tính Thể Lực đạt 100	Reach 100 total Constitution
+T	Tổng điểm thuộc tính Cảm Trí đạt  100	Reach 100 total Wisdom
+T	Tổng điểm thuộc tính Nhanh Nhẹn đạt  300	Reach 300 total Agility
+T	Tổng điểm thuộc tính Nhanh Nhẹn đạt  400	Reach 400 total Agility
+T	/c00ff00Hit+5%/p\n/c00ff00Magic Hit+5%/p\nEquip title /cffff00Kẻ Săn Quái Vật/p?	/c00ff00Hit+5%/p\n/c00ff00Magic Hit+5%/p\nEquip title /cffff00Monster Hunter/p?
+T	You received 2 achievement rewards in total!\nSilver5000\n/cFFFF00Exp 35000/p\nReceived achievement points /cFFFF0085/p\nReceived achievement title: /c00FF00Impressive!/p\nReceived achievement title: /c00FF00VIP Thế Giới/p\n/i00072/c4bf842Masked Knight Egg (Rare)/p x 1\n	You received 2 achievement rewards in total!\nSilver5000\n/cFFFF00Exp 35000/p\nReceived achievement points /cFFFF0085/p\nReceived achievement title: /c00FF00Impressive!/p\nReceived achievement title: /c00FF00World VIP/p\n/i00072/c4bf842Masked Knight Egg (Rare)/p x 1\n
+T	You received 4 achievement rewards in total!\nSilver4000\n/cFFFF00Exp 4000/p\nReceived achievement points /cFFFF0055/p\nReceived achievement title: /c00FF00Kẻ Săn Quái Vật/p\n	You received 4 achievement rewards in total!\nSilver4000\n/cFFFF00Exp 4000/p\nReceived achievement points /cFFFF0055/p\nReceived achievement title: /c00FF00Monster Hunter/p\n
+T	Achievement Name: Khảm 270 viên bảo thạch\nDescription: Toàn bộ trang bị khóa khảm nạm đạt 270 viên bảo thạch\nObtain Achievement Title: /c00ff00Thu Thập Bảo Thạch/p\nEXP: 25000\nLeaves:2000\n	Achievement Name: Inlay 270 Gems\nDescription: Have 270 gems inlaid across all bound equipment.\nObtain Achievement Title: /c00ff00Gem Collector/p\nEXP: 25000\nLeaves:2000\n
+T	Achievement Name: Khảm 200 viên bảo thạch\nDescription: Toàn bộ trang bị khóa khảm nạm đạt 200 viên bảo thạch\nObtain Achievement Title: /c00ff00Châu Quang Thôi Xán/p\nEXP: 10000\nLeaves:500\n	Achievement Name: Inlay 200 Gems\nDescription: Have 200 gems inlaid across all bound equipment.\nObtain Achievement Title: /c00ff00Radiant Jewels/p\nEXP: 10000\nLeaves:500\n
+T	Achievement Name: Khảm 150 viên bảo thạch\nDescription: Toàn bộ trang bị khóa khảm nạm đạt 150 viên bảo thạch\nEXP: 5000\nLeaves:200\n	Achievement Name: Inlay 150 Gems\nDescription: Have 150 gems inlaid across all bound equipment.\nEXP: 5000\nLeaves:200\n
+T	Achievement Name: Có 4000 Kim Diệp\nDescription: Top up or complete quests to earn Gold Leaves; non-tradable.\nEXP: 1000\nSilver:1000\n	Achievement Name: Own 4,000 Gold Leaves\nDescription: Top up or complete quests to earn Gold Leaves; non-tradable.\nEXP: 1000\nSilver:1000\n
+T	Achievement Name: Có 4000 Vàng\nDescription: Trade with other players or top up to earn Gold.\nEXP: 1000\nSilver:1000\n	Achievement Name: Own 4,000 Gold\nDescription: Trade with other players or top up to earn Gold.\nEXP: 1000\nSilver:1000\n
+T	Achievement Name: Trang bị đơn khảm 20 viên bảo thạch\nDescription: Trang bị đơn khóa khảm nạm 20 viên bảo thạch\nObtain Achievement Title: /c00ff00Bảo Thạch Kỵ Sĩ/p\nEXP: 25000\nLeaves:1000\n	Achievement Name: Single Gear with 20 Gems\nDescription: Have 20 gems inlaid on a single piece of bound equipment.\nObtain Achievement Title: /c00ff00Gem Knight/p\nEXP: 25000\nLeaves:1000\n
+T	Achievement Name: Trang bị đơn khảm 18 viên bảo thạch\nDescription: Trang bị đơn khóa khảm nạm 18 viên bảo thạch\nEXP: 10000\nLeaves:300\n	Achievement Name: Single Gear with 18 Gems\nDescription: Have 18 gems inlaid on a single piece of bound equipment.\nEXP: 10000\nLeaves:300\n
+T	Achievement Name: Trang bị đơn khảm 14 viên bảo thạch\nDescription: Trang bị đơn khóa khảm nạm 14 viên bảo thạch\nEXP: 5000\nLeaves:100\n	Achievement Name: Single Gear with 14 Gems\nDescription: Have 14 gems inlaid on a single piece of bound equipment.\nEXP: 5000\nLeaves:100\n
+T	Mi có thể tới /cffffffRừng Viễn Cổ/p nhận nhiệm vụ:/cffff00Truyền thuyết Tộc Hắc Ma/p	You can go to /cffffffAncient Forest/p to accept the quest: /cffff00Legend of the Black Demon Tribe/p
+T	Tới Rừng Viễn Cổ xem	Go check Ancient Forest
+T	/cffff00Objective: /pDefeat/cffff00Soul-Snatching Demon/p/cff00000/p/cff0000/1/p\nTới Đồng Tuyệt Vọng tìm và hạ Ma Đoạt Hồn\n/cffff00Reward:/pExp 5250  Leaves1  Silver1000  \n	/cffff00Objective: /pDefeat /cffff00Soul-Snatching Demon/p /cff00000/p/cff0000/1/p\nGo to Despair Plain to find and defeat Soul-Snatching Demon\n/cffff00Reward:/pExp 5250  Leaves1  Silver1000  \n
+T	Thương Nhân Buồn	Sorrowful Merchant
+T	Đồng Băng Hoang	Desolate Ice Plain
+T	Không thể tìm người khác tới làm nhiệm vụ này sao?	Can't you find someone else to do this quest?
+T	Hậu Tuyển Đầu Lĩnh	Chief Candidate
+T	Vệ Binh Rừng	Forest Guard
+T	Thôn Dân	Villager
+T	Hắc Ma Sứ	Black Demon Envoy
+T	Góc Rừng Viễn Cổ	Corner of Ancient Forest
+T	Cổ Liệp Báo	Ancient Hunting Leopard
+T	Độc Dịch Thú	Venomous Beast
+T	Cổ Thụ Yêu	Ancient Tree Demon
+T	Sói Nguyệt Dạ	Moonlight Wolf
+T	Thương đội thường bị Dã Nhân tập kích. Hiện chúng ta đang triệu tập đội ngũ tới giải quyết vấn đề an toàn, Nếu mi đồng ý, ta sẽ đưa mi tới Đồng Tuyệt Vọng. Mi cũng có thể thông qua Trạm Phi Hành để đi.\n(/cffff00Tới Đồng Tuyệt Vong giải quyết vấn đề an toàn của thương đội!/p)\n\n	The caravan is often ambushed by Savages. We are assembling a squad to resolve the safety issue. If you agree, I will send you to Despair Plain, or you can travel via Flight Station.\n(/cffff00Go to Despair Plain to resolve the caravan's safety issue!/p)\n\n
+T	Lễ Vật Bỏ Chạy	Runaway Gift
+T	Tìm lễ vật bỏ chạy	Find the runaway gift
+T	Gần đây Thánh Vực Thành Chủ muốn thể hiện giao hảo với Tử Cấm Thành, nên đã phát nhân lực đi bắt Tinh Linh Niên Thú quý hiếm tặng cho Tử Kim Công Chúa; Nhưng do binh lính sơ suất để Tinh Linh Niên Thú chạy mất. /c00FF00Raclette/pThiếu hiệp tìm lạy giúp bọn ta được không?	Recently, the Sanctuary City Lord wanted to show goodwill to the Forbidden City and sent men to capture a rare Nian Spirit Beast as a gift for Princess Zi Jin; however, the soldiers were careless and let it escape. /c00FF00Raclette/p, could you help us find it?
+T	Cám ơn thiếu hiệp giúp đỡ	Thank you for your help, young hero.
+T	Tình Báo Tinh Linh	Spirit Intelligence
+T	Nhận tình báo của Tinh Linh Niên Thú	Gather intel on the Nian Spirit Beast
+T	Lính vận chuyển đi đến Thái Hoa Thôn thì bị mất Tinh Linh Niên Thú, do Tinh Linh Niên Thú rất mạnh và hung tàn, nên binh lính không dám đi tìm; Hiện tại bọn ta đã phái thêm binh lính đến Thái Hoa Thôn rồi. Thiếu hiệp hãy đến đó giúp đỡ, nếu tìm được ta sẽ báo với Tử Kim Công Chúa ắt có trọng thưởng.	The escort lost the Nian Spirit Beast upon reaching Taihua Village. Because it is fierce and powerful, the soldiers dare not search for it. We have sent reinforcements to Taihua Village. Please go assist them; if found, I will report to Princess Zi Jin and you will be richly rewarded.
+T	Thánh Vực (Trung lập)	Sanctuary (Neutral)
+T	Đây là bản đồ thành trung lập NPC cấp 25 (Máy tính điều khiển). Thông qua bản đồ này có thể đáp Trạm Phi Hành miễn phí tới Đồng Tuyệt Vọng, Rừng Viễn Cổ, Rừng Dạ Ngữ.	This is a Lv 25 neutral NPC city map. From here you can take the Flight Station for free to Despair Plain, Ancient Forest, and Night Whisper Forest.
+T	Rừng Dạ Ngữ (Phó bản cấp 35)	Night Whisper Forest (Lv 35 Dungeon)
+T	Mi đã ở bản đồ này, không cần nhảy	You are already on this map; no need to warp.
+T	/c00FF00Cấp quái của bản đồ này là quái vật tinh anh LV35/p.Đây là bản đồ phó bản tương đối khó. Nhiệm vụ kích hoạt trong Thánh Vực. Trong rừng sâu Hỏa Long giận dữ.\n/cFFFF00(Teleport Stone required)/p	/c00FF00Monsters on this map are Lv 35 Elite monsters/p. This is a fairly difficult dungeon map. Quest is activated in Sanctuary. Deep in the forest, the Fire Dragon rages.\n/cFFFF00(Teleport Stone required)/p
+T	Demon King's Vanguard Defeat 10 Barbarian Soldiers Không ngờ viện binh của Yêu Vương tới nhanh tới vậy./c00ff00Raclette/p, hãy diệt /cff0000Man Binh/p, đừng để chúng phá cầu treo	Demon King's Vanguard Defeat 10 Barbarian Soldiers Unexpectedly, the Demon King's reinforcements arrived so quickly. /c00ff00Raclette/p, defeat the /cff0000Barbarian Soldiers/p and don't let them destroy the suspension bridge!
+T	Anh Em Bốn Bể	Brothers Everywhere
+T	/cFE5F5FSÁNG CUTE/p ấn tượng đầu về bạn không tồi, mau kết bạn với TA.	/cFE5F5FSANG CUTE/p has a good first impression of you - hurry and add them as a friend!
+T	/cFE5F5F➻dU͟Ⓨêɲ№sⓉ▽/p ấn tượng đầu về bạn không tồi, mau kết bạn với TA.	/cFE5F5FdUyenNsT/p has a good first impression of you - hurry and add them as a friend!
+T	/cFE5F5FMannnnnnn/p ấn tượng đầu về bạn không tồi, mau kết bạn với TA.	/cFE5F5FMannnnnnn/p has a good first impression of you - hurry and add them as a friend!
+T	Ha!/cffffffchery1046/pMay quá, từ /c42adf8Rương Phỉ Hồng Bí Mật/p mở được /cC63BE9Kỵ Sĩ Nhẫn/p cấp truyền thuyết, mọi người mau tới kiếm lì xì đi!	Ha! /cffffffchery1046/p was so lucky - opening a /c42adf8Secret Crimson Chest/p yielded Legendary /cC63BE9Knight Ring/p! Hurry over for red envelopes!
+T	Nghe nói/cffffff[Hacker]Rắn/ptrong /c42adf8Robert truyền thuyết/p mở được một/cC63BE9Robert (Bạo Tẩu)/pcấp truyền thuyết, hắn đang tìm người để đấu thử, có ai muốn không nhỉ?	Word is /cffffff[Hacker]Ran/p opened a Legendary /cC63BE9Robert (Rampage)/p from /c42adf8Legendary Robert/p and is looking for someone to spar with. Any takers?
